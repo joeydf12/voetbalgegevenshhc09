@@ -500,3 +500,9 @@ tr.faded td{opacity:.55}
 .bd.wrap{white-space:normal;display:inline-block;line-height:1.25}
 .ms{display:none}
 @media (max-width:640px){.ms{display:block;margin-top:4px}}
+
+/* Volledige verslagtekst en man of the match */
+.fulltext{margin-top:1rem;line-height:1.55}
+.fulltext h4{margin:1rem 0 .25rem;font-size:1rem}
+.fulltext p{margin:.5rem 0}
+.motm{margin:.75rem 0;font-weight:500}

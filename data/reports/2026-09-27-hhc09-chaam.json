@@ -7,7 +7,10 @@
     "home": 2,
     "away": 1
   },
-  "ht": null,
+  "ht": {
+    "home": 2,
+    "away": 0
+  },
   "goals": [
     {
       "minute": 18,
@@ -36,7 +39,7 @@
       "note": null
     },
     {
-      "minute": 67,
+      "minute": 63,
       "extra": 0,
       "player": null,
       "team": "chaam",
@@ -50,13 +53,26 @@
     }
   ],
   "source": {
-    "name": "Voetbal.nl",
-    "key": "voetbalnl",
+    "name": "Brabants Dagblad",
+    "key": "bd",
     "url": null,
     "publishedAt": null
   },
-  "summary": null,
+  "summary": "Eerste thuiszege van het seizoen dankzij de broers Van der Linden, die HHC voor rust een 2-0 voorsprong gaven. Na rust kwam Chaam terug tot 2-1. Trainer Gilbert de Fijter was niet tevreden over het spel, wel over de drukte en sfeer op het sportpark.",
   "incomplete": false,
-  "addedOn": "2026-11-27",
+  "addedOn": "2026-11-29",
+  "articles": [
+    {
+      "source": "Brabants Dagblad",
+      "via": "Clubblad HHC'09",
+      "paragraphs": [
+        "HHC’09 – Chaam 2-1 (2-0). 18. Steijn van der Linden 1-0, 32. Tom van der Linden 2-0, 63. 2-1.",
+        "Na afloop van een thuiswedstrijd lappen de spelers voor bruin fruit: frikadelletjes, kroketjes. Lekker, zeker als je ook nog eens de eerste thuiswedstrijd tot een goed einde hebt gebracht dankzij doelpunten van de broers Van der Linden.",
+        "Trainer Gilbert de Fijter had weinig trek, de eetlust was tijdens de wedstrijd verdwenen. „Net als vorige week tegen SC Elshout (1-0 nederlaag, red.) was het slappe hap. In de rust over begonnen, keken ze me aan of ze water zagen branden. ‘We staan toch met 2-0 voor?’, dat idee.",
+        "Toch eindigt hij met een vrolijke noot: „Het is weer lekker druk op het sportpark, dat heb ik al een paar jaar gemist. Aan de sfeer mankeert niks, aan ons spel wel. Kan echt een stuk beter. Hebben we afgelopen dinsdag tegen RKVSC laten zien. Wonnen we met 4-2 voor de beker.”"
+      ]
+    }
+  ],
+  "motm": "Tom van der Linden",
   "unknownAccepted": "Chaam geeft doelpuntenmakers niet door"
 }

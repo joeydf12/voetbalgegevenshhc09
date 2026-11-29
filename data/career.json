@@ -1,0 +1,79 @@
+{
+  "team": "hhc09",
+  "seasonStart": "2026-08-01",
+  "note": "before = officiële wedstrijden voor HHC 09 vóór dit seizoen (in te vullen). Dit seizoen telt de app zelf uit de opstellingen.",
+  "players": {
+    "Bram Vermeulen": {
+      "before": null
+    },
+    "Dandy Lommers": {
+      "before": null
+    },
+    "Duncan van Drunen": {
+      "before": null
+    },
+    "Jan Hooijmans": {
+      "before": null
+    },
+    "Jarno Kuijpers": {
+      "before": null
+    },
+    "Jeffrey Fitters": {
+      "before": null
+    },
+    "Jeffrey van der Loo": {
+      "before": null
+    },
+    "Joey de Fijter": {
+      "before": null
+    },
+    "Koen Blikman": {
+      "before": null
+    },
+    "Koen Kops": {
+      "before": null
+    },
+    "Maurice Klop": {
+      "before": null
+    },
+    "Mees de Fijter": {
+      "before": null
+    },
+    "Patryk Gomulski": {
+      "before": null
+    },
+    "Rik van de Wiel": {
+      "before": null
+    },
+    "Samuel Sebastian Szurman": {
+      "before": null
+    },
+    "Sjoerd Bruinsma": {
+      "before": null
+    },
+    "Steijn van der Linden": {
+      "before": null
+    },
+    "Thomas Schalk": {
+      "before": null
+    },
+    "Tim de Fijter": {
+      "before": null
+    },
+    "Timo Willemsen": {
+      "before": null
+    },
+    "Tom de Ruiter": {
+      "before": null
+    },
+    "Tom van der Linden": {
+      "before": null
+    },
+    "Udey Halo Ajouri": {
+      "before": null
+    },
+    "Victor van Emmerik": {
+      "before": null
+    }
+  }
+}

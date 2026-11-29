@@ -30,6 +30,14 @@
     "status": "scheduled",
     "evidence": [
       {
+        "source": "bd",
+        "home": 1,
+        "away": 0,
+        "htHome": 0,
+        "htAway": 0,
+        "retrievedAt": "2026-11-29"
+      },
+      {
         "source": "hollandsevelden",
         "home": 1,
         "away": 0,
@@ -165,6 +173,14 @@
     "time": "14:00",
     "status": "scheduled",
     "evidence": [
+      {
+        "source": "bd",
+        "home": 2,
+        "away": 1,
+        "htHome": 2,
+        "htAway": 0,
+        "retrievedAt": "2026-11-29"
+      },
       {
         "source": "hollandsevelden",
         "home": 2,
@@ -1006,6 +1022,14 @@
     "status": "scheduled",
     "evidence": [
       {
+        "source": "bd",
+        "home": 1,
+        "away": 4,
+        "htHome": 0,
+        "htAway": 2,
+        "retrievedAt": "2026-11-29"
+      },
+      {
         "source": "hollandsevelden",
         "home": 1,
         "away": 4,
@@ -1358,7 +1382,7 @@
     "time": "14:00",
     "status": "afgelast",
     "evidence": [],
-    "note": "Afgelast op 29 november; wordt ingehaald na 13 december (datum nog niet bekend)."
+    "note": "Afgelast op 29 november vanwege het weer; wordt ingehaald na 13 december (datum nog niet bekend)."
   },
   {
     "id": "elshout-raamsdonk",
@@ -1368,7 +1392,7 @@
     "time": "14:00",
     "status": "afgelast",
     "evidence": [],
-    "note": "Afgelast op 29 november; wordt ingehaald na 13 december (datum nog niet bekend)."
+    "note": "Afgelast op 29 november vanwege het weer; wordt ingehaald na 13 december (datum nog niet bekend)."
   },
   {
     "id": "hhc09-hz75",
@@ -1378,7 +1402,7 @@
     "time": "14:00",
     "status": "afgelast",
     "evidence": [],
-    "note": "Afgelast op 29 november; wordt ingehaald na 13 december (datum nog niet bekend)."
+    "note": "Afgelast op 29 november vanwege het weer; wordt ingehaald na 13 december (datum nog niet bekend)."
   },
   {
     "id": "svg-dussense-boys",
@@ -1404,7 +1428,7 @@
     "time": "14:30",
     "status": "afgelast",
     "evidence": [],
-    "note": "Afgelast op 29 november; wordt ingehaald na 13 december (datum nog niet bekend)."
+    "note": "Afgelast op 29 november vanwege het weer; wordt ingehaald na 13 december (datum nog niet bekend)."
   },
   {
     "id": "svsos-gesta",
@@ -1414,7 +1438,7 @@
     "time": "14:30",
     "status": "afgelast",
     "evidence": [],
-    "note": "Afgelast op 29 november; wordt ingehaald na 13 december (datum nog niet bekend)."
+    "note": "Afgelast op 29 november vanwege het weer; wordt ingehaald na 13 december (datum nog niet bekend)."
   },
   {
     "id": "elshout-svg",

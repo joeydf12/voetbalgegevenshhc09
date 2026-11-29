@@ -36,6 +36,7 @@ export function loadAll(dir = DATA) {
     matches: readJson('matches.json', dir),
     standings: opt('standings.json', null),
     topscorers: opt('topscorers.json', null),
+    career: opt('career.json', null),
     players: opt('players.json', {}),
     news: opt('news.json', { items: [] }),
     reports: listJson('reports', dir).map((f) => ({ file: f, ...readJson(`reports/${f}`, dir) })),

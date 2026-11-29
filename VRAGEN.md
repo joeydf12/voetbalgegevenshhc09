@@ -68,6 +68,38 @@ De app toont dit zodra het is ingevuld. Doorgeven mag ook in de Claude-app ("de 
 
 ---
 
+## Aantal wedstrijden (voor /aantalwedstrijden)
+
+**M1. Wedstrijden vóór dit seizoen.** Vul per speler in hoeveel officiële wedstrijden hij al voor HHC '09 speelde **vóór** seizoen 2026/27 (0 als hij nieuw is). Dit seizoen telt de app zelf. Daarmee ziet de pagina wanneer iemand zijn 50e, 100e, … wedstrijd speelt. Weet je het niet precies, laat dan leeg.
+| Speler | Eerder |
+|---|---|
+| Bram Vermeulen | |
+| Dandy Lommers | |
+| Duncan van Drunen | |
+| Jan Hooijmans | |
+| Jarno Kuijpers | |
+| Jeffrey Fitters | |
+| Jeffrey van der Loo | |
+| Joey de Fijter | |
+| Koen Blikman | |
+| Koen Kops | |
+| Maurice Klop | |
+| Mees de Fijter | |
+| Patryk Gomulski | |
+| Rik van de Wiel | |
+| Samuel Sebastian Szurman | |
+| Sjoerd Bruinsma | |
+| Steijn van der Linden | |
+| Thomas Schalk | |
+| Tim de Fijter | |
+| Timo Willemsen | |
+| Tom de Ruiter | |
+| Tom van der Linden | |
+| Udey Halo Ajouri | |
+| Victor van Emmerik | |
+
+**M2. Bekerwedstrijden.** De app telt nu alleen competitiewedstrijden (daar hebben we opstellingen van). Moeten bekerwedstrijden meetellen voor de mijlpalen? Antwoord:
+
 ## Verwerkt op 28 november (ter info)
 
 - **Doelpunten:** bij verschillen tussen bronnen houden we onze eigen gegevens aan (krant, clubsite, opgave en VoetbalNederland samen). Dat geldt voor GESTA – SAB, SAB – HZ '75, HZ '75 – Raamsdonk, de topscorerverschillen (Teun Reijrink 5, Remco v.d. Hooven 4, Jordi van de Korput 2) en de volgorde van doelpunten in dezelfde minuut.

@@ -14,13 +14,14 @@ Statische site, geen build. Antwoord in het Nederlands, kort. Lees `README.md` e
 - Voor elke wijziging: `npm test` en `npm run validate`. Lever niets op als die falen.
 - Wat in de app staat moet kloppen. Nooit raden; bij twijfel een waarschuwing of een vraag aan mij.
 - Uitslagen hebben bewijs per bron (`hollandsevelden`, `bd`, `voetbalnl`). Tegenstrijdig = niet als feit tonen.
-- Geen krantentekst, citaten of foto's opslaan. Alleen feiten, een samenvatting in eigen woorden en een bronlink.
+- Krantentekst: sinds 29-11-2026 mogen verslagen van Kees Klijn (BD/ED) letterlijk worden overgenomen (toestemming volgens de gebruiker, intern gebruik), in `articles` van het verslag (`source`, `title`, `paragraphs`, `partial` als niet alles is aangeleverd; `## ` = tussenkop). Woord voor woord, ook typfouten. Andere bronnen: alleen feiten en een samenvatting in eigen woorden. Geen foto's opslaan.
 - "Afgeschermd" op Voetbal.nl: alleen rugnummer. Geen privégegevens. Trofee-icoon = betekenisloos, C = aanvoerder.
 
 ## Taken
 De exacte taken staan in `taken/` (begin bij `taken/README.md`). Voer ze letterlijk uit.
 
 ## Veelvoorkomende taken
+- **Man of the match:** veld `motm` in het verslag (naam uit de HHC-selectie).
 - **BD-verslag verwerken:** zet de wedstrijdregel in een tijdelijk tekstbestand en draai `node scripts/add-report.mjs --file <bestand> --url <link> --published JJJJ-MM-DD --summary "eigen woorden"` (zonder `--apply` = controle). Alleen bij een schone controle `--apply`. Verwijder het tijdelijke bestand daarna. Bij fouten: niets opslaan en mij vragen.
 - **Selectie bijwerken:** `node scripts/import-players.mjs --file lijst.txt [--replace] --apply`.
 - **Uitslag toevoegen:** `node scripts/add-result.mjs --home "<thuis>" --away "<uit>" --score N-N --source voetbalnl|bd|hollandsevelden [--ht N-N]` (zonder `--apply` = controle). Voeg nooit zelf een wedstrijd toe zonder datum uit het programma.
@@ -29,6 +30,7 @@ De exacte taken staan in `taken/` (begin bij `taken/README.md`). Voer ze letterl
 - **Doelpunten van VoetbalNederland:** `add-goals --bron voetbalnederland` (telt niet als uitslagbron). Minuut 0' = onbekend én volgorde onbetrouwbaar: gebruik dan `thuis ? Naam` / `uit ? Naam` (alleen makers). Krant, clubsite en opgave gaan voor; bij tegenstrijdige makers niets wijzigen maar vragen.
 - **Verschil met de topscorerslijst of tussen bronnen:** onze gegevens (meerdere bronnen) gaan voor; de topscorerslijst is alleen ter vergelijking. Niet opnieuw navragen.
 - **Topscorerslijst VoetbalNederland (app VNL):** momentopname in `data/topscorers.json` (`asOf`, `source`, `rows: [{player, team, goals}]`); spelling zoals op VoetbalNederland, koppeling via aliassen in `players.json`. Bouw daarna `ONTBREKENDE-DOELPUNTEN.md` opnieuw: `node scripts/dev/ontbrekende-doelpunten.mjs > ONTBREKENDE-DOELPUNTEN.md`.
+- **Aantal wedstrijden / mijlpalen (`#/aantalwedstrijden`):** eerdere seizoenen per speler in `data/career.json` (`players.<naam>.before`, `null` = onbekend); dit seizoen telt de app uit de opstellingen. Nieuwe speler in de selectie: voeg hem toe met `before: null`.
 - **Officiële stand:** `node scripts/set-standings.mjs --file stand.csv --as-of JJJJ-MM-DD --last-result JJJJ-MM-DD --source voetbalnl` (zonder `--apply` = controle).
 - **Wekelijkse update:** `node scripts/fetch-hv.mjs` (doet de GitHub Action ook).
 - **Zelf bijgehouden gegevens:** `node scripts/set-info.mjs` met `--match <id> --referee "Naam"`, `--match <id> --minute N --assist "Naam"`, `--team <id> --venue "Sportpark" --place Plaats --surface kunstgras|gras`, of `--team <id> --player "Naam" --foot links|rechts|beide` (zonder `--apply` = controle).

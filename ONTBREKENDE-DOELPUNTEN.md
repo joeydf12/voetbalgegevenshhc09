@@ -2,8 +2,8 @@
 
 Overzicht uit de data (geen bron; opnieuw op te bouwen met `node scripts/dev/ontbrekende-doelpunten.mjs`). Weet je iets, zet het achter de regel (bijv. `64. Bas Goos 1-0`) en zeg in Claude: *"verwerk ONTBREKENDE-DOELPUNTEN.md"*.
 
-## Wedstrijden zonder doelpunten (0)
-*Niets.*
+## Wedstrijden zonder doelpunten (1)
+- [ ] **29-11 · VV SVG – Dussense Boys 2-0**: nog geen doelpunten.
 
 ## Maker onbekend (0)
 *Niets.*
@@ -41,5 +41,6 @@ Overzicht uit de data (geen bron; opnieuw op te bouwen met `node scripts/dev/ont
 Wel in onze verslagen, niet op de topscorerslijst (2 of meer): Kursat Bucakli (VV HZ '75, 2), Calvin Vertriest (SAB, 2), Joris van de Bruggen (VV Riel, 2), Tom Verschueren (RKVV GESTA, 2), Joshua Paymans (VV Riel, 2), Shuburney Rosaria (VV SVG, 2), Bas Goos (VV Chaam, 2), Dani Verhoeven (SAB, 2), Jules van de Pol (SAB, 2), Joep Melis (VV SVG, 2), Jayden van Seeters (VV Raamsdonk, 2), Lars van Strien (VV Raamsdonk, 3), Owen Kramer (VV Raamsdonk, 2), Jesper Priems (SVSOS, 2), Hein de Bresser (EDN '56, 2), Thomas Dankers (SC Elshout, 2), Luuk Oomen (VV Chaam, 2), Cas van Gaalen (SAB, 2).
 
 ## Zoekhulp: per ploeg de wedstrijden met ontbrekende makers
-
+### VV SVG
+- 29-11 · VV SVG – Dussense Boys 2-0 (2 van VV SVG)
 

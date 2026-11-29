@@ -253,6 +253,14 @@
       "nrSeen": "2026-11-22"
     },
     {
+      "name": "Valentijn de Klerk",
+      "nr": 15,
+      "aliases": [
+        "Valentijn de Klerck"
+      ],
+      "nrSeen": "2026-11-08"
+    },
+    {
       "name": "Tom van Hoof",
       "nr": 16,
       "aliases": [],
@@ -270,6 +278,14 @@
       "name": "Lars Bokma",
       "nr": 17,
       "aliases": [],
+      "nrSeen": "2026-11-22"
+    },
+    {
+      "name": "Lucas van der Bruggen",
+      "nr": 18,
+      "aliases": [
+        "Lucas van de Bruggen"
+      ],
       "nrSeen": "2026-11-22"
     },
     {
@@ -297,14 +313,6 @@
       "nrSeen": null
     },
     {
-      "name": "Lucas van der Bruggen",
-      "nr": null,
-      "aliases": [
-        "Lucas van de Bruggen"
-      ],
-      "nrSeen": null
-    },
-    {
       "name": "Mats van Gestel",
       "nr": null,
       "aliases": [],
@@ -326,14 +334,6 @@
       "name": "Thom van Iersel",
       "nr": null,
       "aliases": [],
-      "nrSeen": null
-    },
-    {
-      "name": "Valentijn de Klerk",
-      "nr": null,
-      "aliases": [
-        "Valentijn de Klerck"
-      ],
       "nrSeen": null
     },
     {
@@ -391,6 +391,12 @@
       "nrSeen": "2026-11-22"
     },
     {
+      "name": "Mischa Anssems",
+      "nr": 7,
+      "aliases": [],
+      "nrSeen": "2026-11-22"
+    },
+    {
       "name": "Justin van Strien",
       "nr": 8,
       "aliases": [
@@ -407,6 +413,12 @@
     {
       "name": "Lars Krabbendam",
       "nr": 9,
+      "aliases": [],
+      "nrSeen": "2026-11-22"
+    },
+    {
+      "name": "Luuk Nieuwesteeg",
+      "nr": 10,
       "aliases": [],
       "nrSeen": "2026-11-22"
     },
@@ -443,6 +455,12 @@
       "nrSeen": "2026-11-22"
     },
     {
+      "name": "Teun Rompa",
+      "nr": 17,
+      "aliases": [],
+      "nrSeen": "2026-10-11"
+    },
+    {
       "name": "Jari Meeuwissen",
       "nr": 18,
       "aliases": [],
@@ -465,24 +483,6 @@
       "nr": 21,
       "aliases": [],
       "nrSeen": "2026-11-15"
-    },
-    {
-      "name": "Luuk Nieuwesteeg",
-      "nr": null,
-      "aliases": [],
-      "nrSeen": null
-    },
-    {
-      "name": "Mischa Anssems",
-      "nr": null,
-      "aliases": [],
-      "nrSeen": null
-    },
-    {
-      "name": "Teun Rompa",
-      "nr": null,
-      "aliases": [],
-      "nrSeen": null
     }
   ],
   "elshout": [
@@ -799,7 +799,7 @@
       "name": "Xander van Spaendonk",
       "nr": 1,
       "aliases": [],
-      "nrSeen": "2026-11-01"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Faouzi Chahid",
@@ -817,25 +817,25 @@
       "name": "Pieter Koot",
       "nr": 5,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Mike Verhagen",
       "nr": 7,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Nick Verduijn",
       "nr": 8,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Shuburney Rosaria",
       "nr": 9,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Nassreddine el Haddadi",
@@ -843,49 +843,49 @@
       "aliases": [
         "Nassr el Haddadi"
       ],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Tyren van Embricqs",
       "nr": 11,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Younes Aknin",
       "nr": 12,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Joep Melis",
       "nr": 14,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Soufiane Farid",
       "nr": 16,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Abdellah Aknin",
       "nr": 18,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Bas Melis",
       "nr": 21,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Bilal Chahid",
       "nr": 34,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Brahum Saoud",
@@ -1276,25 +1276,25 @@
       "name": "Jurek Eijkhout",
       "nr": 1,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Tigo van Hoorn",
       "nr": 2,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Lars Stevens",
       "nr": 3,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Jacco de Graaf",
       "nr": 4,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Fedde Sagt",
@@ -1306,7 +1306,7 @@
       "name": "Luuk de Rooy",
       "nr": 5,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Tom Stembord",
@@ -1318,25 +1318,25 @@
       "name": "Kevin Lensvelt",
       "nr": 6,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
+    },
+    {
+      "name": "Samuel van den Broek",
+      "nr": 7,
+      "aliases": [],
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Justin van den Oudenrijn",
       "nr": 8,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Luc Lensvelt",
       "nr": 9,
       "aliases": [],
-      "nrSeen": "2026-11-22"
-    },
-    {
-      "name": "Samuel van den Broek",
-      "nr": 10,
-      "aliases": [],
-      "nrSeen": "2026-11-15"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Sem van Tilborg",
@@ -1344,25 +1344,25 @@
       "aliases": [
         "Sem van Tilburg"
       ],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Wessel de Been",
       "nr": 12,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Joris de Kok",
       "nr": 13,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Sjoerd van Herwijnen",
       "nr": 14,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Gijs van Herwijnen",
@@ -1374,7 +1374,7 @@
       "name": "Luuk Rosendaal",
       "nr": 15,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     },
     {
       "name": "Luca Vollebregt",
@@ -1392,7 +1392,7 @@
       "name": "Yannick Lusse",
       "nr": 62,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-11-29"
     }
   ],
   "gesta": [

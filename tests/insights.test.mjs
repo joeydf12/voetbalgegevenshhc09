@@ -21,7 +21,7 @@ const VNL = {
 };
 test('periodestanden 1 en 2 komen overeen met Voetbal.nl', () => {
   for (const pid of [1, 2]) {
-    const rows = periodStandings(data.matches, data.teams, '2026-11-27', meta, pid);
+    const rows = periodStandings(data.matches.filter((m) => m.date <= '2026-11-27'), data.teams, '2026-11-27', meta, pid); // momentopname van 27-11
     for (const [team, exp] of Object.entries(VNL[pid])) {
       const r = rows.find((x) => x.team === team);
       assert.deepEqual([r.pl, r.w, r.d, r.l, r.pts, r.gf, r.ga], exp, `periode ${pid} ${team}`);

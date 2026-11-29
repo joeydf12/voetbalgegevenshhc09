@@ -161,6 +161,13 @@ export function validateData(data, { today }) {
     // Links zijn niet nodig (afspraak 27-11). Samenvatting alleen bij krant/pers, niet bij Voetbal.nl of opgave.
     if (!['voetbalnl', 'opgave', 'voetbalnederland'].includes(r.source.key) && !r.summary) warn(`${tag}: nog geen samenvatting`);
   }
+  for (const r of reports) {
+    for (const a of r.articles || []) {
+      if (!a.source || !Array.isArray(a.paragraphs) || !a.paragraphs.length || a.paragraphs.some((t) => typeof t !== 'string' || !t.trim())) err(`Verslag ${r.file}: artikel zonder bron of met lege alinea`);
+      if (a.published && !isDate(a.published)) err(`Verslag ${r.file}: ongeldige publicatiedatum`);
+    }
+    if (r.motm && !((players || {})[meta.ownTeam] || []).some((p) => [p.name, ...(p.aliases || [])].includes(r.motm))) err(`Verslag ${r.file}: man of the match ${r.motm} staat niet in de selectie`);
+  }
   const listed = new Set(data.reportIndex?.files || []);
   for (const r of reports) if (!listed.has(r.file)) err(`reports/index.json mist ${r.file} (draai node scripts/add-report.mjs of rebuild)`);
   for (const f of listed) if (!reports.some((r) => r.file === f)) err(`reports/index.json noemt ${f} maar het bestand bestaat niet`);

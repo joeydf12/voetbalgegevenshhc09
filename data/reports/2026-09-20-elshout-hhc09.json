@@ -7,7 +7,10 @@
     "home": 1,
     "away": 0
   },
-  "ht": null,
+  "ht": {
+    "home": 0,
+    "away": 0
+  },
   "goals": [
     {
       "minute": 61,
@@ -31,5 +34,25 @@
   },
   "summary": null,
   "incomplete": false,
-  "addedOn": "2026-11-27"
+  "addedOn": "2026-11-27",
+  "articles": [
+    {
+      "source": "Brabants Dagblad",
+      "via": "Clubblad HHC'09",
+      "title": "De droom van Bruinsma start met een nachtmerriescenario: ‘Ik durf mijn ambities uit te spreken’",
+      "paragraphs": [
+        "HHC’09 promoveerde slechts eenmaal. Sjoerd Bruinsma had daar als veel scorende spits een belangrijk aandeel in. Nu, in de nadagen van zijn voetballoopbaan, droomt Bruinsma nog altijd van een reprise. De start bij SC Elshout was niet hoopgevend: 1-0.",
+        "Zet Bruinsma tussen de kalklijnen, laat het fluitje van de scheidsrechter klinken: dan ben je ervan verzekerd dat de spits alles wil geven om die drie punten binnen te halen. ,,Ik ga altijd voorop in de strijd”, zegt de nu 39-jarige inwoner van Hilvarenbeek. ,,Ik durf ook mijn ambities uit te spreken. We hebben het na de winterstop heel goed gedaan, hebben de laatste acht wedstrijden niet meer verloren. Dat moeten we doortrekken, dan kunnen we meedoen om een prijs. Misschien wel om het kampioenschap, maar dan moeten we allemaal elke wedstrijd benaderen alsof we die titel kunnen pakken. Dus overtuigd zijn van wat je kunt.”",
+        "Na het pakken van die titel in 2010 verdween Bruinsma van de radar. „Sinds een paar jaar waren ze bij ons thuis verhuisd naar Hilvarenbeek. Telkens op en neer rijden, dat vond ik een gedoe. Ömer Kaya, die bij Heusden had gevoetbald, was trainer van RKDSV. Hij haalde me naar Diessen toe. Een paar jaar geleden keerde de onderwijzer terug bij HHC’09. „Opgegroeid in Oudheusden, hier zijn mijn wortels. En mijn vrienden. Dus ben ik met hen in het tweede gaan ballen.”",
+        "## Tot het gaatje gaan",
+        "Hij maakte mee dat het bestuur besloot om te stoppen met de standaardklasse. ,,Ik vond het wel jammer dat de club geen team mee op de been kon brengen.” Twee jaar later, in 2023, werd dat hersteld. ,,Toen was ik er nog niet bij, voelde me niet fit genoeg. Meer op gaan trainen, de sportschool erbij. Het seizoen daarop aangesloten.”",
+        "Zijn taak is niet alleen een brok aan ervaring toevoegen aan HHC’09. „Ook het clubgevoel: er helemaal voor willen gaan, tot aan het gaatje.” Dat loopt lang niet altijd in de pas met hoe Gen Z tegen voetbal aankijkt. ,,Dat is niet meer het belangrijkste. Het gaat om de gezelligheid, het clubgevoel. Ik kan ermee dealen. In die generatie herken ik de jonge Sjoerd. Die was toen ook altijd in voor een feestje.”",
+        "Van hosanna van de derby was na afloop geen sprake. Dik verdiend ging HHC’09 op sportpark Den Donk onderuit. Voor de rust had SC Elshout het verschil al kunnen maken, maar stond het vizier heel slecht afgesteld. Vooral Marc Verschuren mocht zichzelf dat aanrekenen. Zo schoot hij oog in oog met doelman Jeffrey van der Loo de bal niet tegen de touwen, maar tegen een reclamebord.",
+        "## Biljartlaken",
+        "De schuld geven aan een slecht veld – in het verleden had SC Elshout daar nogal eens last van – kon niet. Het lag er als een biljartlaken bij, alsof driebandgrootmeester Dick Jasper zelf de sprieten had gekortwiekt. Die puike mat is te danken aan een robotmaaier. En aan rassupporter Marinus Muskens, die er heel veel uren in steekt om de omstandigheden voor een lekker potje voetbal te optimaliseren.",
+        "Na rust had de thuisclub niet meer de wind in de rug. Toch kregen de blauw-witten de beste mogelijkheden. Eentje werd er benut, een mooi geplaatst schot van Niels van Iersel. Daarna nam HHC’09 het initiatief over, maar dreiging ging daar maar amper van uit. Bruinsma was nog het dichtst bij de gelijkmaker met een mooi geplaatst schot. Het zou te veel van het goede zijn geweest.",
+        "Zijn droom bijstellen, dat is er niet bij. Waar hij zich aan optrekt: „Het is nog een jong team, waar genoeg voetbal inzit. Dat durfden we vandaag niet te laten zien, het was te gehaast. Als we de puntjes op de i zetten, heb ik alle vertrouwen in een mooi seizoen.”"
+      ]
+    }
+  ]
 }

@@ -69,7 +69,7 @@ export function parseMatchLines(text) {
       out.goals.push({
         minute: Number(gg.min),
         extra: gg.extra ? Number(gg.extra) : 0,
-        player: name,
+        player: name === '?' ? null : name, // '?' = maker niet vermeld
         score: [Number(gg.sh), Number(gg.sa)],
         note,
         og,

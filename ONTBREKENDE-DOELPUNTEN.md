@@ -2,11 +2,11 @@
 
 Overzicht uit de data (geen bron; opnieuw op te bouwen met `node scripts/dev/ontbrekende-doelpunten.mjs`). Weet je iets, zet het achter de regel (bijv. `64. Bas Goos 1-0`) en zeg in Claude: *"verwerk ONTBREKENDE-DOELPUNTEN.md"*.
 
-## Wedstrijden zonder doelpunten (1)
-- [ ] **29-11 · VV SVG – Dussense Boys 2-0**: nog geen doelpunten.
-
-## Maker onbekend (0)
+## Wedstrijden zonder doelpunten (0)
 *Niets.*
+
+## Maker onbekend (1)
+- [ ] **29-11 · VV SVG – Dussense Boys 2-0**: (VV SVG), (VV SVG).
 
 ## Blijft onbekend (geaccepteerd) (2)
 - **27-09 · HHC '09 – VV Chaam 2-1**: 1 onbekend (Chaam geeft doelpuntenmakers niet door).
@@ -17,7 +17,7 @@ Overzicht uit de data (geen bron; opnieuw op te bouwen met `node scripts/dev/ont
 - [ ] **08-11 · VV Raamsdonk – VV Chaam 1-1**: Luuk Oomen (0-1), Coen van Avendonk (1-1).
 - [ ] **15-11 · EDN '56 – Dussense Boys 3-1**: Robin van den Broek (1-0), Teun Reijrink (2-0), Robin van den Broek (3-1).
 
-## Alleen makers bekend, volgorde en minuten niet (12)
+## Alleen makers bekend, volgorde en minuten niet (13)
 - **20-09 · EDN '56 – VV HZ '75 1-1**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
 - **20-09 · VV SVG – RKVV GESTA 1-1**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
 - **20-09 · VV Chaam – SVSOS 2-4**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
@@ -30,6 +30,7 @@ Overzicht uit de data (geen bron; opnieuw op te bouwen met `node scripts/dev/ont
 - **08-11 · VV SVG – EDN '56 2-1**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
 - **15-11 · VV HZ '75 – RKVV GESTA 0-3**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
 - **22-11 · RKVV GESTA – VV Chaam 3-4**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
+- **29-11 · VV SVG – Dussense Boys 2-0**: alleen makers bekend (Eindhovens Dagblad), geen volgorde/minuten.
 
 ## Topscorerslijst VoetbalNederland (2026-11-28): nog niet geplaatst (2)
 - [ ] **Remco v.d. Hooven** (SC Elshout): 8 op VoetbalNederland, 4 geplaatst → nog **4**.

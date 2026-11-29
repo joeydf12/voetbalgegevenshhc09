@@ -1,0 +1,61 @@
+{
+  "matchId": "svg-dussense-boys",
+  "date": "2026-11-29",
+  "home": "svg",
+  "away": "dussense-boys",
+  "result": {
+    "home": 2,
+    "away": 0
+  },
+  "ht": null,
+  "orderKnown": false,
+  "goals": [
+    {
+      "minute": null,
+      "extra": 0,
+      "player": null,
+      "team": "svg",
+      "playerTeam": "svg",
+      "score": null,
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": null,
+      "extra": 0,
+      "player": null,
+      "team": "svg",
+      "playerTeam": "svg",
+      "score": null,
+      "og": false,
+      "note": null
+    }
+  ],
+  "source": {
+    "name": "Eindhovens Dagblad",
+    "key": "pers",
+    "url": null,
+    "publishedAt": "2026-11-29"
+  },
+  "summary": "SVG domineerde op het kunstgras volgens trainer Pieter Elias, maar scoorde pas na rust. Dussense Boys won maar één van de laatste zeven competitieduels; trainer Marco de Haas was boos over de arbitrage.",
+  "incomplete": false,
+  "addedOn": "2026-11-29",
+  "articles": [
+    {
+      "source": "Eindhovens Dagblad",
+      "author": "Kees Klijn",
+      "published": "2026-11-29",
+      "partial": true,
+      "title": "Trainer SVG is een koukleum: ‘Maar ons spel was hartverwarmend’",
+      "paragraphs": [
+        "Dussense Boys is dolende; het had in de laatste zeven competitiewedstrijden maar eenmaal gewonnen. Ook op bezoek bij SVG kwam de ommekeer niet: 2-0.",
+        "SVG heeft naast het hoofdveld met natuurgras een veld met kunstgras. Dus moest er worden gevoetbald. Dat was geen pretje voor Pieter Elias, trainer van de Tilburgers. „Het was een paar graden boven nul, het waaide. En ik ben een koukleum. Door de week, als ijzervlechter, is het met dit weer al geen pretje voor me. En dan kreeg het ik vanmiddag in mijn vrije tijd nog een keer voor de kiezen.”",
+        "Maar wat hij zag, dat was hartverwarmend. „We hebben een goede wedstrijd gespeeld, nagenoeg continu gedomineerd. Ik heb mooie acties gezien, alleen vergaten we in de eerste helft te scoren.”",
+        "## 2,5 minuut uitspelen donderdag",
+        "IJs en weder dienende moet SVG komende donderdag weer aan de bak: de tweeënhalve minuut uitspelen bij SC Elshout; die wedstrijd werd een paar weken geleden gestaakt. De stand was toen 3-3.",
+        "SVG draait goed, staat vierde. Dussense Boys, dat het seizoen heel aardig startte, is aan een vrije val bezig. Die had vanmiddag kunnen worden gestopt, vond trainer Marco de Haas. „Maar de scheidsrechter en de grensrechter maakten er een potje van. Te triest voor woorden.” Hij kijkt uit naar de winterstop. „Dan kan iedereen weer fit worden.”",
+        "EDN’56 - SAB, HHC’09 - HZ’75, Chaam - Riel, SC Elshout - Raamsdonk en SVSOS - Gesta zijn afgelast vanwege het weer."
+      ]
+    }
+  ]
+}

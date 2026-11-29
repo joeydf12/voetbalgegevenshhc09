@@ -13,7 +13,7 @@
   },
   "goals": [
     {
-      "minute": 32,
+      "minute": 30,
       "extra": 0,
       "player": "Rik van de Wiel",
       "team": "hhc09",
@@ -26,7 +26,7 @@
       "note": null
     },
     {
-      "minute": 39,
+      "minute": 37,
       "extra": 0,
       "player": "Rik van de Wiel",
       "team": "hhc09",
@@ -39,7 +39,7 @@
       "note": null
     },
     {
-      "minute": 53,
+      "minute": 50,
       "extra": 0,
       "player": "Rik van de Wiel",
       "team": "hhc09",
@@ -52,7 +52,7 @@
       "note": null
     },
     {
-      "minute": 88,
+      "minute": 85,
       "extra": 0,
       "player": "Timo Willemsen",
       "team": "hhc09",
@@ -65,7 +65,7 @@
       "note": null
     },
     {
-      "minute": 90,
+      "minute": 88,
       "extra": 0,
       "player": "Melle van Loenhout",
       "team": "gesta",
@@ -79,12 +79,24 @@
     }
   ],
   "source": {
-    "name": "Voetbal.nl",
-    "key": "voetbalnl",
+    "name": "Brabants Dagblad",
+    "key": "bd",
     "url": null,
     "publishedAt": null
   },
-  "summary": null,
+  "summary": "Rik van de Wiel maakte een hattrick in Breda, een week na zijn vier doelpunten tegen SAB. Trainer Gilbert de Fijter vond dat de score bij zorgvuldiger afronden hoger had kunnen uitvallen. GESTA-trainer Dirk Godrie verweet zijn ploeg te slap verdedigen.",
   "incomplete": false,
-  "addedOn": "2026-11-27"
+  "addedOn": "2026-11-29",
+  "articles": [
+    {
+      "source": "Brabants Dagblad",
+      "via": "Clubblad HHC'09",
+      "partial": true,
+      "paragraphs": [
+        "GESTA – HHC’09 1-4 (0-2). 30. Rik van de Wiel 0-1, 37. Rik van de Wiel 0-2, 50. Rik van de Wiel 0-3, 85. Timo Willemsen 0-4, 88. Melle van Loenhout 1-4.",
+        "De ketchupfles is helemaal open bij Rik van de Wiel. Vorige week, in de met 7-0 gewonnen wedstrijd tegen SAB, scoorde de aanvaller maar liefst vier keer. Deze keer bleef hij in Breda steken op een hattrick. Trainer Gilbert de Fijter was uiteraard blij met de drie punten. Maar: ,,Als we zorgvuldiger in de afwerking waren geweest, was de uitslag nog hoger uitgevallen.”",
+        "Met twee remises tegen Riel en Dussense Boys had GESTA een beetje kleur op de wangen gekregen. Die was na afloop tegen de ploeg uit Oudheusden weer weggetrokken. „We verdedigden te slap”, vond trainer Dirk Godrie. Voorbeeld? „Wij nemen een hoekschop, de bal wordt naar voren geschoten. Dan staat die spits zomaar voor onze keeper. We lieten onze tegenstander bij vlagen te makkelijk voetballen.”"
+      ]
+    }
+  ]
 }

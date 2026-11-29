@@ -337,7 +337,12 @@ function eventsBlock(ctx, m, rep, lu) {
     ${lu ? html`<h3 class="blockh">Kaarten</h3>${cards.length ? html`<ul class="timeline">${cards.map((c) => html`<li class="${c.side} cardrow"><span class="min">–</span><span>${c.p.red ? html`<i class="kc r"></i>` : html`<i class="kc y"></i>`}</span><span class="who">${pname(c.team, c.p)} <small>${name(ctx, c.team)}</small></span></li>`)}</ul>` : empty('Geen kaarten.')}
       <h3 class="blockh">Wissels</h3><div class="subs">${['home', 'away'].map((k) => html`<div><b>${logo(lu[k].team, 18)} ${name(ctx, lu[k].team)}</b>${subs[k].in.length ? html`<p><span class="sw in">⬆</span> ${subs[k].in.map((p, i) => html`${i ? ', ' : ''}${pname(lu[k].team, p)}`)}</p><p><span class="sw out">⬇</span> ${subs[k].out.map((p, i) => html`${i ? ', ' : ''}${pname(lu[k].team, p)}`)}</p>` : html`<p class="empty">Geen wissels bekend.</p>`}</div>`)}</div>
       <p class="note">Minuten van kaarten en wissels staan niet in de bron.</p>` : ''}
-    ${rep?.summary ? html`<h3 class="blockh">Verslag</h3><p class="summary">${rep.summary}</p>` : ''}
+    ${rep?.motm ? html`<p class="motm">🏅 Man of the match: <b>${plink(ctx, ctx.meta.ownTeam, rep.motm)}</b></p>` : ''}
+    ${rep?.summary && !rep.articles?.length ? html`<h3 class="blockh">Verslag</h3><p class="summary">${rep.summary}</p>` : ''}
+    ${(rep?.articles || []).map((a) => html`<article class="fulltext"><h3 class="blockh">${a.title ?? 'Verslag'}</h3>
+      <p class="note">${a.source}${a.author ? ` · ${a.author}` : ''}${a.published ? ` · ${fmtDate(a.published)}` : ''}${a.via ? ` · via ${a.via}` : ''}</p>
+      ${a.paragraphs.map((t) => (t.startsWith('## ') ? html`<h4>${t.slice(3)}</h4>` : html`<p>${t}</p>`))}
+      ${a.partial ? html`<p class="note">Niet het volledige artikel: alleen het deel dat is aangeleverd.</p>` : ''}</article>`)}
     ${rep ? html`<p class="note">Verslag: ${rep.source.url ? html`<a href="${rep.source.url}" target="_blank" rel="noopener noreferrer">${rep.source.name}</a>` : rep.source.name}${rep.source.publishedAt ? `, ${fmtDate(rep.source.publishedAt)}` : ''}.</p>` : ''}`;
 }
 
@@ -380,15 +385,15 @@ function preview(ctx, m) {
 function reportTile(ctx, r, open = false) {
   const m = ctx.matches.find((x) => x.id === r.matchId);
   const lu = ctx.lineups.find((x) => x.matchId === r.matchId);
-  return html`<details class="reptile" ${open ? '' : ''}><summary>
+  return html`<details class="reptile" ${open ? 'open' : ''}><summary>
       <span class="rt-date">${fmtDate(r.date)}</span>
       <span class="rt-row"><span class="rt-team">${logo(r.home, 40)}<b>${name(ctx, r.home)}</b></span><span class="rt-score">${r.result.home}<i>–</i>${r.result.away}</span><span class="rt-team away"><b>${name(ctx, r.away)}</b>${logo(r.away, 40)}</span></span>
-      <span class="rt-src">${r.source.name}${r.ht ? ` · rust ${r.ht.home}-${r.ht.away}` : ''}</span>
+      <span class="rt-src">${r.articles?.length ? '📰 ' : ''}${r.articles?.[0]?.source ?? r.source.name}${r.motm ? ` · 🏅 ${r.motm}` : ''}${r.ht ? ` · rust ${r.ht.home}-${r.ht.away}` : ''}</span>
     </summary><div class="rt-body">${m ? eventsBlock(ctx, m, r, lu) : ''}<p><a class="btn alt small" href="#/match/${r.matchId}">Naar de wedstrijdpagina</a></p></div></details>`;
 }
 export function reports(ctx) {
   const list = [...ctx.reports].sort((a, b) => b.date.localeCompare(a.date) || a.matchId.localeCompare(b.matchId));
-  return html`<h1>Verslagen</h1><p class="note">Nieuwste bovenaan. Klik op een wedstrijd om het verslag te openen.</p><div class="replist big">${list.length ? list.map((r) => reportTile(ctx, r)) : empty('Nog geen verslagen.', { icon: '📰', hint: 'Verslagen komen uit het BD, clubsites en de Voetbal.nl-tijdlijn.' })}</div>`;
+  return html`<h1>Verslagen</h1><p class="note">Nieuwste bovenaan. Klik op een wedstrijd om het verslag te openen. 📰 = met volledig krantverslag.</p><div class="replist big">${list.length ? list.map((r, i) => reportTile(ctx, r, i === 0)) : empty('Nog geen verslagen.', { icon: '📰', hint: 'Verslagen komen uit het BD, clubsites en de Voetbal.nl-tijdlijn.' })}</div>`;
 }
 
 // ---------- Zoeken ----------

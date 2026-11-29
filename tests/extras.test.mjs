@@ -80,3 +80,14 @@ test('linies: som per linie = doelpunten met bekende maker', () => {
   const own = goalsByLine(idx, data.reports, data.meta.ownTeam);
   assert.ok(own.named <= g.named);
 });
+
+test('rekenhulp: onderling duel telt mee als de eigen ploeg alles wint', () => {
+  const teams = [T('a'), T('b'), T('c')];
+  const ms = [M('1', '2026-09-01', 'a', 'c', 0, 1), M('2', '2026-09-08', 'b', 'c', 1, 0), M('3', '2026-09-15', 'a', 'b', null, null)];
+  const t = titleMath(ms, teams, '2026-09-10', {}, 'totaal');
+  const b = t.rows.find((r) => r.team === 'b');
+  assert.equal(b.max, 6);
+  const r = t.rivalsIfWinsAll('a');
+  assert.equal(r.find((x) => x.team === 'b').max, 3, 'wint a van b, dan blijft b op 3');
+  assert.equal(r.find((x) => x.team === 'c').max, 3);
+});

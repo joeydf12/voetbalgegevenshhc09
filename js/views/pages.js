@@ -178,13 +178,16 @@ function titleCalc(ctx, scopeParam) {
   const t = titleMath(ctx.matches, ctx.teams, ctx.today, ctx.meta, scope);
   const me = t.rows.find((r) => r.team === own);
   const leader = t.rows[0];
-  const rival = [...t.rows].filter((r) => r.team !== own).sort((a, b) => b.max - a.max)[0];
+  const rival = t.rivalsIfWinsAll(own)[0]; // beste rivaal als HHC alles wint
+  const tied = t.rivalsIfWinsAll(own).filter((r) => r.max === me.max);
   const wed = (n) => (n === 1 ? '1 wedstrijd' : `${n} wedstrijden`);
+  const notStarted = t.rows.every((r) => r.pts === 0); // geen enkele uitslag in deze periode
   let line;
   if (t.finished) line = html`Alles is gespeeld. ${t.champion === own ? html`<b>${name(ctx, own)} heeft ${label} gewonnen.</b>` : html`${name(ctx, t.champion)} heeft ${label} gewonnen; ${name(ctx, own)} eindigde met ${me.pts} punten.`}`;
   else if (me.clinched) line = html`<b>${name(ctx, own)} is zeker van ${label}</b>: niemand kan nog bij de ${me.pts} punten komen.`;
   else if (me.out) line = html`${name(ctx, own)} kan ${label} niet meer winnen: maximaal ${me.max} punten, ${name(ctx, leader.team)} heeft er al ${leader.pts}.`;
   else if (me.zekerBij !== null) line = html`${name(ctx, own)} heeft het in eigen hand: met <b>${me.zekerBij} punten</b> uit de laatste ${wed(me.left)} is ${label} zeker, wat de rest ook doet.`;
+  else if (rival.max <= me.max) line = html`${notStarted ? 'Deze periode moet nog beginnen. ' : ''}Wint ${name(ctx, own)} alle ${wed(me.left)} (${me.max} punten), dan kan niemand er meer boven eindigen${tied.length ? `; ${tied.map((r) => name(ctx, r.team)).join(', ')} ${tied.length === 1 ? 'kan' : 'kunnen'} dan nog op gelijke punten komen` : ' en is de titel binnen'}.`;
   else line = html`Wint ${name(ctx, own)} alle ${wed(me.left)}, dan wordt het ${me.max} punten. ${name(ctx, rival.team)} kan nog op ${rival.max} komen, dus ${name(ctx, own)} heeft ook punten­verlies van anderen nodig.`;
   const status = (r) => (r.clinched ? html`<span class="bd ok wrap">🏆 zeker</span>`
     : r.out ? html`<span class="bd wrap">kan niet meer</span>`

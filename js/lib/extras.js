@@ -93,7 +93,11 @@ export function titleMath(matches, teams, today, meta, scope = 'totaal') {
     r.achter = leaderPts - r.pts;
     r.status = r.clinched ? 'zeker' : r.out ? 'kansloos' : r.zekerBij !== null ? 'eigen hand' : 'kan nog';
   }
-  return { scope, rows: list, open: open.length, finished: open.length === 0, champion: open.length === 0 ? list[0]?.team ?? null : list.find((r) => r.clinched)?.team ?? null };
+  /** Maximum van de anderen als `team` al zijn open wedstrijden wint (onderlinge duels kosten de ander dan 3 punten). */
+  const rivalsIfWinsAll = (team) => list.filter((x) => x.team !== team)
+    .map((x) => ({ team: x.team, max: x.max - 3 * open.filter((m) => (m.home === team && m.away === x.team) || (m.away === team && m.home === x.team)).length }))
+    .sort((a, b) => b.max - a.max);
+  return { scope, rows: list, rivalsIfWinsAll, open: open.length, finished: open.length === 0, champion: open.length === 0 ? list[0]?.team ?? null : list.find((r) => r.clinched)?.team ?? null };
 }
 
 // ---------- Idee 113: punten tegen boven en onder ----------

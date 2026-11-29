@@ -6,6 +6,7 @@ import { todayNL, toStr, html } from './lib/util.js';
 import * as P from './views/pages.js';
 import { playerPage } from './views/club.js';
 import { leaguePage } from './views/league.js';
+import { gamesPage } from './views/milestones.js';
 import { importView, bindImport } from './views/import.js';
 import { bindDownloads } from './views/downloads.js';
 import { accountView, feedbackView, bindTeam } from './views/team.js';
@@ -48,6 +49,7 @@ function route() {
       case 'uitslagen': return P.results(ctx, params);
       case 'topscorers': return P.scorers(ctx);
       case 'statistieken': return leaguePage(ctx);
+      case 'aantalwedstrijden': return gamesPage(ctx);
       case 'ploegen': return P.teams(ctx);
       case 'team': return P.team(ctx, seg[1], params);
       case 'speler': return playerPage(ctx, seg[1], seg.slice(2).join('/'));

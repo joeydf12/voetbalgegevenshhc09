@@ -111,6 +111,19 @@ export function validateData(data, { today }) {
     }
   }
 
+  // --- aantal wedstrijden (eerdere seizoenen)
+  if (data.career) {
+    const c = data.career;
+    if (!ids.has(c.team)) err(`career.json: onbekende ploeg ${c.team}`);
+    if (!isDate(c.seasonStart)) err('career.json: seasonStart ontbreekt of is geen datum');
+    const roster = (players || {})[c.team] || [];
+    for (const [name, v] of Object.entries(c.players || {})) {
+      if (!roster.some((p) => p.name === name)) err(`career.json: ${name} staat niet in de selectie van ${c.team}`);
+      if (v.before !== null && (!isInt(v.before) || v.before < 0)) err(`career.json: ongeldig aantal bij ${name}`);
+    }
+    for (const p of roster) if (!(p.name in (c.players || {}))) warn(`career.json: ${p.name} ontbreekt (voeg toe met before: null)`);
+  }
+
   // --- verslagen
   const repIds = new Set();
   for (const r of reports) {

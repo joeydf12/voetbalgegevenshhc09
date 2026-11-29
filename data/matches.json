@@ -1356,8 +1356,9 @@
     "away": "sab",
     "date": "2026-11-29",
     "time": "14:00",
-    "status": "scheduled",
-    "evidence": []
+    "status": "afgelast",
+    "evidence": [],
+    "note": "Afgelast op 29 november; wordt ingehaald na 13 december (datum nog niet bekend)."
   },
   {
     "id": "elshout-raamsdonk",
@@ -1365,8 +1366,9 @@
     "away": "raamsdonk",
     "date": "2026-11-29",
     "time": "14:00",
-    "status": "scheduled",
-    "evidence": []
+    "status": "afgelast",
+    "evidence": [],
+    "note": "Afgelast op 29 november; wordt ingehaald na 13 december (datum nog niet bekend)."
   },
   {
     "id": "hhc09-hz75",
@@ -1374,8 +1376,9 @@
     "away": "hz75",
     "date": "2026-11-29",
     "time": "14:00",
-    "status": "scheduled",
-    "evidence": []
+    "status": "afgelast",
+    "evidence": [],
+    "note": "Afgelast op 29 november; wordt ingehaald na 13 december (datum nog niet bekend)."
   },
   {
     "id": "svg-dussense-boys",
@@ -1384,7 +1387,14 @@
     "date": "2026-11-29",
     "time": "14:00",
     "status": "scheduled",
-    "evidence": []
+    "evidence": [
+      {
+        "source": "voetbalnl",
+        "home": 2,
+        "away": 0,
+        "retrievedAt": "2026-11-29"
+      }
+    ]
   },
   {
     "id": "chaam-riel",
@@ -1392,8 +1402,9 @@
     "away": "riel",
     "date": "2026-11-29",
     "time": "14:30",
-    "status": "scheduled",
-    "evidence": []
+    "status": "afgelast",
+    "evidence": [],
+    "note": "Afgelast op 29 november; wordt ingehaald na 13 december (datum nog niet bekend)."
   },
   {
     "id": "svsos-gesta",
@@ -1401,8 +1412,9 @@
     "away": "gesta",
     "date": "2026-11-29",
     "time": "14:30",
-    "status": "scheduled",
-    "evidence": []
+    "status": "afgelast",
+    "evidence": [],
+    "note": "Afgelast op 29 november; wordt ingehaald na 13 december (datum nog niet bekend)."
   },
   {
     "id": "elshout-svg",

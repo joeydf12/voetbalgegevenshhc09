@@ -1,0 +1,181 @@
+{
+  "matchId": "svg-dussense-boys",
+  "date": "2026-11-29",
+  "score": [
+    2,
+    0
+  ],
+  "source": {
+    "name": "Voetbal.nl",
+    "key": "voetbalnl",
+    "matchNr": null
+  },
+  "addedOn": "2026-11-29",
+  "home": {
+    "team": "svg",
+    "starters": [
+      {
+        "nr": 4,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler"
+      },
+      {
+        "nr": 5,
+        "name": "Pieter Koot"
+      },
+      {
+        "nr": 7,
+        "name": "Mike Verhagen"
+      },
+      {
+        "nr": 8,
+        "name": "Nick Verduijn"
+      },
+      {
+        "nr": 9,
+        "name": "Shuburney Rosaria"
+      },
+      {
+        "nr": 10,
+        "name": "Nassreddine el Haddadi",
+        "out": true
+      },
+      {
+        "nr": 12,
+        "name": "Younes Aknin",
+        "pos": "Middenvelder",
+        "out": true
+      },
+      {
+        "nr": 14,
+        "name": "Joep Melis",
+        "captain": true
+      },
+      {
+        "nr": 18,
+        "name": "Abdellah Aknin",
+        "out": true
+      },
+      {
+        "nr": 21,
+        "name": "Bas Melis"
+      },
+      {
+        "nr": 34,
+        "name": "Bilal Chahid"
+      }
+    ],
+    "subs": [
+      {
+        "nr": 1,
+        "name": "Xander van Spaendonk"
+      },
+      {
+        "nr": 6,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler",
+        "in": true
+      },
+      {
+        "nr": 11,
+        "name": "Tyren van Embricqs",
+        "pos": "Middenvelder",
+        "in": true
+      },
+      {
+        "nr": 16,
+        "name": "Soufiane Farid"
+      },
+      {
+        "nr": 19,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler",
+        "in": true
+      }
+    ],
+    "trainer": null
+  },
+  "away": {
+    "team": "dussense-boys",
+    "starters": [
+      {
+        "nr": 1,
+        "name": "Jurek Eijkhout"
+      },
+      {
+        "nr": 3,
+        "name": "Lars Stevens"
+      },
+      {
+        "nr": 4,
+        "name": "Jacco de Graaf"
+      },
+      {
+        "nr": 5,
+        "name": "Luuk de Rooy"
+      },
+      {
+        "nr": 8,
+        "name": "Justin van den Oudenrijn"
+      },
+      {
+        "nr": 9,
+        "name": "Luc Lensvelt"
+      },
+      {
+        "nr": 10,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler",
+        "captain": true,
+        "yellow": 1,
+        "out": true
+      },
+      {
+        "nr": 11,
+        "name": "Sem van Tilborg"
+      },
+      {
+        "nr": 12,
+        "name": "Wessel de Been",
+        "out": true
+      },
+      {
+        "nr": 13,
+        "name": "Joris de Kok"
+      },
+      {
+        "nr": 15,
+        "name": "Luuk Rosendaal"
+      }
+    ],
+    "subs": [
+      {
+        "nr": 2,
+        "name": "Tigo van Hoorn",
+        "in": true
+      },
+      {
+        "nr": 6,
+        "name": "Kevin Lensvelt",
+        "in": true
+      },
+      {
+        "nr": 7,
+        "name": "Samuel van den Broek"
+      },
+      {
+        "nr": 14,
+        "name": "Sjoerd van Herwijnen"
+      },
+      {
+        "nr": 62,
+        "name": "Yannick Lusse"
+      }
+    ],
+    "trainer": null
+  }
+}

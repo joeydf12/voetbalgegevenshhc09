@@ -241,7 +241,8 @@ export function standingsTimeline(matches, teams, today) {
 export function remainingDifficulty(matches, standRows) {
   const pos = new Map(standRows.map((r, i) => [r.team, i + 1]));
   return standRows.map((r) => {
-    const rest = matches.filter((m) => (m.home === r.team || m.away === r.team) && resolveResult(m).state !== 'ok' && m.status !== 'afgelast');
+    // Afgelast = nog in te halen: telt mee als resterende wedstrijd.
+    const rest = matches.filter((m) => (m.home === r.team || m.away === r.team) && resolveResult(m).state !== 'ok');
     const opp = rest.map((m) => pos.get(m.home === r.team ? m.away : m.home)).filter(Boolean);
     const avg = opp.length ? Math.round((opp.reduce((a, b) => a + b, 0) / opp.length) * 10) / 10 : null;
     return { team: r.team, left: rest.length, avg, top4: opp.filter((p) => p <= 4).length };
@@ -253,7 +254,7 @@ export function periodStatus(matches, teams, today, meta, periodId) {
   const p = (meta.periods || []).find((x) => x.id === periodId);
   if (!p?.from) return { started: false };
   const inP = matches.filter((m) => periodOf(m, meta) === periodId);
-  const open = inP.filter((m) => resolveResult(m).state !== 'ok' && m.status !== 'afgelast');
+  const open = inP.filter((m) => resolveResult(m).state !== 'ok'); // afgelast = nog in te halen
   const rows = periodStandings(matches, teams, today, meta, periodId);
   const ended = !!p.to && open.length === 0;
   return { started: true, ended, open, rows, champion: ended ? rows[0].team : null };

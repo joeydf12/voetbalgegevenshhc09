@@ -2,8 +2,10 @@
 import { html, fmtDate } from '../lib/util.js';
 import { leagueStats } from '../lib/league.js';
 import { officialScorers } from '../lib/stats.js';
-import { logo, formDots, section } from './ui.js';
-import { plink } from './club.js';
+import { logo, formDots, section, tlink } from './ui.js';
+import { plink, lineBars } from './club.js';
+import { topBottom, goalsByLine } from '../lib/extras.js';
+import { pickStanding } from '../lib/standings.js';
 import { barSingle } from './charts.js';
 
 const nl = (n) => (n === null || n === undefined ? '–' : String(n).replace('.', ','));
@@ -79,6 +81,17 @@ export function leaguePage(ctx) {
       ${(() => { const own = s.ironMen.filter((p) => p.team === ctx.meta.ownTeam); return stat(ctx, { icon: '🦾', label: 'Elke wedstrijd in de basis', value: `${s.ironMen.length} spelers`, who: own.length ? html`${ctx.tm.get(ctx.meta.ownTeam).name}: ${own.map((p, i) => html`${i ? ', ' : ''}${plink(ctx, p.team, p.name)}`)}` : '', sub: 'in elke opstelling van hun ploeg, op naam' }); })()}
       ${stat(ctx, { icon: '🔁', label: 'Meeste spelers gebruikt', value: s.mostUsed.value, teams: ids(s.mostUsed), sub: 'op naam in de opstellingen' })}
     </div>`)}
+
+    ${(() => { const g = goalsByLine(ctx.playerIdx, ctx.reports); return section('Doelpunten per linie', lineBars(ctx, g),
+      `Hele competitie. Linie = de positie die de maker het vaakst had in de opstellingen van Voetbal.nl. Veel ploegen vullen geen posities in, daarom is "positie onbekend" groot. ${g.noScorer ? `${g.noScorer} doelpunt(en) zonder bekende maker tellen niet mee.` : ''}`); })()}
+
+    ${(() => {
+      const stand = pickStanding(ctx.standings, ctx.matches, ctx.computed).rows;
+      const tb = topBottom(ctx.matches, stand);
+      return section('Tegen boven en onder', html`<div class="tw"><table class="stand sortable"><thead><tr><th data-type="num">#</th><th>Club</th><th data-type="num">Wed. top 6</th><th data-type="num">Pnt/wed top 6</th><th data-type="num">Wed. onder 6</th><th data-type="num">Pnt/wed onder 6</th></tr></thead><tbody>
+        ${tb.map((r) => html`<tr class="${r.team === ctx.meta.ownTeam ? 'mine' : ''}"><td class="rk" data-v="${r.pos}">${r.pos}</td><td>${tlink(ctx, r.team)}</td><td data-v="${r.top.n}">${r.top.n} <small>(${r.top.pts} pnt)</small></td><td data-v="${r.top.ppg ?? -1}"><b>${nl(r.top.ppg)}</b></td><td data-v="${r.bottom.n}">${r.bottom.n} <small>(${r.bottom.pts} pnt)</small></td><td data-v="${r.bottom.ppg ?? -1}"><b>${nl(r.bottom.ppg)}</b></td></tr>`)}
+      </tbody></table></div>`, 'Punten per wedstrijd tegen de ploegen die nu in de bovenste zes en de onderste zes staan. Wie haalt punten tegen de sterke ploegen? Klik op een kolom om te sorteren.');
+    })()}
 
     ${section('Kaarten', html`<div class="stgrid">
       ${s.fairest ? stat(ctx, { icon: '😇', label: 'Sportiefste ploeg', value: `${nl(s.fairest.perMatch)}`, teams: [s.fairest.team], sub: `kaartpunten per wedstrijd (geel 1, rood 3) · ${s.fairest.yellow} geel, ${s.fairest.red} rood` }) : ''}

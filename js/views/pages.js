@@ -5,7 +5,8 @@ import { ownGoalsList } from '../lib/stats.js';
 import { teamProfile, splitStandings } from '../lib/teamstats.js';
 import { norm } from '../lib/teams.js';
 import { periodOf, periodStandings, keyPlayers, playersOfTeam, cardStatus, playedCount, periodStatus, fairPlay, remainingDifficulty, refereeHistory } from '../lib/insights.js';
-import { logo, tlink, matchRow, formDots, sourceNote, sourceBadges, section, empty } from './ui.js';
+import { logo, tlink, matchRow, formDots, sourceNote, sourceBadges, section, empty, predictionBar } from './ui.js';
+import { predictMatch, titleMath } from '../lib/extras.js';
 import { availabilitySlot, scoutingView } from './team.js';
 import { plink, statsTab, squadTab, lineupsTab, scorersFull, usualStartersCard, rankChart, surfaceText } from './club.js';
 
@@ -70,15 +71,16 @@ export function overview(ctx) {
       <h2><span class="ic">📅</span> Volgende wedstrijd</h2>
       ${next ? html`<p class="kicker">${days === 0 ? 'Vandaag' : days === 1 ? 'Morgen' : `Over ${days} dagen`} · ${next.home === own ? 'thuis' : 'uit'}</p>
         ${matchHero(ctx, next)}
+        ${predictionBar(ctx, next, predictMatch(ctx.matches, next.home, next.away), { compact: true })}
         <div class="acts center"><a class="btn go" href="#/team/${opp}">Bekijk analyse ${name(ctx, opp)}</a><a class="btn alt" href="#/match/${next.id}">Wedstrijdpagina</a></div>`
-        : empty('Geen geplande wedstrijd gevonden.')}
+        : empty('Geen geplande wedstrijd gevonden.', { icon: '🗓️', hint: 'Tijdens de winterstop of aan het eind van het seizoen staat hier even niets.', href: '#/programma', label: 'Bekijk het programma' })}
     </section>
     <section class="card last">
       <h2><span class="ic">🕑</span> Laatste uitslag</h2>
       ${last ? html`${matchHero(ctx, last, { link: true, compact: true })}
         ${lastRep ? html`<ul class="goals mini">${lastRep.goals.filter((g) => g.playerTeam === own && !g.og).map((g) => html`<li>⚽ ${plink(ctx, own, g.player)} <small>${minute(g)}</small></li>`)}</ul>` : ''}
         ${sourceBadges(last)}
-        <div class="formrow"><span>Vorm</span>${formDots(ctx.computed.find((r) => r.team === own).form)}</div>` : empty('Nog geen uitslag.')}
+        <div class="formrow"><span>Vorm</span>${formDots(ctx.computed.find((r) => r.team === own).form)}</div>` : empty('Nog geen uitslag.', { icon: '🕑', hint: 'De eerste uitslag verschijnt na de eerste wedstrijd.' })}
     </section>
     <section class="card">
       <h2><span class="ic">📊</span> Stand ${ownRow ? html`<small class="pill">${name(ctx, own)} ${ownRank}e · ${ownRow.pts} pnt</small>` : ''}</h2>
@@ -89,7 +91,7 @@ export function overview(ctx) {
     </section>
     <section class="card">
       <h2><span class="ic">⚽</span> Topscorers ${name(ctx, own)}</h2>
-      ${kp.scorers.length ? html`<ol class="rank">${kp.scorers.map((p) => html`<li>${plink(ctx, own, p.name)}<small>${p.goals.length === 1 ? '1 goal' : `${p.goals.length} goals`} in ${playedCount(p)} gespeelde wedstrijden</small><b>${p.goals.length}</b></li>`)}</ol>` : empty('Nog geen doelpuntenmakers.')}
+      ${kp.scorers.length ? html`<ol class="rank">${kp.scorers.map((p) => html`<li>${plink(ctx, own, p.name)}<small>${p.goals.length === 1 ? '1 goal' : `${p.goals.length} goals`} in ${playedCount(p)} gespeelde wedstrijden</small><b>${p.goals.length}</b></li>`)}</ol>` : empty('Nog geen doelpuntenmakers bekend.', { icon: '⚽', hint: 'Makers komen uit verslagen en de topscorerslijst.', href: '#/topscorers', label: 'Naar topscorers' })}
       <a class="more" href="#/topscorers">Alle topscorers</a>
     </section>
     ${kp.onEdge.length ? section(html`<span class="ic">🟨</span> Op scherp`, html`<ul class="people">${kp.onEdge.map((p) => html`<li>${p.nr != null ? html`<span class="shirt sm">${p.nr}</span>` : ''}${plink(ctx, own, p.name)}<small>${p.cs.yellows} gele kaarten · bij de volgende geschorst</small></li>`)}</ul>`, 'KNVB: na de 5e, 7e, 9e en elke volgende gele kaart volgt één wedstrijd schorsing.', 'warnbox') : ''}
@@ -112,7 +114,7 @@ function standRows(ctx, rows, { showRank = true } = {}) {
 export function standings(ctx, params = new URLSearchParams()) {
   const view = params.get('view') || 'totaal';
   const periods = ctx.meta.periods || [];
-  const tabs = [['totaal', 'Totaal'], ['thuis', 'Thuis'], ['uit', 'Uit'], ...periods.map((p) => [`p${p.id}`, `${p.name}${periodStatus(ctx.matches, ctx.teams, ctx.today, ctx.meta, p.id).champion ? ' 🏆' : ''}`]), ['fairplay', 'Fair play'], ['rest', 'Restprogramma']];
+  const tabs = [['totaal', 'Totaal'], ['thuis', 'Thuis'], ['uit', 'Uit'], ...periods.map((p) => [`p${p.id}`, `${p.name}${periodStatus(ctx.matches, ctx.teams, ctx.today, ctx.meta, p.id).champion ? ' 🏆' : ''}`]), ['rekenhulp', 'Rekenhulp'], ['fairplay', 'Fair play'], ['rest', 'Restprogramma']];
   const nav = html`<nav class="tabs pills">${tabs.map(([k, l]) => html`<a class="${k === view ? 'on' : ''}" href="#/stand${k === 'totaal' ? '' : `?view=${k}`}">${l}</a>`)}</nav>`;
   const own = ctx.meta.ownTeam;
   const withForm = (rows) => rows.map((r) => ({ ...r, form: r.form ?? ctx.computed.find((c) => c.team === r.team)?.form }));
@@ -120,6 +122,8 @@ export function standings(ctx, params = new URLSearchParams()) {
   if (view === 'thuis' || view === 'uit') {
     const rows = splitStandings(ctx.matches, ctx.teams, view === 'thuis' ? 'home' : 'away');
     main = section(view === 'thuis' ? 'Thuisstand' : 'Uitstand', standRows(ctx, rows.map((r) => ({ ...r, form: null }))), 'Berekend uit alle bekende uitslagen.');
+  } else if (view === 'rekenhulp') {
+    main = titleCalc(ctx, params.get('scope') || 'totaal');
   } else if (view === 'fairplay') {
     const fp = fairPlay(ctx.lineups, ctx.teams);
     main = section('Fair play', html`<div class="tw"><table class="stand sortable"><thead><tr><th data-type="num">#</th><th>Club</th><th data-type="num">Geel</th><th data-type="num">Rood</th><th data-type="num">Punten</th><th data-type="num" class="hs">Opst.</th><th data-type="num" aria-sort="ascending">Per wed.</th></tr></thead><tbody>
@@ -133,7 +137,7 @@ export function standings(ctx, params = new URLSearchParams()) {
       'Hoe zwaar het resterende programma is: de gemiddelde huidige plek van de nog te spelen tegenstanders. Hoe lager het getal, hoe zwaarder. Klik op een kolom om te sorteren.');
   } else if (/^p\d$/.test(view)) {
     const p = periods.find((x) => `p${x.id}` === view);
-    if (!p?.from) main = section(p?.name ?? 'Periode', empty(`${p?.name ?? 'Deze periode'} is nog niet begonnen of de startdatum is nog niet bekend.`));
+    if (!p?.from) main = section(p?.name ?? 'Periode', empty(`${p?.name ?? 'Deze periode'} is nog niet begonnen of de startdatum is nog niet bekend.`, { icon: '📅', hint: 'De stand verschijnt na de eerste wedstrijd in deze periode.' }));
     else {
       const st = periodStatus(ctx.matches, ctx.teams, ctx.today, ctx.meta, p.id);
       main = html`${st.champion ? html`<div class="champ">${logo(st.champion, 48)}<div><b>🏆 Periodekampioen: ${name(ctx, st.champion)}</b><small>${st.rows[0].pts} punten in ${p.name.toLowerCase()}</small></div></div>` : ''}${section(`${p.name}`, standRows(ctx, st.rows), `${p.note ?? ''}${st.open.length ? ` · nog ${st.open.length} wedstrijd(en) te spelen in deze periode${st.open.some((m) => m.note) ? ' (waaronder inhaalwedstrijden)' : ''}` : st.ended ? ' · afgelopen' : ' · alle wedstrijden tot nu toe gespeeld'}.`)}`;
@@ -163,6 +167,38 @@ export function standings(ctx, params = new URLSearchParams()) {
   </aside></div>`;
 }
 
+// ---------- Rekenhulp kampioenschap (idee 108) ----------
+function titleCalc(ctx, scopeParam) {
+  const own = ctx.meta.ownTeam;
+  const periods = (ctx.meta.periods || []).filter((p) => p.from);
+  const scope = scopeParam === 'totaal' ? 'totaal' : Number(scopeParam.replace(/^p/, ''));
+  const label = scope === 'totaal' ? 'het kampioenschap' : `de titel in ${periods.find((p) => p.id === scope)?.name.toLowerCase() ?? 'deze periode'}`;
+  const pills = html`<nav class="seg-switch">${[['totaal', 'Kampioen'], ...periods.map((p) => [String(p.id), p.name])].map(([k, l]) => html`<a class="${String(scope) === k ? 'on' : ''}" href="#/stand?view=rekenhulp&scope=${k}">${l}</a>`)}</nav>`;
+  if (scope !== 'totaal' && !periods.some((p) => p.id === scope)) return html`${pills}${section('Rekenhulp', empty('Deze periode bestaat niet of de data zijn nog niet bekend.', { icon: '📅', hint: 'Kies hierboven een andere periode.' }))}`;
+  const t = titleMath(ctx.matches, ctx.teams, ctx.today, ctx.meta, scope);
+  const me = t.rows.find((r) => r.team === own);
+  const leader = t.rows[0];
+  const rival = [...t.rows].filter((r) => r.team !== own).sort((a, b) => b.max - a.max)[0];
+  const wed = (n) => (n === 1 ? '1 wedstrijd' : `${n} wedstrijden`);
+  let line;
+  if (t.finished) line = html`Alles is gespeeld. ${t.champion === own ? html`<b>${name(ctx, own)} heeft ${label} gewonnen.</b>` : html`${name(ctx, t.champion)} heeft ${label} gewonnen; ${name(ctx, own)} eindigde met ${me.pts} punten.`}`;
+  else if (me.clinched) line = html`<b>${name(ctx, own)} is zeker van ${label}</b>: niemand kan nog bij de ${me.pts} punten komen.`;
+  else if (me.out) line = html`${name(ctx, own)} kan ${label} niet meer winnen: maximaal ${me.max} punten, ${name(ctx, leader.team)} heeft er al ${leader.pts}.`;
+  else if (me.zekerBij !== null) line = html`${name(ctx, own)} heeft het in eigen hand: met <b>${me.zekerBij} punten</b> uit de laatste ${wed(me.left)} is ${label} zeker, wat de rest ook doet.`;
+  else line = html`Wint ${name(ctx, own)} alle ${wed(me.left)}, dan wordt het ${me.max} punten. ${name(ctx, rival.team)} kan nog op ${rival.max} komen, dus ${name(ctx, own)} heeft ook punten­verlies van anderen nodig.`;
+  const status = (r) => (r.clinched ? html`<span class="bd ok wrap">🏆 zeker</span>`
+    : r.out ? html`<span class="bd wrap">kan niet meer</span>`
+      : r.zekerBij !== null ? html`<span class="bd warn wrap" title="Heeft het in eigen hand">zeker bij +${r.zekerBij} pnt</span>`
+        : html`<span class="bd wrap">${r.left ? 'ook anderen nodig' : 'afwachten'}</span>`);
+  return html`${pills}
+    ${t.champion && t.finished ? html`<div class="champ">${logo(t.champion, 48)}<div><b>🏆 ${name(ctx, t.champion)}</b><small>${t.rows[0].pts} punten</small></div></div>` : ''}
+    ${section(`Wie kan ${label} nog winnen?`, html`<p class="calc-line">${line}</p>
+      <div class="tw"><table class="stand sortable"><thead><tr><th data-type="num">#</th><th>Club</th><th data-type="num">Pnt</th><th data-type="num">Nog</th><th data-type="num">Max.</th><th data-type="num" class="hs">Achter</th><th class="hs">Status</th></tr></thead><tbody>
+      ${t.rows.map((r, i) => html`<tr class="${r.team === own ? 'mine' : ''} ${r.out ? 'faded' : ''}"><td class="rk" data-v="${i + 1}">${i + 1}</td><td>${tlink(ctx, r.team)}<span class="ms">${status(r)}</span></td><td data-v="${r.pts}"><b>${r.pts}</b></td><td data-v="${r.left}">${r.left}</td><td data-v="${r.max}">${r.max}</td><td class="hs" data-v="${r.achter}">${r.achter ? `-${r.achter}` : '–'}</td><td class="hs">${status(r)}</td></tr>`)}
+      </tbody></table></div>`,
+      null)}<p class="note">Uit de bekende uitslagen${scope === 'totaal' ? '' : ' van deze periode (inhaalwedstrijden tellen bij hun eigen periode)'}. <b>Max.</b> = punten nu + 3 per wedstrijd die nog moet (ook afgelaste en wedstrijden zonder bekende uitslag). <b>Zeker bij +N</b> = met zoveel punten erbij is het binnen, wat de rest ook doet; door onderlinge duels kan het soms met iets minder. <b>Zeker</b> = niemand kan nog op gelijke punten komen (bij gelijke punten beslist het doelsaldo of een beslissingswedstrijd).</p>`;
+}
+
 // ---------- Programma & uitslagen ----------
 function teamFilter(ctx, sel, route) {
   return html`<div class="filter"><label>Ploeg <select onchange="location.hash='#/${route}'+(this.value?'?team='+this.value:'')"><option value="">Alle ploegen</option>${ctx.teams.map((t) => html`<option value="${t.id}" ${t.id === sel ? 'selected' : ''}>${t.name}</option>`)}</select></label></div>`;
@@ -175,13 +211,13 @@ export function schedule(ctx, params) {
   const filt = params.get('team');
   const upcoming = ctx.matches.filter((m) => m.date >= ctx.today && m.status !== 'afgelast' && resolveResult(m).state !== 'ok');
   const list = (filt ? upcoming.filter((m) => m.home === filt || m.away === filt) : upcoming).slice(0, 120);
-  return html`<h1>Programma</h1>${section(html`Komende wedstrijden`, html`${teamFilter(ctx, filt, 'programma')}${list.length ? byDay(ctx, list, ctx.meta.ownTeam) : empty('Geen wedstrijden.')}`)}`;
+  return html`<h1>Programma</h1>${section(html`Komende wedstrijden`, html`${teamFilter(ctx, filt, 'programma')}${list.length ? byDay(ctx, list, ctx.meta.ownTeam) : empty('Geen wedstrijden voor deze keuze.', { icon: '🔎', hint: 'Kies hierboven een andere ploeg of alle ploegen.' })}`)}`;
 }
 export function results(ctx, params) {
   const filt = params.get('team');
   const past = ctx.matches.filter((m) => resolveResult(m).state === 'ok' || (m.date < ctx.today && m.status !== 'afgelast')).sort((a, b) => b.date.localeCompare(a.date));
   const list = filt ? past.filter((m) => m.home === filt || m.away === filt) : past;
-  return html`<h1>Uitslagen</h1>${section('Gespeeld', html`${teamFilter(ctx, filt, 'uitslagen')}<p><button class="btn alt small" type="button" data-dl="csv:${filt || 'all'}">Download CSV</button></p>${list.length ? byDay(ctx, list, ctx.meta.ownTeam) : empty('Geen wedstrijden.')}`)}`;
+  return html`<h1>Uitslagen</h1>${section('Gespeeld', html`${teamFilter(ctx, filt, 'uitslagen')}<p><button class="btn alt small" type="button" data-dl="csv:${filt || 'all'}">Download CSV</button></p>${list.length ? byDay(ctx, list, ctx.meta.ownTeam) : empty('Geen wedstrijden voor deze keuze.', { icon: '🔎', hint: 'Kies hierboven een andere ploeg of alle ploegen.' })}`)}`;
 }
 
 // ---------- Topscorers ----------
@@ -222,13 +258,13 @@ function keyPlayersCard(ctx, id) {
     ...kp.starters.filter((p) => !kp.scorers.includes(p)).slice(0, 2).map((p) => row(p, `${p.starts}× basis${p.goals.length ? ` · ${p.goals.length} goal(s)` : ''}`)),
     ...kp.onEdge.filter((p) => !kp.scorers.some((s) => s.name === p.name)).map((p) => row(p, `🟨 ${p.cs.yellows} gele kaarten: op scherp`)),
   ];
-  return section(html`<span class="ic">🔑</span> Spelers om in de gaten te houden`, items.length ? html`<ul class="people">${items}</ul>` : empty('Nog te weinig gegevens over spelers.'),
+  return section(html`<span class="ic">🔑</span> Spelers om in de gaten te houden`, items.length ? html`<ul class="people">${items}</ul>` : empty('Nog te weinig gegevens over spelers.', { icon: '👀', hint: 'Spelers om in de gaten te houden verschijnen zodra er opstellingen en doelpunten bekend zijn.' }),
     'Op basis van verslagen (goals) en opstellingen (basisplaatsen, kaarten).');
 }
 
 export function team(ctx, id, params, lineupViewFn = lineupView) {
   const t = ctx.tm.get(id);
-  if (!t) return section('Onbekende ploeg', empty(`Ploeg "${id}" bestaat niet.`));
+  if (!t) return section('Onbekende ploeg', empty(`Ploeg "${id}" bestaat niet.`, { icon: '🔎', hint: 'Misschien is de link oud.', href: '#/ploegen', label: 'Alle ploegen' }));
   const tab = params.get('tab') || 'overzicht';
   const ms = teamMatches(ctx.matches, id);
   const reps = ctx.reports.filter((x) => x.home === id || x.away === id).sort((a, b) => b.date.localeCompare(a.date));
@@ -239,16 +275,16 @@ export function team(ctx, id, params, lineupViewFn = lineupView) {
   const upcomingM = ms.filter((m) => resolveResult(m).state !== 'ok' && m.status !== 'afgelast');
   const playedM = ms.filter((m) => resolveResult(m).state === 'ok' || m.status === 'afgelast').reverse();
   const sw = (on) => html`<div class="seg-switch" role="tablist"><a class="${on === 'programma' ? 'on' : ''}" href="#/team/${id}?tab=programma">Programma (${upcomingM.length})</a><a class="${on === 'uitslagen' ? 'on' : ''}" href="#/team/${id}?tab=uitslagen">Uitslagen (${playedM.length})</a></div>`;
-  if (tab === 'programma') body = html`${sw('programma')}${section('Programma', html`<p><button class="btn alt small" type="button" data-dl="ics:${id}">Agenda (.ics)</button></p>${upcomingM.length ? byDay(ctx, upcomingM, id) : empty('Geen wedstrijden meer gepland.')}`)}`;
-  else if (tab === 'uitslagen') body = html`${sw('uitslagen')}${section('Uitslagen', html`<p><button class="btn alt small" type="button" data-dl="csv:${id}">CSV</button></p>${playedM.length ? byDay(ctx, playedM, id) : empty('Nog geen uitslagen.')}`, 'Nieuwste bovenaan.')}`;
+  if (tab === 'programma') body = html`${sw('programma')}${section('Programma', html`<p><button class="btn alt small" type="button" data-dl="ics:${id}">Agenda (.ics)</button></p>${upcomingM.length ? byDay(ctx, upcomingM, id) : empty('Geen wedstrijden meer gepland.', { icon: '🏁', hint: 'Alles is gespeeld, of het volgende programma is nog niet bekend.' })}`)}`;
+  else if (tab === 'uitslagen') body = html`${sw('uitslagen')}${section('Uitslagen', html`<p><button class="btn alt small" type="button" data-dl="csv:${id}">CSV</button></p>${playedM.length ? byDay(ctx, playedM, id) : empty('Nog geen uitslagen.', { icon: '🕑', hint: 'Uitslagen komen elke maandag automatisch binnen.' })}`, 'Nieuwste bovenaan.')}`;
   else if (tab === 'scouting') body = scoutingView(id);
   else if (tab === 'statistieken') body = statsTab(ctx, id);
   else if (tab === 'selectie' || tab === 'spelers') body = squadTab(ctx, id);
   else if (tab === 'opstellingen') body = lineupsTab(ctx, id, lineupViewFn);
-  else if (tab === 'verslagen') body = html`<div class="replist big">${reps.length ? reps.map((r) => reportTile(ctx, r, true)) : empty('Nog geen verslagen.')}</div>`;
+  else if (tab === 'verslagen') body = html`<div class="replist big">${reps.length ? reps.map((r) => reportTile(ctx, r, true)) : empty('Nog geen verslagen van deze ploeg.', { icon: '📰', hint: 'Verslagen komen uit het BD, clubsites en de Voetbal.nl-tijdlijn.' })}</div>`;
   else if (tab === 'nieuws') {
     const items = (ctx.news.items || []).filter((n) => n.team === id);
-    body = section('Nieuws', items.length ? html`<ul class="news">${items.map((n) => html`<li><a href="${n.url}" target="_blank" rel="noopener noreferrer">${n.title}</a> <small>${n.source} · ${fmtDate(n.date)}</small>${n.summary ? html`<br>${n.summary}` : ''}</li>`)}</ul>` : empty('Nog geen nieuws opgeslagen.'));
+    body = section('Nieuws', items.length ? html`<ul class="news">${items.map((n) => html`<li><a href="${n.url}" target="_blank" rel="noopener noreferrer">${n.title}</a> <small>${n.source} · ${fmtDate(n.date)}</small>${n.summary ? html`<br>${n.summary}` : ''}</li>`)}</ul>` : empty('Nog geen nieuws opgeslagen.', { icon: '🗞️', hint: 'Nieuws over deze ploeg komt hier, met een samenvatting in eigen woorden.' }));
   } else {
     const played = ms.filter((m) => resolveResult(m).state === 'ok').slice(-5).reverse();
     const next = ms.filter((m) => m.date >= ctx.today && m.status !== 'afgelast' && resolveResult(m).state !== 'ok').slice(0, 3);
@@ -259,8 +295,8 @@ export function team(ctx, id, params, lineupViewFn = lineupView) {
       ${usualStartersCard(ctx, id)}
       ${section(html`<span class="ic">📈</span> In het kort`, html`<div class="kpis three"><div class="kpi"><b>${p.all.pts}</b><span>punten</span><small>${nl(p.ppg)} per wedstrijd</small></div><div class="kpi"><b>${p.home.pts}</b><span>thuis</span><small>${p.home.pl} gespeeld</small></div><div class="kpi"><b>${p.away.pts}</b><span>uit</span><small>${p.away.pl} gespeeld</small></div></div><a class="more" href="#/team/${id}?tab=statistieken">Alle statistieken</a>`)}
       ${h2h.length ? section(html`<span class="ic">⇄</span> Tegen ${name(ctx, ctx.meta.ownTeam)}`, html`<div class="list">${h2h.map((m) => matchRow(ctx, m, ctx.meta.ownTeam))}</div>`) : ''}
-      ${section('Laatste uitslagen', played.length ? html`<div class="list">${played.map((m) => matchRow(ctx, m, id))}</div>` : empty('Geen uitslagen bekend.'))}
-      ${section('Komende wedstrijden', next.length ? html`<div class="list">${next.map((m) => matchRow(ctx, m, id))}</div>` : empty('Geen geplande wedstrijden.'))}
+      ${section('Laatste uitslagen', played.length ? html`<div class="list">${played.map((m) => matchRow(ctx, m, id))}</div>` : empty('Geen uitslagen bekend.', { icon: '🕑', hint: 'Uitslagen komen elke maandag automatisch binnen.' }))}
+      ${section('Komende wedstrijden', next.length ? html`<div class="list">${next.map((m) => matchRow(ctx, m, id))}</div>` : empty('Geen geplande wedstrijden.', { icon: '🏁', hint: 'Het programma is af of nog niet bekend.' }))}
     </div>`;
   }
   return html`${teamHero(ctx, id)}${nav}${body}`;
@@ -270,7 +306,7 @@ export function team(ctx, id, params, lineupViewFn = lineupView) {
 function lineupSide(s, ctx, { title = true } = {}) {
   if (!s) return '';
   const head = title ? html`<h3 class="luhead">${logo(s.team, 28)}${name(ctx, s.team)}</h3>` : '';
-  if (s.missing) return html`<div class="luside">${head}${empty('Opstelling nog niet aangeleverd.')}</div>`;
+  if (s.missing) return html`<div class="luside">${head}${empty('Opstelling nog niet aangeleverd.', { icon: '📋', hint: 'Een screenshot uit de Voetbal.nl-app is genoeg.' })}</div>`;
   const row = (p) => html`<li class="${p.in ? 'in' : ''}"><span class="shirt sm">${p.nr ?? ''}</span><span class="pn">${p.name ? plink(ctx, s.team, p.name) : html`<i>${p.unknown ? 'naam niet bekend' : 'afgeschermd'}</i>`}${p.captain ? html` <b class="cap" title="Aanvoerder">C</b>` : ''}${p.pos ? html` <small>${p.pos}</small>` : ''}</span><span class="ev">${p.yellow === 1 ? html`<i class="kc y" title="Gele kaart"></i>` : ''}${p.yellow >= 2 ? html`<i class="kc y"></i><i class="kc y"></i>` : ''}${p.red || p.yellow >= 2 ? html`<i class="kc r" title="${p.yellow >= 2 ? 'Rood na twee keer geel' : 'Rode kaart'}"></i>` : ''}${p.out ? html`<i class="sw out" title="Gewisseld">⬇</i>` : ''}${p.in ? html`<i class="sw in" title="Ingevallen">⬆</i>` : ''}</span></li>`;
   return html`<div class="luside">${head}<p class="lusub">Basis</p><ul class="lu">${s.starters.map(row)}</ul><p class="lusub">Wissels</p><ul class="lu">${s.subs.map(row)}</ul>${s.incomplete ? html`<p class="note">Onvolledig aangeleverd.</p>` : ''}${s.trainer ? html`<p class="note">Trainer: ${s.trainer}</p>` : ''}</div>`;
 }
@@ -294,7 +330,7 @@ function eventsBlock(ctx, m, rep, lu) {
   return html`
     <h3 class="blockh">Doelpunten</h3>
     ${goals.length ? html`<ul class="timeline">${goals.map((g) => html`<li class="${sideOf(g.team)}"><span class="min">${minute(g)}</span><span class="ball">⚽</span><span class="sc">${g.score ? `${g.score[0]}-${g.score[1]}` : ''}</span><span class="who">${g.player ? plink(ctx, g.playerTeam, g.player) : html`<i>onbekend</i>`}${g.og ? ' (e.d.)' : ''}${g.note && !g.og ? html` <small>(${g.note})</small>` : ''}${g.assist ? html` <small class="assist">assist ${plink(ctx, g.playerTeam, g.assist)}</small>` : ''}</span></li>`)}</ul>`
-      : resolveResult(m).state === 'ok' && resolveResult(m).home + resolveResult(m).away === 0 ? empty('Geen doelpunten.') : empty('Doelpuntenmakers nog niet bekend.')}
+      : resolveResult(m).state === 'ok' && resolveResult(m).home + resolveResult(m).away === 0 ? empty('Geen doelpunten.') : empty('Doelpuntenmakers nog niet bekend.', { icon: '❓', hint: 'Staan ze in een verslag of de app? Geef ze door.' })}
     ${lu ? html`<h3 class="blockh">Kaarten</h3>${cards.length ? html`<ul class="timeline">${cards.map((c) => html`<li class="${c.side} cardrow"><span class="min">–</span><span>${c.p.red ? html`<i class="kc r"></i>` : html`<i class="kc y"></i>`}</span><span class="who">${pname(c.team, c.p)} <small>${name(ctx, c.team)}</small></span></li>`)}</ul>` : empty('Geen kaarten.')}
       <h3 class="blockh">Wissels</h3><div class="subs">${['home', 'away'].map((k) => html`<div><b>${logo(lu[k].team, 18)} ${name(ctx, lu[k].team)}</b>${subs[k].in.length ? html`<p><span class="sw in">⬆</span> ${subs[k].in.map((p, i) => html`${i ? ', ' : ''}${pname(lu[k].team, p)}`)}</p><p><span class="sw out">⬇</span> ${subs[k].out.map((p, i) => html`${i ? ', ' : ''}${pname(lu[k].team, p)}`)}</p>` : html`<p class="empty">Geen wissels bekend.</p>`}</div>`)}</div>
       <p class="note">Minuten van kaarten en wissels staan niet in de bron.</p>` : ''}
@@ -305,7 +341,7 @@ function eventsBlock(ctx, m, rep, lu) {
 // ---------- Wedstrijdpagina ----------
 export function match(ctx, id) {
   const m = ctx.matches.find((x) => x.id === id);
-  if (!m) return section('Onbekende wedstrijd', empty(`Wedstrijd "${id}" bestaat niet.`));
+  if (!m) return section('Onbekende wedstrijd', empty(`Wedstrijd "${id}" bestaat niet.`, { icon: '🔎', hint: 'Misschien is de link oud.', href: '#/programma', label: 'Naar het programma' }));
   const r = resolveResult(m);
   const rep = ctx.reports.find((x) => x.matchId === id);
   const lu = ctx.lineups.find((x) => x.matchId === id);
@@ -318,8 +354,8 @@ export function match(ctx, id) {
     : '';
   if (upcoming) return html`${hero}${refBox}${availabilitySlot(ctx, m)}${preview(ctx, m)}`;
   const center = html`<div class="mcol center">${section('Wedstrijdverloop', eventsBlock(ctx, m, rep, lu))}</div>`;
-  const left = html`<div class="mcol home">${section(html`Opstelling`, lu ? lineupSide(lu.home, ctx) : empty('Geen opstelling.'))}</div>`;
-  const right = html`<div class="mcol away">${section(html`Opstelling`, lu ? lineupSide(lu.away, ctx) : empty('Geen opstelling.'))}</div>`;
+  const left = html`<div class="mcol home">${section(html`Opstelling`, lu ? lineupSide(lu.home, ctx) : empty('Geen opstelling bekend.', { icon: '📋', hint: 'Komt van een screenshot uit de Voetbal.nl-app.' }))}</div>`;
+  const right = html`<div class="mcol away">${section(html`Opstelling`, lu ? lineupSide(lu.away, ctx) : empty('Geen opstelling bekend.', { icon: '📋', hint: 'Komt van een screenshot uit de Voetbal.nl-app.' }))}</div>`;
   return html`${hero}
     <div class="mtabs" role="tablist"><button type="button" data-mt="center" class="on">Verloop</button><button type="button" data-mt="home">${logo(m.home, 18)} ${name(ctx, m.home)}</button><button type="button" data-mt="away">${logo(m.away, 18)} ${name(ctx, m.away)}</button></div>
     <div class="mgrid" data-show="center">${left}${center}${right}</div>${refBox}`;
@@ -330,10 +366,10 @@ function preview(ctx, m) {
     const p = teamProfile(ctx.matches, id);
     const last = p.played.slice(-5).map((x) => (x.gf > x.ga ? 'W' : x.gf === x.ga ? 'D' : 'L'));
     const sp = id === m.home ? p.home : p.away;
-    return html`<div class="pv">${tlink(ctx, id)}${p.all.pl ? html`<div class="formrow">${formDots(last)}</div><dl class="facts"><dt>Punten per wedstrijd</dt><dd>${nl(p.ppg)}</dd><dt>Doelpunten per wedstrijd</dt><dd>${nl(p.gfPer)} voor · ${nl(p.gaPer)} tegen</dd><dt>${id === m.home ? 'Thuis' : 'Uit'}</dt><dd>${sp.pl} gespeeld · ${sp.pts} pnt</dd></dl>` : empty('Geen uitslagen bekend.')}</div>`;
+    return html`<div class="pv">${tlink(ctx, id)}${p.all.pl ? html`<div class="formrow">${formDots(last)}</div><dl class="facts"><dt>Punten per wedstrijd</dt><dd>${nl(p.ppg)}</dd><dt>Doelpunten per wedstrijd</dt><dd>${nl(p.gfPer)} voor · ${nl(p.gaPer)} tegen</dd><dt>${id === m.home ? 'Thuis' : 'Uit'}</dt><dd>${sp.pl} gespeeld · ${sp.pts} pnt</dd></dl>` : empty('Nog geen uitslagen van deze ploeg.', { icon: '🕑', hint: 'Na de eerste wedstrijd staat hier de vorm.' })}</div>`;
   };
   const h2h = headToHead(ctx.matches, m.home, m.away).filter((x) => x.id !== m.id && resolveResult(x).state === 'ok');
-  return section('Voorbeschouwing', html`<div class="two">${side(m.home)}${side(m.away)}</div>${h2h.length ? html`<h3 class="blockh">Eerder dit seizoen</h3><div class="list">${h2h.map((x) => matchRow(ctx, x, ctx.meta.ownTeam))}</div>` : ''}`, 'Op basis van de bekende uitslagen van dit seizoen.');
+  return section('Voorbeschouwing', html`${predictionBar(ctx, m, predictMatch(ctx.matches, m.home, m.away))}<div class="two">${side(m.home)}${side(m.away)}</div>${h2h.length ? html`<h3 class="blockh">Eerder dit seizoen</h3><div class="list">${h2h.map((x) => matchRow(ctx, x, ctx.meta.ownTeam))}</div>` : ''}`, 'Op basis van de bekende uitslagen van dit seizoen.');
 }
 
 // ---------- Verslagen ----------
@@ -349,18 +385,18 @@ function reportTile(ctx, r, open = false) {
 }
 export function reports(ctx) {
   const list = [...ctx.reports].sort((a, b) => b.date.localeCompare(a.date) || a.matchId.localeCompare(b.matchId));
-  return html`<h1>Verslagen</h1><p class="note">Nieuwste bovenaan. Klik op een wedstrijd om het verslag te openen.</p><div class="replist big">${list.length ? list.map((r) => reportTile(ctx, r)) : empty('Nog geen verslagen.')}</div>`;
+  return html`<h1>Verslagen</h1><p class="note">Nieuwste bovenaan. Klik op een wedstrijd om het verslag te openen.</p><div class="replist big">${list.length ? list.map((r) => reportTile(ctx, r)) : empty('Nog geen verslagen.', { icon: '📰', hint: 'Verslagen komen uit het BD, clubsites en de Voetbal.nl-tijdlijn.' })}</div>`;
 }
 
 // ---------- Zoeken ----------
 export function search(ctx, params) {
   const q = norm(params.get('q') || '');
-  if (!q) return section('Zoeken', empty('Typ een ploeg- of spelersnaam.'));
+  if (!q) return section('Zoeken', empty('Typ een ploeg- of spelersnaam.', { icon: '🔎', hint: 'Een deel van de naam is genoeg, bijvoorbeeld "Linden" of "Elshout".' }));
   const teams = ctx.teams.filter((t) => [t.name, ...(t.aliases || [])].some((a) => norm(a).includes(q)));
   const people = [...ctx.playerIdx.values()].filter((p) => norm(p.name).includes(q)).slice(0, 50);
   return html`<h1>Zoeken: "${params.get('q')}"</h1>
-    ${section('Ploegen', teams.length ? html`<ul class="people">${teams.map((t) => html`<li>${tlink(ctx, t.id)}</li>`)}</ul>` : empty('Geen ploegen gevonden.'))}
-    ${section('Spelers', people.length ? html`<ul class="people">${people.map((p) => html`<li>${logo(p.team, 22)}${plink(ctx, p.team, p.name)}<small>${name(ctx, p.team)} · ${p.apps.length} wedstr. · ${p.goals.length} goals</small></li>`)}</ul>` : empty('Geen spelers gevonden.'))}`;
+    ${section('Ploegen', teams.length ? html`<ul class="people">${teams.map((t) => html`<li>${tlink(ctx, t.id)}</li>`)}</ul>` : empty('Geen ploegen gevonden.', { icon: '🔎', hint: 'Probeer een kortere zoekterm.' }))}
+    ${section('Spelers', people.length ? html`<ul class="people">${people.map((p) => html`<li>${logo(p.team, 22)}${plink(ctx, p.team, p.name)}<small>${name(ctx, p.team)} · ${p.apps.length} wedstr. · ${p.goals.length} goals</small></li>`)}</ul>` : empty('Geen spelers gevonden.', { icon: '🔎', hint: 'Probeer alleen de achternaam. Spelers die op Voetbal.nl afgeschermd zijn, staan er niet in.' }))}`;
 }
 
 // ---------- Over ----------

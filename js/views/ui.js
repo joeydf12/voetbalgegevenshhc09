@@ -51,5 +51,27 @@ export function sourceBadges(m) {
 }
 
 export const section = (title, body, note, cls = '') => html`<section class="card ${cls}"><h2>${title}</h2>${note ? html`<p class="note">${note}</p>` : ''}${body}</section>`;
-export const empty = (t) => html`<p class="empty">${t}</p>`;
+/**
+ * Lege staat (idee 138): wat ontbreekt, waarom, en wat je kunt doen.
+ * empty('tekst') blijft werken; met opties wordt het een vriendelijk blok met icoon, uitleg en eventueel een link.
+ */
+export const empty = (t, { icon = null, hint = null, href = null, label = null } = {}) => (icon || hint || href
+  ? html`<div class="emptybox">${icon ? html`<span class="eb-ic" aria-hidden="true">${icon}</span>` : ''}<div><p class="empty">${t}</p>${hint ? html`<small>${hint}</small>` : ''}${href ? html`<a class="more" href="${href}">${label ?? 'Bekijken'}</a>` : ''}</div></div>`
+  : html`<p class="empty">${t}</p>`);
+
+/** Voorspelbalk (idee 102): kans op thuiswinst, gelijk en uitwinst, met directe labels. */
+export function predictionBar(ctx, m, p, { compact = false } = {}) {
+  if (!p) return '';
+  const nm = (id) => ctx.tm.get(id)?.name ?? id;
+  const pc = (v) => (v < 1 ? '<1%' : `${v}%`);
+  const fav = p.home >= p.away && p.home >= p.draw ? m.home : p.away > p.home && p.away >= p.draw ? m.away : null;
+  return html`<div class="pred ${compact ? 'compact' : ''}">
+    ${compact ? '' : html`<p class="pred-h"><b>Voorspelling</b> <small>${fav ? html`favoriet: ${nm(fav)}` : 'geen duidelijke favoriet'} · meest waarschijnlijk ${p.likely.home}-${p.likely.away}</small></p>`}
+    <div class="pred-track" role="img" aria-label="Kans: ${nm(m.home)} wint ${p.home}%, gelijk ${p.draw}%, ${nm(m.away)} wint ${p.away}%">
+      <span class="seg ph" style="flex:${Math.max(p.home, 1)}"></span><span class="seg pd" style="flex:${Math.max(p.draw, 1)}"></span><span class="seg pa" style="flex:${Math.max(p.away, 1)}"></span>
+    </div>
+    <div class="pred-l"><span><i class="dot ph"></i>${nm(m.home)} <b>${pc(p.home)}</b></span><span><i class="dot pd"></i>Gelijk <b>${pc(p.draw)}</b></span><span><i class="dot pa"></i>${nm(m.away)} <b>${pc(p.away)}</b></span></div>
+    ${compact ? '' : html`<p class="note">Schatting, geen zekerheid: berekend uit de doelpunten voor en tegen van beide ploegen in ${p.basis.matches} bekende uitslagen (laatste 5 wedstrijden tellen dubbel) en het thuisvoordeel in deze competitie (${String(p.basis.homeAdv).replace('.', ',')} doelpunt per wedstrijd). Verwachte doelpunten: ${String(p.xgHome).replace('.', ',')} – ${String(p.xgAway).replace('.', ',')}.</p>`}
+  </div>`;
+}
 export { html, raw };

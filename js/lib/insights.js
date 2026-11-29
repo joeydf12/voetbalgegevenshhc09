@@ -64,7 +64,7 @@ export function buildPlayerIndex({ players, lineups, reports }) {
         if (!p.name) return;
         if (role === 'wissel' && !p.in) return; // niet ingevallen = niet gespeeld
         const e = get(s.team, p.name);
-        e.apps.push({ matchId: l.matchId, date: l.date, opp, home: side === 'home', role, nr: p.nr ?? null, out: !!p.out, yellow: p.yellow || 0, red: p.red || p.yellow >= 2 ? 1 : 0, captain: !!p.captain });
+        e.apps.push({ matchId: l.matchId, date: l.date, opp, home: side === 'home', role, nr: p.nr ?? null, pos: p.pos ?? null, out: !!p.out, yellow: p.yellow || 0, red: p.red || p.yellow >= 2 ? 1 : 0, captain: !!p.captain });
         // Twee keer geel in één wedstrijd = rood (KNVB); telt als rode kaart, niet als twee gele.
         const red = p.red || p.yellow >= 2;
         e.yellow += p.yellow === 1 ? 1 : 0; e.red += red ? 1 : 0;

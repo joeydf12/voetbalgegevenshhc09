@@ -21,7 +21,7 @@ test('seed + validate: 0 fouten', () => {
 test('validate vangt kapotte data (uitslag voor toekomstige wedstrijd, onbekende ploeg, dubbele combinatie)', () => {
   const d = tmp();
   const ms = rj(d, 'matches.json');
-  ms.find((m) => m.id === 'hhc09-hz75').evidence = [{ source: 'bd', home: 1, away: 0, retrievedAt: '2026-11-26' }];
+  ms.find((m) => m.id === 'hhc09-gesta').evidence = [{ source: 'bd', home: 1, away: 0, retrievedAt: '2026-11-26' }];
   ms.push({ ...ms[0], id: 'dubbel' });
   ms.push({ id: 'x', home: 'nope', away: 'riel', date: '2026-12-01', status: 'scheduled', evidence: [] });
   fs.writeFileSync(path.join(d, 'matches.json'), JSON.stringify(ms));
@@ -132,7 +132,7 @@ test('add-result: slaat op, bevestigt, weigert conflict, toekomst en onbekende p
   assert.match(ok.stdout, /bevestigd door 2 bronnen/);
   const bad = run('scripts/add-result.mjs', ['--home', "HHC '09", '--away', 'SAB', '--source', 'hollandsevelden', '--score', '3-0', '--apply'], d);
   assert.equal(bad.status, 1); assert.match(bad.stderr, /Tegenstrijdig/);
-  assert.equal(run('scripts/add-result.mjs', ['--home', "HHC '09", '--away', 'VV HZ \'75', '--source', 'bd', '--score', '1-0', '--apply'], d).status, 1, 'toekomst');
+  assert.equal(run('scripts/add-result.mjs', ['--home', "HHC '09", '--away', 'RKVV GESTA', '--source', 'bd', '--score', '1-0', '--apply'], d).status, 1, 'toekomst');
   assert.equal(run('scripts/add-result.mjs', ['--home', 'Nergens', '--away', 'SAB', '--source', 'bd', '--score', '1-0'], d).status, 1);
   assert.equal(run('scripts/add-result.mjs', ['--home', 'SAB', '--away', "HHC '09", '--source', 'bd', '--score', '1-0'], d).status, 1, 'omgekeerde volgorde is een andere wedstrijd (14 maart, toekomst)');
 });

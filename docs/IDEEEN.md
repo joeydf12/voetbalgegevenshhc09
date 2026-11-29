@@ -127,7 +127,7 @@ Alles moet gebaseerd blijven op echte bronnen: wat we niet weten, tonen we niet 
 
 ## Wedstrijddag
 101. ⭐ Automatische voorbeschouwing: vorm, heenduel en topscorers van beide ploegen op één kaart.
-102. Voorspelling per wedstrijd (kans op winst/gelijk/verlies) op basis van vorm en doelsaldo.
+102. ✅ Voorspelling per wedstrijd (kans op winst/gelijk/verlies) op basis van vorm en doelsaldo. *(wedstrijdpagina en overzicht)*
 103. ⭐ Voorspellingsspel onder teamleden: uitslag raden, met ranglijst over het seizoen.
 104. Live-modus op wedstrijddag: staf tikt doelpunten in, de rest volgt mee.
 105. Live stand: ranglijst met tussenstanden van lopende wedstrijden.
@@ -135,12 +135,12 @@ Alles moet gebaseerd blijven op echte bronnen: wat we niet weten, tonen we niet 
 
 ## Stand en competitie
 107. ⭐ Kruistabel: alle onderlinge uitslagen in één matrix.
-108. Rekenhulp: hoeveel punten nog nodig voor periodetitel of kampioenschap (wiskundig zeker).
+108. ✅ Rekenhulp: hoeveel punten nog nodig voor periodetitel of kampioenschap (wiskundig zeker). *(Stand → Rekenhulp)*
 109. Stand terugspoelen per speelronde met een schuifbalk.
 110. Ranglijst van ruststanden (wie staat er bij rust het best voor).
 111. Ranglijst van alleen de tweede helften.
 112. Aparte vormlijst thuis en uit.
-113. Punten tegen de bovenste zes tegenover de onderste zes.
+113. ✅ Punten tegen de bovenste zes tegenover de onderste zes. *(ploeg-statistieken en Statistieken)*
 114. Ronde van de week: alle uitslagen van de zondag met de opvallendste feiten.
 115. ⭐ Elftal van de week en van de maand (uit opstellingen en doelpunten).
 
@@ -149,7 +149,7 @@ Alles moet gebaseerd blijven op echte bronnen: wat we niet weten, tonen we niet 
 117. Duo's: welke spelers het vaakst samen scoren of elkaar aangeven.
 118. ⭐ Winstpercentage met en zonder een speler in de basis.
 119. Supersubs: invallers die scoren.
-120. Doelpunten per linie (aanval, middenveld, verdediging).
+120. ✅ Doelpunten per linie (aanval, middenveld, verdediging). *(ploeg-statistieken en Statistieken)*
 121. Seizoenskaart per speler als deelbare afbeelding.
 122. Debutanten: eerste wedstrijd van een nieuwe speler markeren.
 123. Wanneer vallen de kaarten (per kwartier).
@@ -171,7 +171,7 @@ Alles moet gebaseerd blijven op echte bronnen: wat we niet weten, tonen we niet 
 135. "Laatst bijgewerkt" met datum en tijd zichtbaar.
 136. Tab en sortering in de link, zodat je precies die weergave kunt delen.
 137. Print- of PDF-versie van een ploegdossier voor de wedstrijdbespreking.
-138. Vriendelijkere lege schermen ("nog geen opstelling bekend").
+138. ✅ Vriendelijkere lege schermen ("nog geen opstelling bekend").
 139. Relatieve datums ("vorige zondag", "over 6 dagen").
 140. Sneltoetsen op de computer (/ voor zoeken).
 

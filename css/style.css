@@ -461,3 +461,42 @@ th[data-kind="text"][aria-sort="descending"]::after{content:"▼ Z–A"}
 .st-s{margin:0;color:var(--mut);font-size:.8rem}
 .st .form i{width:20px;height:20px;line-height:20px;font-size:.7rem}
 @media (max-width:640px){.stgrid{grid-template-columns:1fr 1fr;gap:8px}.st{padding:10px}.st-v{font-size:1.6rem}.st-team{font-size:.82rem}}
+
+/* ---------- Lege staat (idee 138) ---------- */
+.emptybox{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1px dashed var(--line);border-radius:12px;background:rgba(0,0,0,.12)}
+.emptybox .eb-ic{font-size:1.5rem;line-height:1;flex:none;width:2rem;text-align:center}
+.emptybox .empty{margin:0 0 2px;color:var(--ink);font-weight:600}
+.emptybox small{display:block;color:var(--mut)}
+.emptybox .more{display:inline-block;margin-top:6px}
+
+/* ---------- Voorspelling (idee 102) ---------- */
+.pred{margin:12px 0 16px}
+.pred.compact{margin:10px auto 4px;max-width:520px}
+.pred-h{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;margin:0 0 8px}
+.pred-h small{color:var(--mut)}
+.pred-track{display:flex;gap:2px;height:14px;border-radius:7px;overflow:hidden;background:var(--line2)}
+.seg.ph,.dot.ph{background:#6E74F2}
+.seg.pd,.dot.pd{background:#8a90b8}
+.seg.pa,.dot.pa{background:#D9780F}
+.pred-l{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:6px;font-size:.88rem;color:var(--mut)}
+.pred-l b{color:#fff}
+.pred .note{margin-top:8px}
+
+/* ---------- Rekenhulp (idee 108) ---------- */
+.calc-line{font-size:1.05rem;margin:0 0 12px}
+tr.faded td{opacity:.55}
+
+/* ---------- Doelpunten per linie (idee 120) ---------- */
+.lbars{display:grid;gap:10px}
+.lbar{display:grid;grid-template-columns:8.5rem 1fr 2.5rem;gap:4px 10px;align-items:center}
+.lb-l{font-weight:600}
+.lb-t{height:12px;border-radius:6px;background:var(--line2);overflow:hidden}
+.lb-t i{display:block;height:100%;background:#6E74F2;border-radius:6px}
+.lbar.unk .lb-t i{background:#5a6190}
+.lbar.unk .lb-l{color:var(--mut);font-weight:400}
+.lbar b{font:800 1.1rem var(--display);text-align:right;font-variant-numeric:tabular-nums}
+.lbar small{grid-column:2/4;color:var(--mut);font-size:.82rem}
+@media (max-width:640px){.lbar{grid-template-columns:6.5rem 1fr 2rem}.lbar small{grid-column:1/4}}
+.bd.wrap{white-space:normal;display:inline-block;line-height:1.25}
+.ms{display:none}
+@media (max-width:640px){.ms{display:block;margin-top:4px}}

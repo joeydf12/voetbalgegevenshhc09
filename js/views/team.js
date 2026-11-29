@@ -123,7 +123,7 @@ function bindFeedback(el, ctx) {
       </form>
       ${groups.size ? [...groups].map(([mid, list]) => html`<h3>${mid ? mname(mid) : 'Algemeen'}</h3>${list.map((f) => html`<article class="fb">
           <p class="note">${who.get(f.member_id)?.name ?? 'Onbekend'}${roleLabel(who.get(f.member_id)?.role)} · ${fmtDate(f.created_at.slice(0, 10))}${f.rating ? ` · ${'★'.repeat(f.rating)}${'☆'.repeat(5 - f.rating)}` : ''}</p>
-          <p class="fbbody">${f.body}</p>${f.member_id === me.id ? html`<button type="button" class="btn alt small" data-del="${f.id}">Verwijderen</button>` : ''}</article>`)}`) : empty('Nog geen feedback.')}`);
+          <p class="fbbody">${f.body}</p>${f.member_id === me.id ? html`<button type="button" class="btn alt small" data-del="${f.id}">Verwijderen</button>` : ''}</article>`)}`) : empty('Nog geen feedback.', { icon: '💬', hint: 'Schrijf hierboven het eerste bericht.' })}`);
     const form = el.querySelector('#fbform'); const msg = form.querySelector('.msg'); const ta = form.querySelector('textarea');
     ta.oninput = () => { form.querySelector('.cnt').textContent = `${[...ta.value.trim()].length} / ${FEEDBACK_MAX}`; };
     form.onsubmit = async (e) => {
@@ -160,7 +160,7 @@ function bindScouting(el, ctx) {
     fill(el, html`<h2>${T}</h2><p class="note">Notities over ${ctx.tm.get(team).name}: wat valt op, waar liggen kansen. Alleen zichtbaar voor ingelogde teamleden.</p>
       <form class="tsform" id="scform"><label>Onderwerp<select name="topic">${Object.entries(TOPICS).map(([k, l]) => html`<option value="${k}">${l}</option>`)}</select></label>
         <label>Notitie <small class="cnt">0 / 2000</small><textarea name="body" rows="3" maxlength="2000" required></textarea></label><button class="btn">Toevoegen</button><p class="msg" role="status"></p></form>
-      ${groups.length ? groups.map(([k, list]) => html`<h3 class="blockh">${TOPICS[k]}</h3>${list.map((n) => html`<article class="fb"><p class="fbbody">${n.body}</p><p class="note">${who.get(n.member_id)?.name ?? 'Onbekend'} · ${fmtDate(n.created_at.slice(0, 10))}${n.member_id === me.id ? html` · <button type="button" class="btn alt small" data-del="${n.id}">Verwijderen</button>` : ''}</p></article>`)}`) : empty('Nog geen notities.')}`);
+      ${groups.length ? groups.map(([k, list]) => html`<h3 class="blockh">${TOPICS[k]}</h3>${list.map((n) => html`<article class="fb"><p class="fbbody">${n.body}</p><p class="note">${who.get(n.member_id)?.name ?? 'Onbekend'} · ${fmtDate(n.created_at.slice(0, 10))}${n.member_id === me.id ? html` · <button type="button" class="btn alt small" data-del="${n.id}">Verwijderen</button>` : ''}</p></article>`)}`) : empty('Nog geen notities over deze tegenstander.', { icon: '📝', hint: 'Notities zijn alleen zichtbaar voor ingelogde teamleden.' })}`);
     const form = el.querySelector('#scform'); const msg = form.querySelector('.msg'); const ta = form.querySelector('textarea');
     ta.oninput = () => { form.querySelector('.cnt').textContent = `${[...ta.value.trim()].length} / 2000`; };
     form.onsubmit = async (e) => {

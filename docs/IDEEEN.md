@@ -1,4 +1,4 @@
-# 100 ideeën voor de teamomgeving
+# 150 ideeën voor de teamomgeving
 
 ✅ = zit er al in · 🔧 = gebouwd, wacht op gegevens · ⭐ = top 10 om als eerste te bouwen. (Bijgewerkt 27-11-2026.)
 Alles moet gebaseerd blijven op echte bronnen: wat we niet weten, tonen we niet als feit.
@@ -122,3 +122,69 @@ Alles moet gebaseerd blijven op echte bronnen: wat we niet weten, tonen we niet 
 98. Delen van een uitslag als afbeelding voor WhatsApp of Instagram.
 99. ⭐ Agenda-abonnement (ics-link die zichzelf bijwerkt).
 100. Toegankelijkheid: grotere tekst-optie en schermlezer-test.
+
+# 50 extra ideeën (29 nov 2026)
+
+## Wedstrijddag
+101. ⭐ Automatische voorbeschouwing: vorm, heenduel en topscorers van beide ploegen op één kaart.
+102. Voorspelling per wedstrijd (kans op winst/gelijk/verlies) op basis van vorm en doelsaldo.
+103. ⭐ Voorspellingsspel onder teamleden: uitslag raden, met ranglijst over het seizoen.
+104. Live-modus op wedstrijddag: staf tikt doelpunten in, de rest volgt mee.
+105. Live stand: ranglijst met tussenstanden van lopende wedstrijden.
+106. Na afloop een checklijst: wat ontbreekt nog (uitslag, opstelling, verslag, kaarten).
+
+## Stand en competitie
+107. ⭐ Kruistabel: alle onderlinge uitslagen in één matrix.
+108. Rekenhulp: hoeveel punten nog nodig voor periodetitel of kampioenschap (wiskundig zeker).
+109. Stand terugspoelen per speelronde met een schuifbalk.
+110. Ranglijst van ruststanden (wie staat er bij rust het best voor).
+111. Ranglijst van alleen de tweede helften.
+112. Aparte vormlijst thuis en uit.
+113. Punten tegen de bovenste zes tegenover de onderste zes.
+114. Ronde van de week: alle uitslagen van de zondag met de opvallendste feiten.
+115. ⭐ Elftal van de week en van de maand (uit opstellingen en doelpunten).
+
+## Spelers
+116. Competitiebrede spelersranglijst: meeste basisplaatsen en invalbeurten.
+117. Duo's: welke spelers het vaakst samen scoren of elkaar aangeven.
+118. ⭐ Winstpercentage met en zonder een speler in de basis.
+119. Supersubs: invallers die scoren.
+120. Doelpunten per linie (aanval, middenveld, verdediging).
+121. Seizoenskaart per speler als deelbare afbeelding.
+122. Debutanten: eerste wedstrijd van een nieuwe speler markeren.
+123. Wanneer vallen de kaarten (per kwartier).
+124. Scheidsrechterstatistieken: kaarten per wedstrijd en thuiswinst per scheidsrechter.
+
+## Tegenstanders
+125. Automatische typering per ploeg ("scoort laat", "sterk thuis", "veel gelijk").
+126. ⭐ Twee ploegen naast elkaar vergelijken (head-to-head-pagina).
+127. Resultaten op kunstgras tegenover gras (zodra velden ingevuld zijn).
+128. Afstand en reistijd naar uitwedstrijden, plus totaal gereden kilometers.
+129. Gemeenschappelijke tegenstanders: hoe deden wij en zij het tegen dezelfde ploeg.
+
+## Gebruiksgemak
+130. Balkje "volgende HHC-wedstrijd" bovenaan elke pagina.
+131. Filters bij uitslagen: alleen HHC, alleen thuis, per periode.
+132. Uitleg-icoontjes bij statistieken (wat betekent dit getal).
+133. Snellere eerste lading (data bundelen, laadskelet).
+134. Swipen tussen tabbladen op mobiel.
+135. "Laatst bijgewerkt" met datum en tijd zichtbaar.
+136. Tab en sortering in de link, zodat je precies die weergave kunt delen.
+137. Print- of PDF-versie van een ploegdossier voor de wedstrijdbespreking.
+138. Vriendelijkere lege schermen ("nog geen opstelling bekend").
+139. Relatieve datums ("vorige zondag", "over 6 dagen").
+140. Sneltoetsen op de computer (/ voor zoeken).
+
+## Team intern
+141. Besloten wedstrijdnotities van de staf per wedstrijd.
+142. Persoonlijke doelen per speler (bijv. 10 goals) met voortgangsbalk.
+143. Teamrecords: grootste zege, langste reeks, snelste goal.
+144. ⭐ Seizoensterugblik eind mei, automatisch ("jaaroverzicht").
+145. Badges: eerste goal, 10 basisplaatsen, nooit gemist.
+
+## Gegevens en beheer
+146. Datakwaliteitpagina: per wedstrijd welke bronnen er zijn en wat ontbreekt.
+147. Vaste checklijst voor invoer via screenshots in de Claude app.
+148. Automatische melding als officiële topscorerlijst en verslagen verschillen.
+149. Geschiedenis per wedstrijd: wanneer en uit welke bron iets is gewijzigd.
+150. Meerdere seizoenen ondersteunen (2026/2027 bewaren als archief).

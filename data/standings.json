@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-11-27",
-  "lastResultDate": "2026-11-22",
+  "asOf": "2026-11-30",
+  "lastResultDate": "2026-11-29",
   "source": "hollandsevelden",
   "complete": true,
   "rows": [
@@ -35,6 +35,16 @@
       "ga": 14
     },
     {
+      "team": "svg",
+      "pl": 9,
+      "w": 5,
+      "d": 2,
+      "l": 2,
+      "pts": 17,
+      "gf": 15,
+      "ga": 10
+    },
+    {
       "team": "sab",
       "pl": 9,
       "w": 4,
@@ -43,16 +53,6 @@
       "pts": 15,
       "gf": 21,
       "ga": 20
-    },
-    {
-      "team": "svg",
-      "pl": 8,
-      "w": 4,
-      "d": 2,
-      "l": 2,
-      "pts": 14,
-      "gf": 13,
-      "ga": 10
     },
     {
       "team": "riel",
@@ -76,13 +76,13 @@
     },
     {
       "team": "dussense-boys",
-      "pl": 9,
+      "pl": 10,
       "w": 3,
       "d": 1,
-      "l": 5,
+      "l": 6,
       "pts": 10,
       "gf": 27,
-      "ga": 18
+      "ga": 20
     },
     {
       "team": "chaam",

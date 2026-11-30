@@ -1413,6 +1413,13 @@
     "status": "scheduled",
     "evidence": [
       {
+        "source": "hollandsevelden",
+        "home": 2,
+        "away": 0,
+        "retrievedAt": "2026-11-30",
+        "ref": "wedstrijd/149139736"
+      },
+      {
         "source": "voetbalnl",
         "home": 2,
         "away": 0,

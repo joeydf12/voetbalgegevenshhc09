@@ -1,0 +1,134 @@
+{
+  "matchId": "elshout-svg",
+  "date": "2026-12-03",
+  "score": [
+    3,
+    3
+  ],
+  "source": {
+    "name": "Voetbal.nl",
+    "key": "voetbalnl",
+    "matchNr": null
+  },
+  "addedOn": "2026-12-04",
+  "home": {
+    "team": "elshout",
+    "starters": [
+      {
+        "nr": 3,
+        "name": "Stan Muskens",
+        "pos": "Verdediger",
+        "captain": true
+      },
+      {
+        "nr": 4,
+        "name": "Willem Sangers"
+      },
+      {
+        "nr": 7,
+        "name": "Gijs de Kort"
+      },
+      {
+        "nr": 8,
+        "name": "Remco v.d. Hooven"
+      },
+      {
+        "nr": 9,
+        "name": "Teun Hendriks"
+      },
+      {
+        "nr": 10,
+        "name": "Edgar Brok"
+      },
+      {
+        "nr": 11,
+        "name": "Luc v.d. Aker"
+      },
+      {
+        "nr": 14,
+        "name": "Sam van Bokhoven"
+      },
+      {
+        "nr": 16,
+        "name": "Thijs van den Bijgaart"
+      },
+      {
+        "nr": 17,
+        "name": "Thieleman van Aerle"
+      },
+      {
+        "nr": 18,
+        "name": "Rens de Kruijf"
+      }
+    ],
+    "subs": [],
+    "trainer": null
+  },
+  "away": {
+    "team": "svg",
+    "starters": [
+      {
+        "nr": 1,
+        "name": "Xander van Spaendonk",
+        "pos": "Keeper"
+      },
+      {
+        "nr": 4,
+        "name": null,
+        "hidden": true,
+        "pos": "Middenvelder"
+      },
+      {
+        "nr": 5,
+        "name": "Pieter Koot",
+        "pos": "Verdediger"
+      },
+      {
+        "nr": 6,
+        "name": null,
+        "hidden": true,
+        "pos": "Verdediger"
+      },
+      {
+        "nr": 9,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler"
+      },
+      {
+        "nr": 10,
+        "name": "Nassreddine el Haddadi",
+        "pos": "Aanvaller"
+      },
+      {
+        "nr": 11,
+        "name": "Tyren van Embricqs",
+        "pos": "Aanvaller"
+      },
+      {
+        "nr": 12,
+        "name": "Younes Aknin",
+        "pos": "Middenvelder"
+      },
+      {
+        "nr": 14,
+        "name": "Joep Melis",
+        "pos": "Verdediger",
+        "captain": true
+      },
+      {
+        "nr": 18,
+        "name": "Abdellah Aknin",
+        "pos": "Verdediger"
+      },
+      {
+        "nr": 19,
+        "name": null,
+        "hidden": true,
+        "pos": "Aanvaller"
+      }
+    ],
+    "subs": [],
+    "trainer": null
+  }
+}

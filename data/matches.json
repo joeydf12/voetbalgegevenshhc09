@@ -1453,8 +1453,15 @@
     "away": "svg",
     "date": "2026-12-03",
     "status": "scheduled",
-    "evidence": [],
-    "note": "Gestaakt op 15 november bij 3-3; restant op donderdag 3 december (Hollandse Velden noemde 26 november 20:15)."
+    "evidence": [
+      {
+        "source": "voetbalnl",
+        "home": 3,
+        "away": 3,
+        "retrievedAt": "2026-12-04"
+      }
+    ],
+    "note": "Gestaakt op 15 november bij 3-3; restant gespeeld op donderdag 3 december, eindstand 3-3."
   },
   {
     "id": "hz75-svsos",
@@ -1462,8 +1469,15 @@
     "away": "svsos",
     "date": "2026-12-03",
     "status": "scheduled",
-    "evidence": [],
-    "note": "Afgelast op 22 november; wordt ingehaald op donderdag 3 december."
+    "evidence": [
+      {
+        "source": "voetbalnl",
+        "home": 2,
+        "away": 2,
+        "retrievedAt": "2026-12-04"
+      }
+    ],
+    "note": "Afgelast op 22 november; ingehaald op donderdag 3 december."
   },
   {
     "id": "chaam-hz75",

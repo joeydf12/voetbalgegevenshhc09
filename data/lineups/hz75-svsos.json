@@ -1,0 +1,135 @@
+{
+  "matchId": "hz75-svsos",
+  "date": "2026-12-03",
+  "score": [
+    2,
+    2
+  ],
+  "source": {
+    "name": "Voetbal.nl",
+    "key": "voetbalnl",
+    "matchNr": null
+  },
+  "addedOn": "2026-12-04",
+  "home": {
+    "team": "hz75",
+    "incomplete": true,
+    "starters": [
+      {
+        "nr": 1,
+        "name": "Luuk Vissers",
+        "pos": "Keeper",
+        "yellow": 1
+      },
+      {
+        "nr": 2,
+        "name": "Stijn Groen"
+      },
+      {
+        "nr": 3,
+        "name": "Quinten Robijn",
+        "pos": "Aanvaller"
+      },
+      {
+        "nr": 5,
+        "name": "Wouter Zevenbergen"
+      },
+      {
+        "nr": 6,
+        "name": "Jowan Gosens",
+        "pos": "Middenvelder"
+      },
+      {
+        "nr": 7,
+        "name": "Finn Hoevenaar"
+      },
+      {
+        "nr": 9,
+        "name": "Kursat Bucakli"
+      },
+      {
+        "nr": 10,
+        "name": "Bram Gosens",
+        "pos": "Middenvelder",
+        "captain": true
+      },
+      {
+        "nr": 12,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler"
+      }
+    ],
+    "subs": [],
+    "trainer": null
+  },
+  "away": {
+    "team": "svsos",
+    "starters": [
+      {
+        "nr": 1,
+        "name": "Lars Jonkers"
+      },
+      {
+        "nr": 2,
+        "name": "Matthijs van Oort"
+      },
+      {
+        "nr": 3,
+        "name": "Bram Vingerhoets"
+      },
+      {
+        "nr": 6,
+        "name": "Guus Abrahams"
+      },
+      {
+        "nr": 7,
+        "name": "Dorus Boers",
+        "captain": true
+      },
+      {
+        "nr": 8,
+        "name": "Jeroen Brekelmans"
+      },
+      {
+        "nr": 9,
+        "name": "Gijs van Oort"
+      },
+      {
+        "nr": 10,
+        "name": "Ruud van Dijck"
+      },
+      {
+        "nr": 11,
+        "name": "Jesper Priems"
+      },
+      {
+        "nr": 12,
+        "name": "Giel Jansma",
+        "yellow": 1
+      },
+      {
+        "nr": 14,
+        "name": "Lars Priems",
+        "yellow": 1
+      }
+    ],
+    "subs": [
+      {
+        "nr": 4,
+        "name": "Jasper van Waes",
+        "pos": "Verdediger"
+      },
+      {
+        "nr": 5,
+        "name": "Daan Vingerhoets",
+        "pos": "Verdediger"
+      },
+      {
+        "nr": 16,
+        "name": "Wout Abrahams"
+      }
+    ],
+    "trainer": null
+  }
+}

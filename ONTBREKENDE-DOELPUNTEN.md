@@ -2,8 +2,9 @@
 
 Overzicht uit de data (geen bron; opnieuw op te bouwen met `node scripts/dev/ontbrekende-doelpunten.mjs`). Weet je iets, zet het achter de regel (bijv. `64. Bas Goos 1-0`) en zeg in Claude: *"verwerk ONTBREKENDE-DOELPUNTEN.md"*.
 
-## Wedstrijden zonder doelpunten (0)
-*Niets.*
+## Wedstrijden zonder doelpunten (2)
+- [ ] **03-12 · SC Elshout – VV SVG 3-3**: nog geen doelpunten.
+- [ ] **03-12 · VV HZ '75 – SVSOS 2-2**: nog geen doelpunten.
 
 ## Maker onbekend (1)
 - [ ] **29-11 · VV SVG – Dussense Boys 2-0**: (VV SVG), (VV SVG).
@@ -44,4 +45,11 @@ Wel in onze verslagen, niet op de topscorerslijst (2 of meer): Kursat Bucakli (V
 ## Zoekhulp: per ploeg de wedstrijden met ontbrekende makers
 ### VV SVG
 - 29-11 · VV SVG – Dussense Boys 2-0 (2 van VV SVG)
+- 03-12 · SC Elshout – VV SVG 3-3 (3 van VV SVG)
+### SC Elshout
+- 03-12 · SC Elshout – VV SVG 3-3 (3 van SC Elshout)
+### VV HZ '75
+- 03-12 · VV HZ '75 – SVSOS 2-2 (2 van VV HZ '75)
+### SVSOS
+- 03-12 · VV HZ '75 – SVSOS 2-2 (2 van SVSOS)
 

@@ -314,7 +314,9 @@ function lineupSide(s, ctx, { title = true } = {}) {
   return html`<div class="luside">${head}<p class="lusub">Basis</p><ul class="lu">${s.starters.map(row)}</ul><p class="lusub">Wissels</p><ul class="lu">${s.subs.map(row)}</ul>${s.incomplete ? html`<p class="note">Onvolledig aangeleverd.</p>` : ''}${s.trainer ? html`<p class="note">Trainer: ${s.trainer}</p>` : ''}</div>`;
 }
 export function lineupView(ctx, l) {
-  return html`<div class="two">${lineupSide(l.home, ctx)}${lineupSide(l.away, ctx)}</div><p class="note">Bron: ${l.source.name}. ${l.noEvents ? 'Bij deze wedstrijd toont de bron geen wissels of kaarten.' : ''}</p>`;
+  return html`${l.note ? html`<p class="note">${l.note}</p>` : ''}<div class="two">${lineupSide(l.home, ctx)}${lineupSide(l.away, ctx)}</div>
+    ${l.restant ? html`<h3 class="blockh">Restant ${fmtDate(l.restant.date)}</h3><div class="two">${lineupSide(l.restant.home, ctx)}${lineupSide(l.restant.away, ctx)}</div>` : ''}
+    <p class="note">Bron: ${l.source.name}. ${l.noEvents ? 'Bij deze wedstrijd toont de bron geen wissels of kaarten.' : ''}</p>`;
 }
 
 // ---------- Verslag (blokken) ----------
@@ -362,8 +364,8 @@ export function match(ctx, id) {
     : '';
   if (upcoming) return html`${hero}${refBox}${availabilitySlot(ctx, m)}${preview(ctx, m)}`;
   const center = html`<div class="mcol center">${section('Wedstrijdverloop', eventsBlock(ctx, m, rep, lu))}</div>`;
-  const left = html`<div class="mcol home">${section(html`Opstelling`, lu ? lineupSide(lu.home, ctx) : empty('Geen opstelling bekend.', { icon: '📋', hint: 'Komt van een screenshot uit de Voetbal.nl-app.' }))}</div>`;
-  const right = html`<div class="mcol away">${section(html`Opstelling`, lu ? lineupSide(lu.away, ctx) : empty('Geen opstelling bekend.', { icon: '📋', hint: 'Komt van een screenshot uit de Voetbal.nl-app.' }))}</div>`;
+  const left = html`<div class="mcol home">${section(html`Opstelling`, lu ? html`${lineupSide(lu.home, ctx)}${lu.restant ? html`<h4 class="blockh">Restant ${fmtDate(lu.restant.date)}</h4>${lineupSide(lu.restant.home, ctx, { title: false })}` : ''}` : empty('Geen opstelling bekend.', { icon: '📋', hint: 'Komt van een screenshot uit de Voetbal.nl-app.' }))}</div>`;
+  const right = html`<div class="mcol away">${section(html`Opstelling`, lu ? html`${lineupSide(lu.away, ctx)}${lu.restant ? html`<h4 class="blockh">Restant ${fmtDate(lu.restant.date)}</h4>${lineupSide(lu.restant.away, ctx, { title: false })}` : ''}` : empty('Geen opstelling bekend.', { icon: '📋', hint: 'Komt van een screenshot uit de Voetbal.nl-app.' }))}</div>`;
   return html`${hero}
     <div class="mtabs" role="tablist"><button type="button" data-mt="center" class="on">Verloop</button><button type="button" data-mt="home">${logo(m.home, 18)} ${name(ctx, m.home)}</button><button type="button" data-mt="away">${logo(m.away, 18)} ${name(ctx, m.away)}</button></div>
     <div class="mgrid" data-show="center">${left}${center}${right}</div>${refBox}`;

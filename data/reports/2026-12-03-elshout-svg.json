@@ -72,7 +72,7 @@
     }
   ],
   "source": {
-    "name": "Krantverslag (Kees Klijn)",
+    "name": "Brabants Dagblad",
     "key": "pers",
     "url": null,
     "publishedAt": "2026-12-03"
@@ -82,7 +82,7 @@
   "addedOn": "2026-12-04",
   "articles": [
     {
-      "source": "Krant (DPG Media)",
+      "source": "Brabants Dagblad (bd.nl)",
       "author": "Kees Klijn",
       "published": "2026-12-03",
       "title": "Heel bijzonder amateurduel met een trainer van in de 60 die zichzelf opstelt: ‘Warming-up duurde tien keer zo lang als de wedstrijd’",

@@ -1,6 +1,6 @@
 {
   "matchId": "elshout-svg",
-  "date": "2026-12-03",
+  "date": "2026-11-15",
   "score": [
     3,
     3
@@ -13,7 +13,13 @@
   "addedOn": "2026-12-04",
   "home": {
     "team": "elshout",
+    "trainer": "Roy Fitters",
     "starters": [
+      {
+        "nr": 2,
+        "name": "Stan de Jong",
+        "out": true
+      },
       {
         "nr": 3,
         "name": "Stan Muskens",
@@ -25,16 +31,18 @@
         "name": "Willem Sangers"
       },
       {
+        "nr": 6,
+        "name": "Thomas Dankers",
+        "yellow": 1,
+        "out": true
+      },
+      {
         "nr": 7,
         "name": "Gijs de Kort"
       },
       {
         "nr": 8,
         "name": "Remco v.d. Hooven"
-      },
-      {
-        "nr": 9,
-        "name": "Teun Hendriks"
       },
       {
         "nr": 10,
@@ -45,90 +53,267 @@
         "name": "Luc v.d. Aker"
       },
       {
-        "nr": 14,
-        "name": "Sam van Bokhoven"
+        "nr": 12,
+        "name": "Niels van Iersel",
+        "out": true
       },
       {
-        "nr": 16,
-        "name": "Thijs van den Bijgaart"
-      },
-      {
-        "nr": 17,
-        "name": "Thieleman van Aerle"
+        "nr": 13,
+        "name": "Thijs Lommers"
       },
       {
         "nr": 18,
         "name": "Rens de Kruijf"
       }
     ],
-    "subs": [],
-    "trainer": "Roy Fitters"
+    "subs": [
+      {
+        "nr": 1,
+        "name": "Wout Brok"
+      },
+      {
+        "nr": 5,
+        "name": "Remco Dirks",
+        "yellow": 1
+      },
+      {
+        "nr": 14,
+        "name": "Sam van Bokhoven",
+        "in": true
+      },
+      {
+        "nr": 16,
+        "name": "Thijs van den Bijgaart",
+        "in": true
+      },
+      {
+        "nr": 17,
+        "name": "Thieleman van Aerle",
+        "in": true
+      }
+    ]
   },
   "away": {
     "team": "svg",
+    "trainer": "Pieter Elias",
     "starters": [
       {
         "nr": 1,
-        "name": "Xander van Spaendonk",
-        "pos": "Keeper"
+        "name": "Xander van Spaendonk"
+      },
+      {
+        "nr": 3,
+        "name": "Brian Verhoeven"
       },
       {
         "nr": 4,
         "name": null,
         "hidden": true,
-        "pos": "Middenvelder"
+        "pos": "Teamspeler",
+        "yellow": 1
       },
       {
         "nr": 5,
-        "name": "Pieter Koot",
-        "pos": "Verdediger"
+        "name": "Pieter Koot"
       },
       {
-        "nr": 6,
-        "name": null,
-        "hidden": true,
-        "pos": "Verdediger"
+        "nr": 7,
+        "name": "Mike Verhagen",
+        "yellow": 1,
+        "out": true
+      },
+      {
+        "nr": 8,
+        "name": "Nick Verduijn",
+        "out": true
       },
       {
         "nr": 9,
-        "name": null,
-        "hidden": true,
-        "pos": "Teamspeler"
+        "name": "Shuburney Rosaria",
+        "yellow": 1,
+        "out": true
       },
       {
         "nr": 10,
-        "name": "Nassreddine el Haddadi",
-        "pos": "Aanvaller"
-      },
-      {
-        "nr": 11,
-        "name": "Tyren van Embricqs",
-        "pos": "Aanvaller"
-      },
-      {
-        "nr": 12,
-        "name": "Younes Aknin",
-        "pos": "Middenvelder"
+        "name": "Nassreddine el Haddadi"
       },
       {
         "nr": 14,
         "name": "Joep Melis",
-        "pos": "Verdediger",
+        "yellow": 1,
         "captain": true
-      },
-      {
-        "nr": 18,
-        "name": "Abdellah Aknin",
-        "pos": "Verdediger"
       },
       {
         "nr": 19,
         "name": null,
         "hidden": true,
-        "pos": "Aanvaller"
+        "pos": "Teamspeler",
+        "yellow": 1
+      },
+      {
+        "nr": 34,
+        "name": "Bilal Chahid",
+        "out": true
       }
     ],
-    "subs": [],
-    "trainer": "Pieter Elias"
+    "subs": [
+      {
+        "nr": 2,
+        "name": "Faouzi Chahid",
+        "in": true
+      },
+      {
+        "nr": 6,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler"
+      },
+      {
+        "nr": 11,
+        "name": "Tyren van Embricqs",
+        "pos": "Middenvelder",
+        "in": true
+      },
+      {
+        "nr": 12,
+        "name": "Younes Aknin",
+        "pos": "Middenvelder",
+        "in": true
+      },
+      {
+        "nr": 18,
+        "name": "Abdellah Aknin",
+        "in": true
+      },
+      {
+        "nr": 21,
+        "name": "Bas Melis",
+        "red": 1
+      }
+    ]
+  },
+  "note": "Opstelling van 15 november (gestaakt bij 3-3, blessuretijd). Daaronder het restant van 2,5 minuut op 3 december. Rode kaart ook voor de (afgeschermde) teammanager van SVG.",
+  "restant": {
+    "date": "2026-12-03",
+    "home": {
+      "team": "elshout",
+      "starters": [
+        {
+          "nr": 3,
+          "name": "Stan Muskens",
+          "pos": "Verdediger",
+          "captain": true
+        },
+        {
+          "nr": 4,
+          "name": "Willem Sangers"
+        },
+        {
+          "nr": 7,
+          "name": "Gijs de Kort"
+        },
+        {
+          "nr": 8,
+          "name": "Remco v.d. Hooven"
+        },
+        {
+          "nr": 9,
+          "name": "Teun Hendriks"
+        },
+        {
+          "nr": 10,
+          "name": "Edgar Brok"
+        },
+        {
+          "nr": 11,
+          "name": "Luc v.d. Aker"
+        },
+        {
+          "nr": 14,
+          "name": "Sam van Bokhoven"
+        },
+        {
+          "nr": 16,
+          "name": "Thijs van den Bijgaart"
+        },
+        {
+          "nr": 17,
+          "name": "Thieleman van Aerle"
+        },
+        {
+          "nr": 18,
+          "name": "Rens de Kruijf"
+        }
+      ],
+      "subs": [],
+      "trainer": "Roy Fitters"
+    },
+    "away": {
+      "team": "svg",
+      "starters": [
+        {
+          "nr": 1,
+          "name": "Xander van Spaendonk",
+          "pos": "Keeper"
+        },
+        {
+          "nr": 4,
+          "name": null,
+          "hidden": true,
+          "pos": "Middenvelder"
+        },
+        {
+          "nr": 5,
+          "name": "Pieter Koot",
+          "pos": "Verdediger"
+        },
+        {
+          "nr": 6,
+          "name": null,
+          "hidden": true,
+          "pos": "Verdediger"
+        },
+        {
+          "nr": 9,
+          "name": null,
+          "hidden": true,
+          "pos": "Teamspeler"
+        },
+        {
+          "nr": 10,
+          "name": "Nassreddine el Haddadi",
+          "pos": "Aanvaller"
+        },
+        {
+          "nr": 11,
+          "name": "Tyren van Embricqs",
+          "pos": "Aanvaller"
+        },
+        {
+          "nr": 12,
+          "name": "Younes Aknin",
+          "pos": "Middenvelder"
+        },
+        {
+          "nr": 14,
+          "name": "Joep Melis",
+          "pos": "Verdediger",
+          "captain": true
+        },
+        {
+          "nr": 18,
+          "name": "Abdellah Aknin",
+          "pos": "Verdediger"
+        },
+        {
+          "nr": 19,
+          "name": null,
+          "hidden": true,
+          "pos": "Aanvaller"
+        }
+      ],
+      "subs": [],
+      "trainer": "Pieter Elias"
+    }
   }
 }

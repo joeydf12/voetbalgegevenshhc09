@@ -8,12 +8,11 @@
   "source": {
     "name": "Voetbal.nl",
     "key": "voetbalnl",
-    "matchNr": null
+    "matchNr": "84691"
   },
   "addedOn": "2026-12-04",
   "home": {
     "team": "hz75",
-    "incomplete": true,
     "starters": [
       {
         "nr": 1,
@@ -58,10 +57,46 @@
         "name": null,
         "hidden": true,
         "pos": "Teamspeler"
+      },
+      {
+        "nr": 13,
+        "name": "Timo Vervelde",
+        "pos": "Aanvaller"
+      },
+      {
+        "nr": 18,
+        "name": "Stijn de Laat",
+        "pos": "Aanvaller"
       }
     ],
-    "subs": [],
-    "trainer": null
+    "subs": [
+      {
+        "nr": 4,
+        "name": "Teun Stevens",
+        "pos": "Verdediger"
+      },
+      {
+        "nr": 11,
+        "name": "Noah Brejaart",
+        "yellow": 1
+      },
+      {
+        "nr": 15,
+        "name": "Oskar Siwik",
+        "pos": "Aanvaller"
+      },
+      {
+        "nr": 16,
+        "name": "Rubin van Loon"
+      },
+      {
+        "nr": 17,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler"
+      }
+    ],
+    "trainer": "Jurgen van den Broek"
   },
   "away": {
     "team": "svsos",

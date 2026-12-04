@@ -1029,12 +1029,6 @@
       "nrSeen": "2026-12-03"
     },
     {
-      "name": "Rubin van Loon",
-      "nr": 3,
-      "aliases": [],
-      "nrSeen": "2026-11-08"
-    },
-    {
       "name": "Steffen Becht",
       "nr": 3,
       "aliases": [],
@@ -1051,6 +1045,12 @@
       "nr": 4,
       "aliases": [],
       "nrSeen": "2026-11-15"
+    },
+    {
+      "name": "Teun Stevens",
+      "nr": 4,
+      "aliases": [],
+      "nrSeen": "2026-12-03"
     },
     {
       "name": "Wouter Zevenbergen",
@@ -1110,31 +1110,31 @@
       "name": "Noah Brejaart",
       "nr": 11,
       "aliases": [],
-      "nrSeen": "2026-11-15"
+      "nrSeen": "2026-12-03"
     },
     {
       "name": "Timo Vervelde",
       "nr": 13,
       "aliases": [],
-      "nrSeen": "2026-11-15"
+      "nrSeen": "2026-12-03"
     },
     {
       "name": "Oskar Siwik",
       "nr": 15,
       "aliases": [],
-      "nrSeen": "2026-11-15"
+      "nrSeen": "2026-12-03"
+    },
+    {
+      "name": "Rubin van Loon",
+      "nr": 16,
+      "aliases": [],
+      "nrSeen": "2026-12-03"
     },
     {
       "name": "Stijn de Laat",
       "nr": 18,
       "aliases": [],
-      "nrSeen": "2026-09-27"
-    },
-    {
-      "name": "Teun Stevens",
-      "nr": 18,
-      "aliases": [],
-      "nrSeen": "2026-11-08"
+      "nrSeen": "2026-12-03"
     },
     {
       "name": "Tom van Ermingen",

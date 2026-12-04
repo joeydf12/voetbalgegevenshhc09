@@ -1,7 +1,5 @@
 # Screenshots die nog nodig zijn
 
-Alle gespeelde wedstrijden hebben een opstelling. Nog niet compleet:
-
-- [ ] **VV HZ '75 – SVSOS (3 dec)**, tabblad Thuis: de onderste basisspelers en de wissels van HZ '75 (na #12).
+Alle gespeelde wedstrijden hebben een complete opstelling. Er ontbreken geen screenshots.
 
 Een tabblad **Verslag** met doelpunten is welkom: zie `ONTBREKENDE-DOELPUNTEN.md`.

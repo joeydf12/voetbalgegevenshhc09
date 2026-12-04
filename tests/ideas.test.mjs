@@ -20,12 +20,17 @@ test('restprogramma: 22 wedstrijden per ploeg in totaal', () => {
   for (const r of remainingDifficulty(data.matches, stand)) assert.equal(r.left + stand.find((x) => x.team === r.team).pl, 22, r.team);
 });
 
-test('periodestatus: periode 1 nog open door inhaalwedstrijd, geen kampioen zonder einddatum', () => {
+test('periodestatus: periode 1 open zolang de inhaalwedstrijd geen uitslag heeft, daarna af', () => {
   const meta = { periods: [{ id: 1, from: '2026-08-01', to: '2026-11-15' }, { id: 2, from: '2026-11-16', to: null }], periodOverrides: { 'elshout-svg': 1 } };
-  const p1 = periodStatus(data.matches, data.teams, today, meta, 1);
+  // Situatie vóór het restant (3 december): Elshout - SVG zonder uitslag.
+  const before = data.matches.map((m) => (m.id === 'elshout-svg' ? { ...m, evidence: [] } : m));
+  const p1 = periodStatus(before, data.teams, '2026-11-30', meta, 1);
   assert.equal(p1.ended, false); assert.equal(p1.champion, null);
   assert.deepEqual(p1.open.map((m) => m.id), ['elshout-svg']);
-  assert.equal(periodStatus(data.matches, data.teams, today, meta, 2).champion, null);
+  assert.equal(periodStatus(before, data.teams, '2026-11-30', meta, 2).champion, null);
+  // Na de 3-3: periode 1 is af.
+  const after = periodStatus(data.matches, data.teams, '2026-12-04', meta, 1);
+  assert.equal(after.ended, true); assert.equal(after.open.length, 0);
 });
 
 test('kwartieren en ruststand', () => {

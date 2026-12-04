@@ -2,11 +2,12 @@
 
 Overzicht uit de data (geen bron; opnieuw op te bouwen met `node scripts/dev/ontbrekende-doelpunten.mjs`). Weet je iets, zet het achter de regel (bijv. `64. Bas Goos 1-0`) en zeg in Claude: *"verwerk ONTBREKENDE-DOELPUNTEN.md"*.
 
-## Wedstrijden zonder doelpunten (0)
-*Niets.*
+## Wedstrijden zonder doelpunten (1)
+- [ ] **03-12 · VV HZ '75 – SVSOS 2-2**: nog geen doelpunten.
 
-## Maker onbekend (1)
+## Maker onbekend (2)
 - [ ] **29-11 · VV SVG – Dussense Boys 2-0**: (VV SVG), (VV SVG).
+- [ ] **03-12 · SC Elshout – VV SVG 3-3**: (SC Elshout), (SC Elshout), (SC Elshout), (VV SVG), (VV SVG), (VV SVG).
 
 ## Blijft onbekend (geaccepteerd) (2)
 - **27-09 · HHC '09 – VV Chaam 2-1**: 1 onbekend (Chaam geeft doelpuntenmakers niet door).
@@ -17,7 +18,7 @@ Overzicht uit de data (geen bron; opnieuw op te bouwen met `node scripts/dev/ont
 - [ ] **08-11 · VV Raamsdonk – VV Chaam 1-1**: Luuk Oomen (0-1), Coen van Avendonk (1-1).
 - [ ] **15-11 · EDN '56 – Dussense Boys 3-1**: Robin van den Broek (1-0), Teun Reijrink (2-0), Robin van den Broek (3-1).
 
-## Alleen makers bekend, volgorde en minuten niet (13)
+## Alleen makers bekend, volgorde en minuten niet (14)
 - **20-09 · EDN '56 – VV HZ '75 1-1**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
 - **20-09 · VV SVG – RKVV GESTA 1-1**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
 - **20-09 · VV Chaam – SVSOS 2-4**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
@@ -31,6 +32,7 @@ Overzicht uit de data (geen bron; opnieuw op te bouwen met `node scripts/dev/ont
 - **15-11 · VV HZ '75 – RKVV GESTA 0-3**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
 - **22-11 · RKVV GESTA – VV Chaam 3-4**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
 - **29-11 · VV SVG – Dussense Boys 2-0**: alleen makers bekend (Eindhovens Dagblad), geen volgorde/minuten.
+- **03-12 · SC Elshout – VV SVG 3-3**: alleen makers bekend (Krantverslag (Kees Klijn)), geen volgorde/minuten.
 
 ## Topscorerslijst VoetbalNederland (2026-11-28): nog niet geplaatst (2)
 - [ ] **Remco v.d. Hooven** (SC Elshout): 8 op VoetbalNederland, 4 geplaatst → nog **4**.
@@ -44,4 +46,11 @@ Wel in onze verslagen, niet op de topscorerslijst (2 of meer): Kursat Bucakli (V
 ## Zoekhulp: per ploeg de wedstrijden met ontbrekende makers
 ### VV SVG
 - 29-11 · VV SVG – Dussense Boys 2-0 (2 van VV SVG)
+- 03-12 · SC Elshout – VV SVG 3-3 (3 van VV SVG)
+### SC Elshout
+- 03-12 · SC Elshout – VV SVG 3-3 (3 van SC Elshout)
+### VV HZ '75
+- 03-12 · VV HZ '75 – SVSOS 2-2 (2 van VV HZ '75)
+### SVSOS
+- 03-12 · VV HZ '75 – SVSOS 2-2 (2 van SVSOS)
 

@@ -21,6 +21,7 @@ Statische site, geen build. Antwoord in het Nederlands, kort. Lees `README.md` e
 De exacte taken staan in `taken/` (begin bij `taken/README.md`). Voer ze letterlijk uit.
 
 ## Veelvoorkomende taken
+- **Gestaakte wedstrijd met restant:** opstelling van de eerste dag als hoofdopstelling, het restant in `restant: {date, home, away}` in hetzelfde bestand.
 - **Man of the match:** veld `motm` in het verslag (naam uit de HHC-selectie).
 - **BD-verslag verwerken:** zet de wedstrijdregel in een tijdelijk tekstbestand en draai `node scripts/add-report.mjs --file <bestand> --url <link> --published JJJJ-MM-DD --summary "eigen woorden"` (zonder `--apply` = controle). Alleen bij een schone controle `--apply`. Verwijder het tijdelijke bestand daarna. Bij fouten: niets opslaan en mij vragen.
 - **Selectie bijwerken:** `node scripts/import-players.mjs --file lijst.txt [--replace] --apply`.

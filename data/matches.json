@@ -1453,8 +1453,16 @@
     "away": "svg",
     "date": "2026-12-03",
     "status": "scheduled",
-    "evidence": [],
-    "note": "Gestaakt op 15 november bij 3-3; restant op donderdag 3 december (Hollandse Velden noemde 26 november 20:15)."
+    "evidence": [
+      {
+        "source": "voetbalnl",
+        "home": 3,
+        "away": 3,
+        "retrievedAt": "2026-12-04"
+      }
+    ],
+    "note": "Gestaakt op 15 november bij 3-3 (scheidsrechter Cor Copper); restant van 2,5 minuut gespeeld op donderdag 3 december (scheidsrechter Dick van Delft), eindstand 3-3.",
+    "referee": "Cor Copper"
   },
   {
     "id": "hz75-svsos",
@@ -1462,8 +1470,16 @@
     "away": "svsos",
     "date": "2026-12-03",
     "status": "scheduled",
-    "evidence": [],
-    "note": "Afgelast op 22 november; wordt ingehaald op donderdag 3 december."
+    "evidence": [
+      {
+        "source": "voetbalnl",
+        "home": 2,
+        "away": 2,
+        "retrievedAt": "2026-12-04"
+      }
+    ],
+    "note": "Afgelast op 22 november; ingehaald op donderdag 3 december.",
+    "time": "20:15"
   },
   {
     "id": "chaam-hz75",

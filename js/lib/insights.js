@@ -55,7 +55,10 @@ export function buildPlayerIndex({ players, lineups, reports }) {
     }
     return idx.get(k);
   };
-  for (const l of [...(lineups || [])].sort((a, b) => a.date.localeCompare(b.date))) {
+  // Restant van een gestaakte wedstrijd: wie alleen in het restant speelde, telt ook (één keer per wedstrijd).
+  const parts = [];
+  for (const l of lineups || []) { parts.push(l); if (l.restant) parts.push({ ...l, ...l.restant, isRestant: true }); }
+  for (const l of parts.sort((a, b) => a.date.localeCompare(b.date))) {
     for (const side of ['home', 'away']) {
       const s = l[side];
       if (!s || s.missing) continue;
@@ -64,6 +67,7 @@ export function buildPlayerIndex({ players, lineups, reports }) {
         if (!p.name) return;
         if (role === 'wissel' && !p.in) return; // niet ingevallen = niet gespeeld
         const e = get(s.team, p.name);
+        if (l.isRestant && e.apps.some((x) => x.matchId === l.matchId)) return; // al geteld in het eerste deel
         e.apps.push({ matchId: l.matchId, date: l.date, opp, home: side === 'home', role, nr: p.nr ?? null, pos: p.pos ?? null, out: !!p.out, yellow: p.yellow || 0, red: p.red || p.yellow >= 2 ? 1 : 0, captain: !!p.captain });
         // Twee keer geel in één wedstrijd = rood (KNVB); telt als rode kaart, niet als twee gele.
         const red = p.red || p.yellow >= 2;

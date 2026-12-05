@@ -51,6 +51,8 @@ Lees eerst `../CLAUDE.md` en `../taken/README.md`. Dit bestand zegt wat er al ge
 
 - 2026-12-04: Elshout – SVG: opstelling van 15 november als hoofdopstelling, restant van 3 december in `restant` (spelers die alleen in het restant speelden tellen mee). Verslag Kees Klijn, bron bd.nl.
 
+- 2026-12-05: speelronde 1 uit krant (Kees Klijn, BN DeStem): Chaam – SVSOS, Dussense – Raamsdonk, EDN – HZ, SVG – Gesta, SAB – Riel met minuten en tekst. VoetbalBrabant (eigen woorden): Riel – SVG met minuten, SAB – SVG minuten (makers SVG van VoetbalNederland), Chaam – SAB rust 1-1 en strafschop; nieuws Tonie Snoeren. Nieuwslink optioneel.
+
 ## Open (in deze volgorde)
 1. ~~RLS-test (e-mailopzet, vervangen)~~ **geslaagd op 2026-11-27** (`supabase/oud-rls-test-email.sql`, door de gebruiker in de SQL Editor gedraaid, alles teruggedraaid): A wijzigt eigen keuze, beide leden lezen alles, B kan rijen/feedback van A niet wijzigen, verwijderen of onder A's id schrijven, 2001 tekens en ongeldige status geweigerd, niet-lid ziet en schrijft niets, anoniem geweigerd. Opnieuw geslaagd na de advisor-fix (2026-11-27, 15/15). Draai dit script opnieuw na elke wijziging aan de `ts_`-policies.
 2. ~~Advisor-fix~~ **uitgevoerd 2026-11-27** (`supabase/02-advisor-fix.sql`). Overgebleven bewuste adviezen voor deze site: `ts_members` zonder policies (INFO, ledenlijst niet via API) en `ts_team()` uitvoerbaar voor ingelogden (WARN, nodig voor de site; geeft alleen iets terug aan teamleden). De overige adviezen horen bij andere HHC-apps.

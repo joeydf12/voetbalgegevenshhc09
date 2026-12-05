@@ -7,47 +7,58 @@
     "home": 2,
     "away": 1
   },
-  "ht": null,
-  "orderKnown": false,
+  "ht": {
+    "home": 0,
+    "away": 0
+  },
   "goals": [
     {
-      "minute": null,
-      "extra": 0,
-      "player": "Joni Paymans",
-      "team": "riel",
-      "playerTeam": "riel",
-      "score": null,
-      "og": false,
-      "note": null
-    },
-    {
-      "minute": 52,
+      "minute": 48,
       "extra": 0,
       "player": "Joshua Paymans",
       "team": "riel",
       "playerTeam": "riel",
-      "score": null,
+      "score": [
+        1,
+        0
+      ],
       "og": false,
       "note": null
     },
     {
-      "minute": null,
+      "minute": 58,
+      "extra": 0,
+      "player": "Joni Paymans",
+      "team": "riel",
+      "playerTeam": "riel",
+      "score": [
+        2,
+        0
+      ],
+      "og": false,
+      "note": "pen."
+    },
+    {
+      "minute": 80,
       "extra": 0,
       "player": "Nassreddine el Haddadi",
       "team": "svg",
       "playerTeam": "svg",
-      "score": null,
+      "score": [
+        2,
+        1
+      ],
       "og": false,
       "note": null
     }
   ],
   "source": {
-    "name": "VoetbalNederland",
-    "key": "voetbalnederland",
+    "name": "VoetbalBrabant.nl",
+    "key": "pers",
     "url": null,
-    "publishedAt": null
+    "publishedAt": "2026-09-28"
   },
-  "summary": null,
+  "summary": "Riel groeide na een moeizame start in de wedstrijd; invalkeeper Bjorn Versteden hield de nul vast. Na rust scoorde Joshua Paymans uit een scrimmage en benutte Joni Paymans een strafschop, waarbij SVG een rode kaart kreeg. Nassreddine el Haddadi deed tien minuten voor tijd met een vrije trap nog iets terug.",
   "incomplete": false,
-  "addedOn": "2026-11-28"
+  "addedOn": "2026-12-05"
 }

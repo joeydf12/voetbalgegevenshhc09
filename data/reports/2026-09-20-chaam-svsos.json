@@ -7,77 +7,117 @@
     "home": 2,
     "away": 4
   },
-  "ht": null,
-  "orderKnown": false,
+  "ht": {
+    "home": 1,
+    "away": 0
+  },
   "goals": [
     {
-      "minute": null,
+      "minute": 25,
       "extra": 0,
       "player": "Juul van Eil",
       "team": "chaam",
       "playerTeam": "chaam",
-      "score": null,
+      "score": [
+        1,
+        0
+      ],
       "og": false,
-      "note": null
+      "note": "pen."
     },
     {
-      "minute": null,
-      "extra": 0,
-      "player": "Rick van Beckhoven",
-      "team": "chaam",
-      "playerTeam": "chaam",
-      "score": null,
-      "og": false,
-      "note": null
-    },
-    {
-      "minute": null,
+      "minute": 47,
       "extra": 0,
       "player": "Giel Jansma",
       "team": "svsos",
       "playerTeam": "svsos",
-      "score": null,
+      "score": [
+        1,
+        1
+      ],
       "og": false,
       "note": null
     },
     {
-      "minute": null,
+      "minute": 60,
       "extra": 0,
       "player": "Dorus Boers",
       "team": "svsos",
       "playerTeam": "svsos",
-      "score": null,
+      "score": [
+        1,
+        2
+      ],
       "og": false,
       "note": null
     },
     {
-      "minute": null,
+      "minute": 65,
+      "extra": 0,
+      "player": "Rick van Beckhoven",
+      "team": "chaam",
+      "playerTeam": "chaam",
+      "score": [
+        2,
+        2
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 70,
       "extra": 0,
       "player": "Dorus Boers",
       "team": "svsos",
       "playerTeam": "svsos",
-      "score": null,
+      "score": [
+        2,
+        3
+      ],
       "og": false,
       "note": null
     },
     {
-      "minute": null,
+      "minute": 80,
       "extra": 0,
       "player": "Sep Hesselmans",
       "team": "svsos",
       "playerTeam": "svsos",
-      "score": null,
+      "score": [
+        2,
+        4
+      ],
       "og": false,
       "note": null
     }
   ],
   "source": {
-    "name": "VoetbalNederland",
-    "key": "voetbalnederland",
+    "name": "BN DeStem (Kees Klijn)",
+    "key": "bd",
     "url": null,
-    "publishedAt": null
+    "publishedAt": "2026-09-20"
   },
-  "summary": null,
+  "summary": "Chaam ging met 1-0 rusten, maar SVSOS draaide de wedstrijd na rust om. Invaller Giel Jansma maakte direct de gelijkmaker, Dorus Boers scoorde twee keer. Het was de eerste competitiezege onder de teruggekeerde trainer Albert de Laat.",
   "incomplete": false,
-  "addedOn": "2026-11-28"
+  "addedOn": "2026-12-05",
+  "articles": [
+    {
+      "source": "BN DeStem (bndestem.nl)",
+      "author": "Kees Klijn",
+      "published": "2026-09-20",
+      "partial": true,
+      "paragraphs": [
+        "Chaam - SVSOS 2-4 (1-0). 25. 1-0, 47. Giel Jansma 1-1, 60. Dorus Boers 1-2, 65. 2-2, 70. Dorus Boers 2-3, 80. Sep Hesselmans 2-4.",
+        "‘Albert, je bent weer terug. Dus gaan we weer winnen.’ Dat kreeg hij te horen van spelers uit het derde, jongens bij hem in het vlaggenschip hadden gevoetbald. Ze konden het weten: in drie termijnen heeft De Laat acht jaar de selectie onder zijn hoede gehad. „Ik had het er heel goed naar mijn zin. Na dertig op de oefenhoek en de dug-out vond ik het welletjes.”",
+        "Een echt vaarwel werd het dus niet. „Toen de vorige trainer (André Vosters red.) naar Knegselse Boys vertrok, zat het bestuur een beetje omhoog. Of ik het wilde doen.” ‘Nee’ zeggen was geen optie. „Biest zit zó diep in mijn hart, ik wilde helpen.”",
+        "## Evenveel zeges",
+        "Vorig seizoen sprokkelde SVSOS elf punten, waarvan acht remises. Slechts eenmaal werd er gewonnen. Dat is na één speelronde al geëvenaard. Ook bijzonder: Chaam, een degradant uit de vierde klasse, werd verslagen. Op papier een stuk sterker geacht.",
+        "Komt bij: de voorbereiding van SVSOS leek nergens op. „Ze waren bijna allemaal op vakantie. Gemiddeld hebben ze vier, vijf trainingen achter de rug.”",
+        "Doordat de trainer de spelers, die voor hem volledig onbekend waren, zo weinig zag, kent hij niet eens hun achternamen. „Het zijn er een stuk of dertig, dat valt niet mee”, verdedigt De Laat zichzelf.",
+        "## Terug van vakantie",
+        "Wat dan weer voor hem pleit: de oefenmeester had heel snel in de smiezen wie welke kwaliteiten heeft. Dat maakte in Chaam na rust meteen het verschil. „Ik heb Giel (Jansma, red.) erin gebracht, want onze spits was een beetje afwezig. Giel kan een bal vasthouden, waardoor de rest aan kan sluiten. Door een overwicht te creëren haalden we ook de angel uit Chaam: hun laatste man kon niet meer opbouwen.”",
+        "Giel, die vier weken vakantie had genoten, maakte zijn rol meer dan waar: al na twee minuten scoorde de invaller de gelijkmaker. De Laat: „Daarna ging het marcheren. Dorus (Boers red.) zette ons op een voorsprong. Het werd weer gelijk, daarna pikte hij weer een doelpunt mee. In de slotfase werd marge zelfs uitgebouwd door Sep Hesselmans, een ongekende weelde."
+      ]
+    }
+  ]
 }

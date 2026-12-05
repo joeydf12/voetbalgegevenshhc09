@@ -7,37 +7,58 @@
     "home": 1,
     "away": 1
   },
-  "ht": null,
-  "orderKnown": false,
+  "ht": {
+    "home": 0,
+    "away": 1
+  },
   "goals": [
     {
-      "minute": null,
-      "extra": 0,
-      "player": "Rutger Wiltvank",
-      "team": "edn56",
-      "playerTeam": "edn56",
-      "score": null,
-      "og": false,
-      "note": null
-    },
-    {
-      "minute": null,
+      "minute": 35,
       "extra": 0,
       "player": "Kursat Bucakli",
       "team": "hz75",
       "playerTeam": "hz75",
-      "score": null,
+      "score": [
+        0,
+        1
+      ],
       "og": false,
       "note": null
+    },
+    {
+      "minute": 85,
+      "extra": 0,
+      "player": "Rutger Wiltvank",
+      "team": "edn56",
+      "playerTeam": "edn56",
+      "score": [
+        1,
+        1
+      ],
+      "og": false,
+      "note": "pen."
     }
   ],
   "source": {
-    "name": "VoetbalNederland",
-    "key": "voetbalnederland",
+    "name": "BN DeStem (Kees Klijn)",
+    "key": "bd",
     "url": null,
-    "publishedAt": null
+    "publishedAt": "2026-09-20"
   },
-  "summary": null,
+  "summary": "EDN'56 was sterker en kreeg veel meer kansen, maar HZ'75 nam via Kursat Bucakli de leiding. Vlak voor tijd maakte Rutger Wiltvank vanaf de stip gelijk.",
   "incomplete": false,
-  "addedOn": "2026-11-28"
+  "addedOn": "2026-12-05",
+  "articles": [
+    {
+      "source": "BN DeStem (bndestem.nl)",
+      "author": "Kees Klijn",
+      "published": "2026-09-20",
+      "paragraphs": [
+        "EDN’56 - HZ’75 1-1 (0-1). 35. Kursat Bucakli 0-1, 85. Rutger Wiltvank (pen.) 1-1.",
+        "EDN’56 had het betere van het spel. De kansen werden wel gecreëerd, maar niet afgemaakt. De wet in het voetbal kwam weer eens naar boven: als jezelf niet scoort, dan krijg je hem om je oren. In de slotfase werd een debacle voorkomen. Het punt voelde als een nederlaag, aldus EDN’56-trainer Coen Vos. „We krijgen acht kansen, zij slechts twee. Dat zegt al genoeg.”",
+        "Het doelpunt van HZ’75 is er eentje met een verhaal, zegt assistent-trainer Kevin van der Schans. „Kursat hebben we via een voetbalvacaturebank op Facebook benaderd. Hij had er wel zin in.”",
+        "Meest bijzondere: de speler komt uit Uden. „Drie keer in de week op en neer naar Hooge Zwaluwe. Zonder reiskostenvergoeding.”"
+      ]
+    }
+  ]
 }

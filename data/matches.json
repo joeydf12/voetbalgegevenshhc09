@@ -8,6 +8,14 @@
     "status": "scheduled",
     "evidence": [
       {
+        "source": "bd",
+        "home": 1,
+        "away": 1,
+        "htHome": 0,
+        "htAway": 1,
+        "retrievedAt": "2026-12-05"
+      },
+      {
         "source": "hollandsevelden",
         "home": 1,
         "away": 1,
@@ -59,6 +67,14 @@
     "status": "scheduled",
     "evidence": [
       {
+        "source": "bd",
+        "home": 3,
+        "away": 2,
+        "htHome": 0,
+        "htAway": 0,
+        "retrievedAt": "2026-12-05"
+      },
+      {
         "source": "hollandsevelden",
         "home": 3,
         "away": 2,
@@ -81,6 +97,14 @@
     "date": "2026-09-20",
     "status": "scheduled",
     "evidence": [
+      {
+        "source": "bd",
+        "home": 1,
+        "away": 1,
+        "htHome": 1,
+        "htAway": 0,
+        "retrievedAt": "2026-12-05"
+      },
       {
         "source": "hollandsevelden",
         "home": 1,
@@ -105,6 +129,14 @@
     "status": "scheduled",
     "evidence": [
       {
+        "source": "bd",
+        "home": 2,
+        "away": 4,
+        "htHome": 1,
+        "htAway": 0,
+        "retrievedAt": "2026-12-05"
+      },
+      {
         "source": "hollandsevelden",
         "home": 2,
         "away": 4,
@@ -128,6 +160,14 @@
     "time": "15:00",
     "status": "scheduled",
     "evidence": [
+      {
+        "source": "bd",
+        "home": 2,
+        "away": 5,
+        "htHome": 0,
+        "htAway": 4,
+        "retrievedAt": "2026-12-05"
+      },
       {
         "source": "hollandsevelden",
         "home": 2,

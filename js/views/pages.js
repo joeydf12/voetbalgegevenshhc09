@@ -287,7 +287,7 @@ export function team(ctx, id, params, lineupViewFn = lineupView) {
   else if (tab === 'verslagen') body = html`<div class="replist big">${reps.length ? reps.map((r) => reportTile(ctx, r, true)) : empty('Nog geen verslagen van deze ploeg.', { icon: '📰', hint: 'Verslagen komen uit het BD, clubsites en de Voetbal.nl-tijdlijn.' })}</div>`;
   else if (tab === 'nieuws') {
     const items = (ctx.news.items || []).filter((n) => n.team === id);
-    body = section('Nieuws', items.length ? html`<ul class="news">${items.map((n) => html`<li><a href="${n.url}" target="_blank" rel="noopener noreferrer">${n.title}</a> <small>${n.source} · ${fmtDate(n.date)}</small>${n.summary ? html`<br>${n.summary}` : ''}</li>`)}</ul>` : empty('Nog geen nieuws opgeslagen.', { icon: '🗞️', hint: 'Nieuws over deze ploeg komt hier, met een samenvatting in eigen woorden.' }));
+    body = section('Nieuws', items.length ? html`<ul class="news">${items.map((n) => html`<li>${n.url ? html`<a href="${n.url}" target="_blank" rel="noopener noreferrer">${n.title}</a>` : html`<b>${n.title}</b>`} <small>${n.source} · ${fmtDate(n.date)}</small>${n.summary ? html`<br>${n.summary}` : ''}</li>`)}</ul>` : empty('Nog geen nieuws opgeslagen.', { icon: '🗞️', hint: 'Nieuws over deze ploeg komt hier, met een samenvatting in eigen woorden.' }));
   } else {
     const played = ms.filter((m) => resolveResult(m).state === 'ok').slice(-5).reverse();
     const next = ms.filter((m) => m.date >= ctx.today && m.status !== 'afgelast' && resolveResult(m).state !== 'ok').slice(0, 3);

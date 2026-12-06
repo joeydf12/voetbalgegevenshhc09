@@ -13,12 +13,58 @@
   "addedOn": "2026-12-06",
   "home": {
     "team": "edn56",
-    "incomplete": true,
+    "trainer": "Coen Vos",
     "starters": [
       {
         "nr": 1,
         "name": "Floris de Bas",
         "pos": "Keeper"
+      },
+      {
+        "nr": 2,
+        "name": "Jens van Dorst",
+        "yellow": 1,
+        "out": true
+      },
+      {
+        "nr": 7,
+        "name": "Kevin Paulissen"
+      },
+      {
+        "nr": 8,
+        "name": "Luuk van Doormaal",
+        "yellow": 1
+      },
+      {
+        "nr": 9,
+        "name": "Greg van Gils"
+      },
+      {
+        "nr": 10,
+        "name": "Hein de Bresser"
+      },
+      {
+        "nr": 12,
+        "name": "Rob Hesselmans",
+        "captain": true
+      },
+      {
+        "nr": 13,
+        "name": "Teun Verhoeven",
+        "out": true
+      },
+      {
+        "nr": 14,
+        "name": "Teun Reijrink"
+      },
+      {
+        "nr": 15,
+        "name": "Sven van Gils"
+      },
+      {
+        "nr": 17,
+        "name": "Robin van den Broek",
+        "out": true
       }
     ],
     "subs": [
@@ -55,8 +101,7 @@
         "hidden": true,
         "pos": "Teamspeler"
       }
-    ],
-    "trainer": "Coen Vos"
+    ]
   },
   "away": {
     "team": "riel",

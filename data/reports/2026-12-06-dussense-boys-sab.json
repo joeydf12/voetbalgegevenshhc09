@@ -1,0 +1,63 @@
+{
+  "matchId": "dussense-boys-sab",
+  "date": "2026-12-06",
+  "home": "dussense-boys",
+  "away": "sab",
+  "result": {
+    "home": 1,
+    "away": 3
+  },
+  "ht": null,
+  "orderKnown": false,
+  "goals": [
+    {
+      "minute": null,
+      "extra": 0,
+      "player": null,
+      "team": "dussense-boys",
+      "playerTeam": "dussense-boys",
+      "score": null,
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": null,
+      "extra": 0,
+      "player": "Jimmy Gimbrere",
+      "team": "sab",
+      "playerTeam": "sab",
+      "score": null,
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": null,
+      "extra": 0,
+      "player": "Jimmy Gimbrere",
+      "team": "sab",
+      "playerTeam": "sab",
+      "score": null,
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": null,
+      "extra": 0,
+      "player": "Quinten Hermes",
+      "team": "sab",
+      "playerTeam": "sab",
+      "score": null,
+      "og": false,
+      "note": null
+    }
+  ],
+  "source": {
+    "name": "Voetbal.nl (opstelling)",
+    "key": "opgave",
+    "url": null,
+    "publishedAt": null
+  },
+  "summary": null,
+  "incomplete": false,
+  "addedOn": "2026-12-06"
+}

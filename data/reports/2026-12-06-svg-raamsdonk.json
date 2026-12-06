@@ -1,0 +1,104 @@
+{
+  "matchId": "svg-raamsdonk",
+  "date": "2026-12-06",
+  "home": "svg",
+  "away": "raamsdonk",
+  "result": {
+    "home": 2,
+    "away": 3
+  },
+  "ht": {
+    "home": 0,
+    "away": 2
+  },
+  "goals": [
+    {
+      "minute": 12,
+      "extra": 0,
+      "player": "Luuk Nieuwesteeg",
+      "team": "raamsdonk",
+      "playerTeam": "raamsdonk",
+      "score": [
+        0,
+        1
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 27,
+      "extra": 0,
+      "player": "Luuk Nieuwesteeg",
+      "team": "raamsdonk",
+      "playerTeam": "raamsdonk",
+      "score": [
+        0,
+        2
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 55,
+      "extra": 0,
+      "player": "Bilal Chahid",
+      "team": "svg",
+      "playerTeam": "svg",
+      "score": [
+        1,
+        2
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 65,
+      "extra": 0,
+      "player": "Mike Verhagen",
+      "team": "svg",
+      "playerTeam": "svg",
+      "score": [
+        2,
+        2
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 75,
+      "extra": 0,
+      "player": "Lars Krabbendam",
+      "team": "raamsdonk",
+      "playerTeam": "raamsdonk",
+      "score": [
+        2,
+        3
+      ],
+      "og": false,
+      "note": null
+    }
+  ],
+  "source": {
+    "name": "Brabants Dagblad (Kees Klijn)",
+    "key": "bd",
+    "url": null,
+    "publishedAt": "2026-12-06"
+  },
+  "summary": "Raamsdonk stond bij rust met 0-2 voor door twee doelpunten van Luuk Nieuwesteeg. SVG kwam na rust terug tot 2-2, maar een rode kaart brak de ploeg op; Lars Krabbendam besliste het.",
+  "incomplete": false,
+  "addedOn": "2026-12-06",
+  "articles": [
+    {
+      "source": "Brabants Dagblad (bd.nl)",
+      "author": "Kees Klijn",
+      "published": "2026-12-06",
+      "title": "Luuk keert na een maand terug van een blessure en wordt matchwinnaar bij EDN’56 (deel van het artikel)",
+      "paragraphs": [
+        "SVG – Raamsdonk 2-3 (0-2). 12. Luuk Nieuwesteeg 0-1 27. Luuk Nieuwesteeg 0-2 55. Bilal Chahid 1-2 65. Mike Verhagen 2-2 75. Lars Krabbendam 2-3. Rood: Mohamed Habtat (SVG).",
+        "In de eerste drie minuten had de koploper al drie keer toe kunnen slaan. Later in de eerste helft gebeurde dat alsnog door dé topschutter in de vijfde klasse B: Luuk Nieuwesteeg. ,,Xander van Spaandonk heeft ons nog in de wedstrijd gehouden”, vond SVG-trainer Pieter Elias, ,,anders had het bij de thee 0-5 gestaan. In de tweede helft lieten we een heel ander gezicht zien, geweldig gespeeld. Kwamen we prima terug, maar die rode kaart heeft ons genekt.”",
+        "Voor SVG is de winterstop aangebroken. Elias: ,,We zijn heel matig begonnen, met één puntje uit drie. Daarna raakten we gewend aan elkaar. Het is een eenheid geworden, daar hebben we die vijfde plaats aan te danken.”",
+        "Jordy Valkestijn, trainer van Raamsdonk, weet het verval in de tweede helft aan noodgedwongen wissels in de rust. ,,Daardoor stond het verdedigend minder goed, al hebben we niet echt veel weggegeven.”"
+      ]
+    }
+  ]
+}

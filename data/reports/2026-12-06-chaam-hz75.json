@@ -1,0 +1,90 @@
+{
+  "matchId": "chaam-hz75",
+  "date": "2026-12-06",
+  "home": "chaam",
+  "away": "hz75",
+  "result": {
+    "home": 3,
+    "away": 1
+  },
+  "ht": {
+    "home": 3,
+    "away": 0
+  },
+  "goals": [
+    {
+      "minute": 9,
+      "extra": 0,
+      "player": "Bas Goos",
+      "team": "chaam",
+      "playerTeam": "chaam",
+      "score": [
+        1,
+        0
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 12,
+      "extra": 0,
+      "player": "Wessel van Engelen",
+      "team": "chaam",
+      "playerTeam": "chaam",
+      "score": [
+        2,
+        0
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 29,
+      "extra": 0,
+      "player": "Wessel van Engelen",
+      "team": "chaam",
+      "playerTeam": "chaam",
+      "score": [
+        3,
+        0
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 75,
+      "extra": 0,
+      "player": "Maikel van Ham",
+      "team": "hz75",
+      "playerTeam": "hz75",
+      "score": [
+        3,
+        1
+      ],
+      "og": false,
+      "note": null
+    }
+  ],
+  "source": {
+    "name": "Brabants Dagblad (Kees Klijn)",
+    "key": "bd",
+    "url": null,
+    "publishedAt": "2026-12-06"
+  },
+  "summary": "Chaam stond na een half uur al met 3-0 voor en speelde de vijfde wedstrijd op rij zonder nederlaag. HZ'75 deed in de tweede helft nog iets terug.",
+  "incomplete": false,
+  "addedOn": "2026-12-06",
+  "articles": [
+    {
+      "source": "Brabants Dagblad (bd.nl)",
+      "author": "Kees Klijn",
+      "published": "2026-12-06",
+      "title": "Luuk keert na een maand terug van een blessure en wordt matchwinnaar bij EDN’56 (deel van het artikel)",
+      "paragraphs": [
+        "Chaam – HZ’75 3-1 (3-0). 9. Bas Goos 1-0 12. Wessel van Engelen 2-0 29. Wessel van Engelen 3-0 75. Maikel van Ham 3-1.",
+        "HZ’75 had donderdag in de inhaalwedstrijd tegen SVSOS zijn tweede puntje gepakt. Het werd 2-2. Assistent-trainer Kevin van der Schans had gehoopt dat daarmee de lijdensweg aan nederlagen zou worden doorbroken. Na een halfuur wist hij dat het niet meer dan een illusie was.",
+        "„Als de afspraken niet worden nageleefd, dan wordt het lastig om een resultaat te boeken.” Hij snakt naar de winterstop. „Het is elke week puzzelen, dat je spelers van het tweede mee moet nemen. Die hebben er al een pot opzitten. Afgelopen donderdag dus niet, vandaar dat we het zo goed deden.” Voor Chaam, dat heel beroerd aan de competitie was begonnen, was het al de vijfde wedstrijd op rij zonder nederlaag."
+      ]
+    }
+  ]
+}

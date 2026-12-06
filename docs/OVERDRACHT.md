@@ -55,6 +55,8 @@ Lees eerst `../CLAUDE.md` en `../taken/README.md`. Dit bestand zegt wat er al ge
 
 - 2026-12-06: speelronde 6-12: alle 6 uitslagen (4 van screenshots, SVG – Raamsdonk 2-3 en Dussense Boys – SAB 1-3 afgeleid uit de officiële stand, eenduidig), stand Voetbal.nl t/m 6-12 (komt overeen), opstellingen Elshout – GESTA, SVSOS – HHC, Chaam – HZ, EDN – Riel (EDN-kant onvolledig). Nieuw: Mats Loots (Riel), Teun Verhees (SVSOS).
 
+- 2026-12-06: BD-verslag Kees Klijn speelronde 6-12 (alle 6 wedstrijden, minuten en tekst). SVSOS – HHC: maker Rik van de Wiel (krant, bevestigd door gebruiker; eerdere opgave Mees de Fijter vervangen).
+
 ## Open (in deze volgorde)
 1. ~~RLS-test (e-mailopzet, vervangen)~~ **geslaagd op 2026-11-27** (`supabase/oud-rls-test-email.sql`, door de gebruiker in de SQL Editor gedraaid, alles teruggedraaid): A wijzigt eigen keuze, beide leden lezen alles, B kan rijen/feedback van A niet wijzigen, verwijderen of onder A's id schrijven, 2001 tekens en ongeldige status geweigerd, niet-lid ziet en schrijft niets, anoniem geweigerd. Opnieuw geslaagd na de advisor-fix (2026-11-27, 15/15). Draai dit script opnieuw na elke wijziging aan de `ts_`-policies.
 2. ~~Advisor-fix~~ **uitgevoerd 2026-11-27** (`supabase/02-advisor-fix.sql`). Overgebleven bewuste adviezen voor deze site: `ts_members` zonder policies (INFO, ledenlijst niet via API) en `ts_team()` uitvoerbaar voor ingelogden (WARN, nodig voor de site; geeft alleen iets terug aan teamleden). De overige adviezen horen bij andere HHC-apps.

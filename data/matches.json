@@ -1530,6 +1530,14 @@
     "status": "scheduled",
     "evidence": [
       {
+        "source": "bd",
+        "home": 3,
+        "away": 1,
+        "htHome": 3,
+        "htAway": 0,
+        "retrievedAt": "2026-12-06"
+      },
+      {
         "source": "voetbalnl",
         "home": 3,
         "away": 1,
@@ -1545,6 +1553,14 @@
     "time": "14:00",
     "status": "scheduled",
     "evidence": [
+      {
+        "source": "bd",
+        "home": 1,
+        "away": 3,
+        "htHome": 0,
+        "htAway": 2,
+        "retrievedAt": "2026-12-06"
+      },
       {
         "source": "voetbalnl",
         "home": 1,
@@ -1562,6 +1578,14 @@
     "status": "scheduled",
     "evidence": [
       {
+        "source": "bd",
+        "home": 1,
+        "away": 0,
+        "htHome": 0,
+        "htAway": 0,
+        "retrievedAt": "2026-12-06"
+      },
+      {
         "source": "voetbalnl",
         "home": 1,
         "away": 0,
@@ -1577,6 +1601,14 @@
     "time": "14:00",
     "status": "scheduled",
     "evidence": [
+      {
+        "source": "bd",
+        "home": 1,
+        "away": 0,
+        "htHome": 1,
+        "htAway": 0,
+        "retrievedAt": "2026-12-06"
+      },
       {
         "source": "voetbalnl",
         "home": 1,
@@ -1594,6 +1626,14 @@
     "status": "scheduled",
     "evidence": [
       {
+        "source": "bd",
+        "home": 2,
+        "away": 3,
+        "htHome": 0,
+        "htAway": 2,
+        "retrievedAt": "2026-12-06"
+      },
+      {
         "source": "voetbalnl",
         "home": 2,
         "away": 3,
@@ -1609,6 +1649,14 @@
     "time": "14:00",
     "status": "scheduled",
     "evidence": [
+      {
+        "source": "bd",
+        "home": 1,
+        "away": 1,
+        "htHome": 0,
+        "htAway": 1,
+        "retrievedAt": "2026-12-06"
+      },
       {
         "source": "voetbalnl",
         "home": 1,

@@ -1528,7 +1528,14 @@
     "date": "2026-12-06",
     "time": "14:00",
     "status": "scheduled",
-    "evidence": []
+    "evidence": [
+      {
+        "source": "voetbalnl",
+        "home": 3,
+        "away": 1,
+        "retrievedAt": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "dussense-boys-sab",
@@ -1537,7 +1544,14 @@
     "date": "2026-12-06",
     "time": "14:00",
     "status": "scheduled",
-    "evidence": []
+    "evidence": [
+      {
+        "source": "voetbalnl",
+        "home": 1,
+        "away": 3,
+        "retrievedAt": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "edn56-riel",
@@ -1546,7 +1560,14 @@
     "date": "2026-12-06",
     "time": "14:00",
     "status": "scheduled",
-    "evidence": []
+    "evidence": [
+      {
+        "source": "voetbalnl",
+        "home": 1,
+        "away": 0,
+        "retrievedAt": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "elshout-gesta",
@@ -1555,7 +1576,14 @@
     "date": "2026-12-06",
     "time": "14:00",
     "status": "scheduled",
-    "evidence": []
+    "evidence": [
+      {
+        "source": "voetbalnl",
+        "home": 1,
+        "away": 0,
+        "retrievedAt": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "svg-raamsdonk",
@@ -1564,7 +1592,14 @@
     "date": "2026-12-06",
     "time": "14:00",
     "status": "scheduled",
-    "evidence": []
+    "evidence": [
+      {
+        "source": "voetbalnl",
+        "home": 2,
+        "away": 3,
+        "retrievedAt": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "svsos-hhc09",
@@ -1573,7 +1608,14 @@
     "date": "2026-12-06",
     "time": "14:00",
     "status": "scheduled",
-    "evidence": []
+    "evidence": [
+      {
+        "source": "voetbalnl",
+        "home": 1,
+        "away": 1,
+        "retrievedAt": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "gesta-svg",

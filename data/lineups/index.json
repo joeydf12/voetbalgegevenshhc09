@@ -2,6 +2,7 @@
   "files": [
     "chaam-dussense-boys.json",
     "chaam-edn56.json",
+    "chaam-hz75.json",
     "chaam-sab.json",
     "chaam-svsos.json",
     "dussense-boys-gesta.json",
@@ -11,9 +12,11 @@
     "edn56-dussense-boys.json",
     "edn56-elshout.json",
     "edn56-hz75.json",
+    "edn56-riel.json",
     "edn56-svsos.json",
     "elshout-chaam.json",
     "elshout-dussense-boys.json",
+    "elshout-gesta.json",
     "elshout-hhc09.json",
     "elshout-svg.json",
     "gesta-chaam.json",
@@ -53,6 +56,7 @@
     "svg-hhc09.json",
     "svsos-dussense-boys.json",
     "svsos-elshout.json",
+    "svsos-hhc09.json",
     "svsos-raamsdonk.json",
     "svsos-svg.json"
   ]

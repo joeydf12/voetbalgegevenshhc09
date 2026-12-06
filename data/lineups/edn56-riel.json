@@ -1,0 +1,149 @@
+{
+  "matchId": "edn56-riel",
+  "date": "2026-12-06",
+  "score": [
+    1,
+    0
+  ],
+  "source": {
+    "name": "Voetbal.nl",
+    "key": "voetbalnl",
+    "matchNr": null
+  },
+  "addedOn": "2026-12-06",
+  "home": {
+    "team": "edn56",
+    "incomplete": true,
+    "starters": [
+      {
+        "nr": 1,
+        "name": "Floris de Bas",
+        "pos": "Keeper"
+      }
+    ],
+    "subs": [
+      {
+        "nr": 3,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler"
+      },
+      {
+        "nr": 4,
+        "name": "Stijn van de Wiel",
+        "in": true
+      },
+      {
+        "nr": 5,
+        "name": "Harm van den Brand"
+      },
+      {
+        "nr": 6,
+        "name": "Milan Paulissen",
+        "in": true
+      },
+      {
+        "nr": 11,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler",
+        "in": true
+      },
+      {
+        "nr": 18,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler"
+      }
+    ],
+    "trainer": "Coen Vos"
+  },
+  "away": {
+    "team": "riel",
+    "starters": [
+      {
+        "nr": 1,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler"
+      },
+      {
+        "nr": 2,
+        "name": "Kirill van Autreve"
+      },
+      {
+        "nr": 4,
+        "name": "Jochem van der Heijden"
+      },
+      {
+        "nr": 5,
+        "name": "Koen Schellekens"
+      },
+      {
+        "nr": 6,
+        "name": "Joris van der Bruggen",
+        "out": true
+      },
+      {
+        "nr": 9,
+        "name": "Joshua Paymans"
+      },
+      {
+        "nr": 10,
+        "name": "Jesse van den Corput",
+        "captain": true
+      },
+      {
+        "nr": 11,
+        "name": "Joshua Janssen",
+        "out": true
+      },
+      {
+        "nr": 13,
+        "name": "Bram Fonken",
+        "out": true
+      },
+      {
+        "nr": 15,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler"
+      },
+      {
+        "nr": 18,
+        "name": "Lucas van der Bruggen",
+        "out": true
+      }
+    ],
+    "subs": [
+      {
+        "nr": 3,
+        "name": "Bram Schellekens",
+        "in": true
+      },
+      {
+        "nr": 7,
+        "name": "Maarten Wesdorp",
+        "in": true
+      },
+      {
+        "nr": 8,
+        "name": "Lars Bokma"
+      },
+      {
+        "nr": 12,
+        "name": "Mats Loots",
+        "in": true
+      },
+      {
+        "nr": 14,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler",
+        "yellow": 1,
+        "in": true
+      }
+    ],
+    "trainer": null
+  }
+}

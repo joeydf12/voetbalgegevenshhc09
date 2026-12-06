@@ -1,0 +1,43 @@
+{
+  "matchId": "svsos-hhc09",
+  "date": "2026-12-06",
+  "home": "svsos",
+  "away": "hhc09",
+  "result": {
+    "home": 1,
+    "away": 1
+  },
+  "ht": null,
+  "orderKnown": false,
+  "goals": [
+    {
+      "minute": null,
+      "extra": 0,
+      "player": null,
+      "team": "svsos",
+      "playerTeam": "svsos",
+      "score": null,
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": null,
+      "extra": 0,
+      "player": "Mees de Fijter",
+      "team": "hhc09",
+      "playerTeam": "hhc09",
+      "score": null,
+      "og": false,
+      "note": null
+    }
+  ],
+  "source": {
+    "name": "Opgave teamlid",
+    "key": "opgave",
+    "url": null,
+    "publishedAt": null
+  },
+  "summary": null,
+  "incomplete": false,
+  "addedOn": "2026-12-06"
+}

@@ -1,0 +1,182 @@
+{
+  "matchId": "svg-raamsdonk",
+  "date": "2026-12-06",
+  "score": [
+    2,
+    3
+  ],
+  "source": {
+    "name": "Voetbal.nl",
+    "key": "voetbalnl",
+    "matchNr": null
+  },
+  "addedOn": "2026-12-06",
+  "home": {
+    "team": "svg",
+    "starters": [
+      {
+        "nr": 1,
+        "name": "Xander van Spaendonk"
+      },
+      {
+        "nr": 4,
+        "name": "Mohamed Habtat",
+        "pos": "Teamspeler",
+        "red": 1,
+        "nameSource": "gebruiker; BD 6-12 (rode kaart tegen Raamsdonk)"
+      },
+      {
+        "nr": 5,
+        "name": "Pieter Koot"
+      },
+      {
+        "nr": 7,
+        "name": "Mike Verhagen",
+        "yellow": 1
+      },
+      {
+        "nr": 8,
+        "name": "Nick Verduijn"
+      },
+      {
+        "nr": 9,
+        "name": "Shuburney Rosaria",
+        "out": true
+      },
+      {
+        "nr": 10,
+        "name": "Nassreddine el Haddadi",
+        "yellow": 1
+      },
+      {
+        "nr": 12,
+        "name": "Younes Aknin",
+        "pos": "Middenvelder",
+        "out": true
+      },
+      {
+        "nr": 14,
+        "name": "Joep Melis",
+        "captain": true
+      },
+      {
+        "nr": 19,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler",
+        "yellow": 1
+      },
+      {
+        "nr": 34,
+        "name": "Bilal Chahid"
+      }
+    ],
+    "subs": [
+      {
+        "nr": 3,
+        "name": "Brian Verhoeven"
+      },
+      {
+        "nr": 6,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler",
+        "in": true
+      },
+      {
+        "nr": 11,
+        "name": "Tyren van Embricqs",
+        "pos": "Middenvelder",
+        "in": true
+      },
+      {
+        "nr": 18,
+        "name": "Abdellah Aknin"
+      }
+    ],
+    "trainer": null
+  },
+  "away": {
+    "team": "raamsdonk",
+    "starters": [
+      {
+        "nr": 1,
+        "name": "Tijs Rutters"
+      },
+      {
+        "nr": 2,
+        "name": "Daan Schipperen"
+      },
+      {
+        "nr": 4,
+        "name": "Lars van Strien",
+        "captain": true,
+        "out": true
+      },
+      {
+        "nr": 5,
+        "name": "Bas de Nijs"
+      },
+      {
+        "nr": 6,
+        "name": "Joep Leijten",
+        "out": true
+      },
+      {
+        "nr": 7,
+        "name": "Mischa Anssems",
+        "pos": "Teamspeler",
+        "nameSource": "afgeleid uit opstelling op de clubsite van Raamsdonk"
+      },
+      {
+        "nr": 9,
+        "name": "Faas Verschuren",
+        "out": true
+      },
+      {
+        "nr": 10,
+        "name": "Luuk Nieuwesteeg",
+        "pos": "Teamspeler",
+        "nameSource": "afgeleid uit opstelling op de clubsite van Raamsdonk"
+      },
+      {
+        "nr": 11,
+        "name": "Jayden van Seeters"
+      },
+      {
+        "nr": 14,
+        "name": "Coen van Avendonk"
+      },
+      {
+        "nr": 15,
+        "name": "Jari Meeuwissen"
+      }
+    ],
+    "subs": [
+      {
+        "nr": 8,
+        "name": "Justin van Strien",
+        "in": true
+      },
+      {
+        "nr": 12,
+        "name": "Tygo Geuzendam"
+      },
+      {
+        "nr": 16,
+        "name": "Lars Krabbendam",
+        "in": true
+      },
+      {
+        "nr": 17,
+        "name": "Kevin Meijnhardt",
+        "in": true
+      },
+      {
+        "nr": 21,
+        "name": "Timo Fens"
+      }
+    ],
+    "trainer": null
+  }
+}

@@ -18,13 +18,9 @@ Overzicht uit de data (geen bron; opnieuw op te bouwen met `node scripts/dev/ont
 - [ ] **08-11 · VV Raamsdonk – VV Chaam 1-1**: Luuk Oomen (0-1), Coen van Avendonk (1-1).
 - [ ] **15-11 · EDN '56 – Dussense Boys 3-1**: Robin van den Broek (1-0), Teun Reijrink (2-0), Robin van den Broek (3-1).
 
-## Alleen makers bekend, volgorde en minuten niet (14)
-- **20-09 · EDN '56 – VV HZ '75 1-1**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
-- **20-09 · VV SVG – RKVV GESTA 1-1**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
-- **20-09 · VV Chaam – SVSOS 2-4**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
+## Alleen makers bekend, volgorde en minuten niet (10)
 - **27-09 · RKVV GESTA – EDN '56 2-4**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
 - **27-09 · VV HZ '75 – SC Elshout 1-4**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
-- **27-09 · VV Riel – VV SVG 2-1**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
 - **27-09 · SVSOS – Dussense Boys 0-4**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
 - **11-10 · VV Chaam – Dussense Boys 3-2**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
 - **08-11 · Dussense Boys – VV HZ '75 9-1**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
@@ -32,16 +28,21 @@ Overzicht uit de data (geen bron; opnieuw op te bouwen met `node scripts/dev/ont
 - **15-11 · VV HZ '75 – RKVV GESTA 0-3**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
 - **22-11 · RKVV GESTA – VV Chaam 3-4**: alleen makers bekend (VoetbalNederland), geen volgorde/minuten.
 - **29-11 · VV SVG – Dussense Boys 2-0**: alleen makers bekend (Eindhovens Dagblad), geen volgorde/minuten.
-- **03-12 · SC Elshout – VV SVG 3-3**: alleen makers bekend (Krantverslag (Kees Klijn)), geen volgorde/minuten.
+- **03-12 · SC Elshout – VV SVG 3-3**: alleen makers bekend (Brabants Dagblad), geen volgorde/minuten.
 
 ## Topscorerslijst VoetbalNederland (2026-11-28): nog niet geplaatst (2)
 - [ ] **Remco v.d. Hooven** (SC Elshout): 8 op VoetbalNederland, 4 geplaatst → nog **4**.
 - [ ] **Jordi van de Korput** (VV Raamsdonk): 6 op VoetbalNederland, 2 geplaatst → nog **4**.
 
-## Bij ons méér dan op de topscorerslijst (controleren) (1)
+## Bij ons méér dan op de topscorerslijst (controleren) (6)
+- **Luuk Nieuwesteeg** (VV Raamsdonk): 14 in onze verslagen, 12 op VoetbalNederland.
+- **Rik van de Wiel** (HHC '09): 9 in onze verslagen, 8 op VoetbalNederland.
 - **Teun Reijrink** (EDN '56): 5 in onze verslagen, 4 op VoetbalNederland.
+- **Quinten Hermes** (SAB): 5 in onze verslagen, 4 op VoetbalNederland.
+- **Dorus Boers** (SVSOS): 5 in onze verslagen, 4 op VoetbalNederland.
+- **Luuk Rosendaal** (Dussense Boys): 5 in onze verslagen, 4 op VoetbalNederland.
 
-Wel in onze verslagen, niet op de topscorerslijst (2 of meer): Kursat Bucakli (VV HZ '75, 2), Calvin Vertriest (SAB, 2), Joris van de Bruggen (VV Riel, 2), Tom Verschueren (RKVV GESTA, 2), Joshua Paymans (VV Riel, 2), Shuburney Rosaria (VV SVG, 2), Bas Goos (VV Chaam, 2), Dani Verhoeven (SAB, 2), Jules van de Pol (SAB, 2), Joep Melis (VV SVG, 2), Jayden van Seeters (VV Raamsdonk, 2), Lars van Strien (VV Raamsdonk, 3), Owen Kramer (VV Raamsdonk, 2), Jesper Priems (SVSOS, 2), Hein de Bresser (EDN '56, 2), Thomas Dankers (SC Elshout, 2), Luuk Oomen (VV Chaam, 2), Cas van Gaalen (SAB, 2).
+Wel in onze verslagen, niet op de topscorerslijst (2 of meer): Kursat Bucakli (VV HZ '75, 2), Calvin Vertriest (SAB, 2), Joris van de Bruggen (VV Riel, 2), Tom Verschueren (RKVV GESTA, 2), Joshua Paymans (VV Riel, 2), Shuburney Rosaria (VV SVG, 2), Bas Goos (VV Chaam, 3), Dani Verhoeven (SAB, 2), Jules van de Pol (SAB, 2), Joep Melis (VV SVG, 2), Jayden van Seeters (VV Raamsdonk, 2), Lars van Strien (VV Raamsdonk, 3), Owen Kramer (VV Raamsdonk, 2), Jesper Priems (SVSOS, 2), Hein de Bresser (EDN '56, 2), Thomas Dankers (SC Elshout, 3), Luuk Oomen (VV Chaam, 2), Cas van Gaalen (SAB, 2), Jimmy Gimbrere (SAB, 3), Wessel van Engelen (VV Chaam, 2).
 
 ## Zoekhulp: per ploeg de wedstrijden met ontbrekende makers
 ### VV SVG

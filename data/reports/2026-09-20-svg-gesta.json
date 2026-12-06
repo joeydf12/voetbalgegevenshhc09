@@ -7,8 +7,10 @@
     "home": 1,
     "away": 1
   },
-  "ht": null,
-  "orderKnown": false,
+  "ht": {
+    "home": 1,
+    "away": 0
+  },
   "goals": [
     {
       "minute": 18,
@@ -16,28 +18,46 @@
       "player": "Nassreddine el Haddadi",
       "team": "svg",
       "playerTeam": "svg",
-      "score": null,
+      "score": [
+        1,
+        0
+      ],
       "og": false,
       "note": null
     },
     {
-      "minute": null,
+      "minute": 50,
       "extra": 0,
       "player": "Tom Verschueren",
       "team": "gesta",
       "playerTeam": "gesta",
-      "score": null,
+      "score": [
+        1,
+        1
+      ],
       "og": false,
       "note": null
     }
   ],
   "source": {
-    "name": "VoetbalNederland",
-    "key": "voetbalnederland",
+    "name": "BN DeStem (Kees Klijn)",
+    "key": "bd",
     "url": null,
-    "publishedAt": null
+    "publishedAt": "2026-09-20"
   },
-  "summary": null,
+  "summary": "Spannende wedstrijd met een terechte uitslag volgens beide kampen. SVG ging rusten met 1-0, Gesta maakte na rust gelijk. Er werd geen kaart gegeven.",
   "incomplete": false,
-  "addedOn": "2026-11-28"
+  "addedOn": "2026-12-05",
+  "articles": [
+    {
+      "source": "BN DeStem (bndestem.nl)",
+      "author": "Kees Klijn",
+      "published": "2026-09-20",
+      "paragraphs": [
+        "SVG - Gesta 1-1 (1-0). 18. Nassr el Haddadi 1-0, 50. Tom Verschuren 1-1.",
+        "Een spannende wedstrijd met een terechte uitslag, vond SVG-assistent Marco van de Ven. „En niet één kaart gepakt, dat is bijzonder. Want onze jongens zijn gewend om op het randje te spelen. Maar de scheidsrechter voelde het helemaal goed aan. Hij fluit normaal veel hoger, maar had een vrije dag. Dus liet hij zich toch inroosteren.”",
+        "Dirk Godrie, trainer van het gedegradeerde Gesta, was ook zeker te spreken over de leidsman. „De vlaggenman stond bij ons doelpunt met zijn vlag omhoog, maar hij had in de smiezen dat het geen buitenspel was.” Over de uitslag: „Tevreden, al had ik vooraf op iets meer gehoopt.”"
+      ]
+    }
+  ]
 }

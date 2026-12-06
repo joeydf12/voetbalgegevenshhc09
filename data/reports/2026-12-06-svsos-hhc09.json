@@ -1,0 +1,65 @@
+{
+  "matchId": "svsos-hhc09",
+  "date": "2026-12-06",
+  "home": "svsos",
+  "away": "hhc09",
+  "result": {
+    "home": 1,
+    "away": 1
+  },
+  "ht": {
+    "home": 0,
+    "away": 1
+  },
+  "goals": [
+    {
+      "minute": 4,
+      "extra": 0,
+      "player": "Rik van de Wiel",
+      "team": "hhc09",
+      "playerTeam": "hhc09",
+      "score": [
+        0,
+        1
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 76,
+      "extra": 0,
+      "player": "Dorus Boers",
+      "team": "svsos",
+      "playerTeam": "svsos",
+      "score": [
+        1,
+        1
+      ],
+      "og": false,
+      "note": null
+    }
+  ],
+  "source": {
+    "name": "Brabants Dagblad (Kees Klijn)",
+    "key": "bd",
+    "url": null,
+    "publishedAt": "2026-12-06"
+  },
+  "summary": "HHC'09 kwam al na vier minuten voor via Rik van de Wiel, maar liet daarna veel kansen liggen en raakte de paal. Dorus Boers maakte in de 76e minuut gelijk. Trainer Gilbert de Fijter vond dat HHC beter was; SVSOS-trainer Albert de Laat kon goed leven met het punt.",
+  "incomplete": false,
+  "addedOn": "2026-12-06",
+  "articles": [
+    {
+      "source": "Brabants Dagblad (bd.nl)",
+      "author": "Kees Klijn",
+      "published": "2026-12-06",
+      "title": "Luuk keert na een maand terug van een blessure en wordt matchwinnaar bij EDN’56 (deel van het artikel)",
+      "paragraphs": [
+        "SVSOS – HHC’09 1-1 (0-1). 4. Rik van de Wiel 0-1 76. Dorus Broers 1-1.",
+        "HHC’09 was al lange tijd in heel goede doen, scoorde ook veel. ,,Hadden we ook vanmiddag moeten doen, maar we maakten de kansen niet af”, zag trainer Gilbert de Fijter.",
+        ",,Ook pech gehad met een bal tegen de binnenkant van de paal. We hadden een pingel moeten krijgen. En vlak voor de gelijkmaker werd gescoord werd een speler van ons getorpedeerd. Kennelijk was blauw de lievelingskleur van de scheidsrechter.” Het is de clubkleur van SVSOS. Nuancerend: ,,Het lag niet aan hem dat we gelijk hebben gespeeld, het is onze eigen schuld.”",
+        "Dat HHC’09 zo veel beter was, daar was trainer Albert de Laat het niet mee eens. „Alleen het eerste kwartier, toen had het ook zomaar 0-2 kunnen staan. Ik kan zelf heel goed leven met een gelijkspel.”"
+      ]
+    }
+  ]
+}

@@ -211,7 +211,7 @@ export function validateData(data, { today }) {
     const tag = `Nieuws #${i + 1}`;
     if (!ids.has(n.team)) err(`${tag}: onbekende ploeg ${n.team}`);
     if (!n.title) err(`${tag}: titel ontbreekt`);
-    if (!/^https?:\/\//.test(n.url || '')) err(`${tag}: link moet met http(s):// beginnen`);
+    if (n.url && !/^https?:\/\//.test(n.url)) err(`${tag}: link moet met http(s):// beginnen`); // link is optioneel
     if (!isDate(n.date)) err(`${tag}: ongeldige datum`);
     if (!n.source) err(`${tag}: bron ontbreekt`);
   }

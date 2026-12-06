@@ -1,0 +1,162 @@
+{
+  "matchId": "svsos-hhc09",
+  "date": "2026-12-06",
+  "score": [
+    1,
+    1
+  ],
+  "source": {
+    "name": "Voetbal.nl",
+    "key": "voetbalnl",
+    "matchNr": null
+  },
+  "addedOn": "2026-12-06",
+  "home": {
+    "team": "svsos",
+    "starters": [
+      {
+        "nr": 1,
+        "name": "Lars Jonkers"
+      },
+      {
+        "nr": 2,
+        "name": "Matthijs van Oort"
+      },
+      {
+        "nr": 4,
+        "name": "Jasper van Waes"
+      },
+      {
+        "nr": 6,
+        "name": "Guus Abrahams"
+      },
+      {
+        "nr": 7,
+        "name": "Dorus Boers",
+        "captain": true
+      },
+      {
+        "nr": 8,
+        "name": "Jeroen Brekelmans"
+      },
+      {
+        "nr": 9,
+        "name": "Gijs van Oort"
+      },
+      {
+        "nr": 10,
+        "name": "Ruud van Dijck"
+      },
+      {
+        "nr": 11,
+        "name": "Jesper Priems"
+      },
+      {
+        "nr": 12,
+        "name": "Giel Jansma",
+        "yellow": 1
+      },
+      {
+        "nr": 14,
+        "name": "Lars Priems"
+      }
+    ],
+    "subs": [
+      {
+        "nr": 3,
+        "name": "Tygo Krieckaart"
+      },
+      {
+        "nr": 5,
+        "name": "Daan Vingerhoets",
+        "pos": "Verdediger"
+      },
+      {
+        "nr": 15,
+        "name": "Teun Verhees"
+      }
+    ],
+    "trainer": null
+  },
+  "away": {
+    "team": "hhc09",
+    "starters": [
+      {
+        "nr": 4,
+        "name": "Jan Hooijmans",
+        "yellow": 1
+      },
+      {
+        "nr": 5,
+        "name": "Tom van der Linden",
+        "pos": "Verdediger"
+      },
+      {
+        "nr": 7,
+        "name": "Tom de Ruiter",
+        "pos": "Middenvelder"
+      },
+      {
+        "nr": 8,
+        "name": "Mees de Fijter"
+      },
+      {
+        "nr": 9,
+        "name": "Timo Willemsen",
+        "pos": "Aanvaller",
+        "yellow": 1
+      },
+      {
+        "nr": 11,
+        "name": "Tim de Fijter",
+        "pos": "Aanvaller"
+      },
+      {
+        "nr": 12,
+        "name": "Jeffrey Fitters",
+        "yellow": 1
+      },
+      {
+        "nr": 17,
+        "name": "Koen Blikman",
+        "pos": "Middenvelder"
+      },
+      {
+        "nr": 18,
+        "name": "Rik van de Wiel",
+        "pos": "Teamspeler",
+        "out": true,
+        "nameSource": "gebruiker (afgeschermd op Voetbal.nl)"
+      },
+      {
+        "nr": 19,
+        "name": "Sjoerd Bruinsma",
+        "pos": "Aanvaller",
+        "nameSource": "gebruiker (afgeschermd op Voetbal.nl)"
+      },
+      {
+        "nr": 70,
+        "name": "Jeffrey van der Loo",
+        "pos": "Keeper",
+        "captain": true
+      }
+    ],
+    "subs": [
+      {
+        "nr": 2,
+        "name": "Patryk Gomulski"
+      },
+      {
+        "nr": 15,
+        "name": "Joey de Fijter",
+        "pos": "Verdediger"
+      },
+      {
+        "nr": 20,
+        "name": "Duncan van Drunen",
+        "in": true
+      }
+    ],
+    "trainer": "Gilbert de Fijter"
+  }
+}

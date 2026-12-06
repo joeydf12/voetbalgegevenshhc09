@@ -10,7 +10,7 @@
   "ht": null,
   "goals": [
     {
-      "minute": 30,
+      "minute": 21,
       "extra": 0,
       "player": "Matheus do Prado Karl",
       "team": "sab",
@@ -23,7 +23,7 @@
       "note": null
     },
     {
-      "minute": 61,
+      "minute": 57,
       "extra": 0,
       "player": "Abdellah Aknin",
       "team": "svg",
@@ -36,24 +36,24 @@
       "note": null
     },
     {
-      "minute": 89,
+      "minute": 69,
       "extra": 0,
-      "player": "Dani Verhoeven",
-      "team": "sab",
-      "playerTeam": "sab",
+      "player": "Joep Melis",
+      "team": "svg",
+      "playerTeam": "svg",
       "score": [
-        2,
-        1
+        1,
+        2
       ],
       "og": false,
       "note": null
     },
     {
-      "minute": 89,
+      "minute": 85,
       "extra": 0,
-      "player": "Joep Melis",
-      "team": "svg",
-      "playerTeam": "svg",
+      "player": "Dani Verhoeven",
+      "team": "sab",
+      "playerTeam": "sab",
       "score": [
         2,
         2
@@ -63,12 +63,12 @@
     }
   ],
   "source": {
-    "name": "VoetbalNederland",
-    "key": "voetbalnederland",
+    "name": "VoetbalBrabant.nl (makers SVG: VoetbalNederland)",
+    "key": "pers",
     "url": null,
-    "publishedAt": null
+    "publishedAt": "2026-11-23"
   },
-  "summary": null,
+  "summary": "SAB kwam via Matheus do Prado Karl op voorsprong en liet daarna veel kansen liggen. Na rust draaide SVG de stand om (een van richting veranderde vrije trap en een volley). Invaller Dani Verhoeven maakte vijf minuten voor tijd gelijk; trainer Tonie Snoeren overheerste toch de teleurstelling.",
   "incomplete": false,
-  "addedOn": "2026-11-28"
+  "addedOn": "2026-12-05"
 }

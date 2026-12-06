@@ -1,0 +1,51 @@
+{
+  "matchId": "elshout-gesta",
+  "date": "2026-12-06",
+  "home": "elshout",
+  "away": "gesta",
+  "result": {
+    "home": 1,
+    "away": 0
+  },
+  "ht": {
+    "home": 1,
+    "away": 0
+  },
+  "goals": [
+    {
+      "minute": 15,
+      "extra": 0,
+      "player": "Thomas Dankers",
+      "team": "elshout",
+      "playerTeam": "elshout",
+      "score": [
+        1,
+        0
+      ],
+      "og": false,
+      "note": null
+    }
+  ],
+  "source": {
+    "name": "Brabants Dagblad (Kees Klijn)",
+    "key": "bd",
+    "url": null,
+    "publishedAt": "2026-12-06"
+  },
+  "summary": "Thomas Dankers maakte in het kwartier het enige doelpunt. Na rust was Elshout volgens trainer Roy Fitters slecht, maar GESTA kon er niet van profiteren.",
+  "incomplete": false,
+  "addedOn": "2026-12-06",
+  "articles": [
+    {
+      "source": "Brabants Dagblad (bd.nl)",
+      "author": "Kees Klijn",
+      "published": "2026-12-06",
+      "title": "Luuk keert na een maand terug van een blessure en wordt matchwinnaar bij EDN’56 (deel van het artikel)",
+      "paragraphs": [
+        "SC Elshout – GESTA 1-0 (1-0). 15. Thomas Dankers 1-0.",
+        "SC Elshout had volgens trainer Roy Fitters voor rust al meer afstand moeten nemen. „Toen speelden we goed. Erna was het slecht, maar was GESTA gelukkig niet bij machte om ons pijn te doen. In ieder geval zal het komende zondag echt anders moeten.” Dan komt de nummer twee koploper Raamsdonk tegen.",
+        "Dirk Godrie, trainer van GESTA, vindt dat zijn ploeg na rust beter in het spel kwam. ,,Ik ben trots op hoe we hebben gereageerd. Dat we ons terug in de wedstrijd vochten, in de tweede helft veel meer afdwongen. Maar uiteindelijk gaat het om de punten. En daar hebben we er te weinig van, pas zes.”"
+      ]
+    }
+  ]
+}

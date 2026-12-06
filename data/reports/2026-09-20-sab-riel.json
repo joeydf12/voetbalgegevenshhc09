@@ -7,10 +7,13 @@
     "home": 3,
     "away": 2
   },
-  "ht": null,
+  "ht": {
+    "home": 0,
+    "away": 0
+  },
   "goals": [
     {
-      "minute": 64,
+      "minute": 50,
       "extra": 0,
       "player": "Calvin Vertriest",
       "team": "sab",
@@ -23,24 +26,24 @@
       "note": null
     },
     {
-      "minute": 80,
-      "extra": 0,
-      "player": "Tonie Snoeren",
-      "team": "sab",
-      "playerTeam": "sab",
-      "score": [
-        2,
-        0
-      ],
-      "og": false,
-      "note": null
-    },
-    {
-      "minute": 84,
+      "minute": 75,
       "extra": 0,
       "player": "Joni Paymans",
       "team": "riel",
       "playerTeam": "riel",
+      "score": [
+        1,
+        1
+      ],
+      "og": false,
+      "note": "pen."
+    },
+    {
+      "minute": 78,
+      "extra": 0,
+      "player": "Tonie Snoeren",
+      "team": "sab",
+      "playerTeam": "sab",
       "score": [
         2,
         1
@@ -49,7 +52,7 @@
       "note": null
     },
     {
-      "minute": 90,
+      "minute": 88,
       "extra": 0,
       "player": "Calvin Vertriest",
       "team": "sab",
@@ -63,7 +66,7 @@
     },
     {
       "minute": 90,
-      "extra": 0,
+      "extra": 1,
       "player": "Joris van de Bruggen",
       "team": "riel",
       "playerTeam": "riel",
@@ -76,12 +79,24 @@
     }
   ],
   "source": {
-    "name": "VoetbalNederland",
-    "key": "voetbalnederland",
+    "name": "BN DeStem (Kees Klijn)",
+    "key": "bd",
     "url": null,
-    "publishedAt": null
+    "publishedAt": "2026-09-20"
   },
-  "summary": null,
+  "summary": "SAB won een wedstrijd met vijf doelpunten na rust. Opvallend: trainer Tonie Snoeren stond zelf in het veld en scoorde de 2-1. Riel deed in blessuretijd nog iets terug.",
   "incomplete": false,
-  "addedOn": "2026-11-28"
+  "addedOn": "2026-12-05",
+  "articles": [
+    {
+      "source": "BN DeStem (bndestem.nl)",
+      "author": "Kees Klijn",
+      "published": "2026-09-20",
+      "paragraphs": [
+        "SAB - Riel 3-2 (0-0). 50. Calvin Vertriest 1-0, 75. Joni Paymans (pen.) 1-1, 78. Tonie Snoeren 2-1, 88. Calvin Vertriest 3-1, 90+1. Joris van der Bruggen 3-2.",
+        "Het was een geweldig tweede doelpunt van Sint Anna Boys. Maar wat vooral opviel: gescoord door de trainer van de thuisclub, Tonie Snoeren. ,,Als de club, waar ik al mijn hele leven lid van ben, mij nodig heeft, dan ben ik er. In de dug-out, op het veld.”",
+        "Zijn collega Gerben Burgmans begint er niet aan. ,,Ik ben zo’n twintig jaar ouder. Maar hij zal het niet uit luxe hebben gedaan.” Ook hij had een schitterend doelpunt gezien. ,,Een stiftje van Gerben. Maar ja, we kopen er niks voor.”"
+      ]
+    }
+  ]
 }

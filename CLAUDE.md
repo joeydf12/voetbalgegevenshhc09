@@ -15,7 +15,7 @@ Statische site, geen build. Antwoord in het Nederlands, kort. Lees `README.md` e
 - Wat in de app staat moet kloppen. Nooit raden; bij twijfel een waarschuwing of een vraag aan mij.
 - Uitslagen hebben bewijs per bron (`hollandsevelden`, `bd`, `voetbalnl`). Tegenstrijdig = niet als feit tonen.
 - Krantentekst: sinds 29-11-2026 mogen verslagen van Kees Klijn (BD/ED) letterlijk worden overgenomen (toestemming volgens de gebruiker, intern gebruik), in `articles` van het verslag (`source`, `title`, `paragraphs`, `partial` als niet alles is aangeleverd; `## ` = tussenkop). Woord voor woord, ook typfouten. Andere bronnen: alleen feiten en een samenvatting in eigen woorden. Geen foto's opslaan.
-- "Afgeschermd" op Voetbal.nl: alleen rugnummer. Geen privégegevens. Trofee-icoon = betekenisloos, C = aanvoerder.
+- "Afgeschermd" op Voetbal.nl: koppel het nummer altijd aan een naam als een bron dat aantoont (gebruiker, krant, clubsite, of een doelpunt terwijl er maar één afgeschermde van die ploeg speelde): `node scripts/link-hidden.mjs [--apply]`, handmatige koppelingen in `data/number-links.json`. De naam krijgt `nameSource` en een * in de opstelling; nummers met meerdere dragers staan bij de selectie. Geen privégegevens. Trofee-icoon = betekenisloos, C = aanvoerder.
 
 ## Taken
 De exacte taken staan in `taken/` (begin bij `taken/README.md`). Voer ze letterlijk uit.

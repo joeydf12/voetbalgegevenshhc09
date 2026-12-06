@@ -1,0 +1,167 @@
+{
+  "matchId": "dussense-boys-sab",
+  "date": "2026-12-06",
+  "score": [
+    1,
+    3
+  ],
+  "source": {
+    "name": "Voetbal.nl",
+    "key": "voetbalnl",
+    "matchNr": null
+  },
+  "addedOn": "2026-12-06",
+  "home": {
+    "team": "dussense-boys",
+    "trainer": "Marco de Haas",
+    "starters": [
+      {
+        "nr": 4,
+        "name": "Jacco de Graaf"
+      },
+      {
+        "nr": 5,
+        "name": "Lars Stevens"
+      },
+      {
+        "nr": 7,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler"
+      },
+      {
+        "nr": 8,
+        "name": "Justin van den Oudenrijn"
+      },
+      {
+        "nr": 9,
+        "name": "Luc Lensvelt"
+      },
+      {
+        "nr": 10,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler",
+        "captain": true
+      },
+      {
+        "nr": 11,
+        "name": "Sem van Tilborg",
+        "out": true
+      },
+      {
+        "nr": 12,
+        "name": "Wessel de Been",
+        "yellow": 1
+      },
+      {
+        "nr": 13,
+        "name": "Joris de Kok"
+      },
+      {
+        "nr": 15,
+        "name": "Luuk Rosendaal"
+      },
+      {
+        "nr": 62,
+        "name": "Yannick Lusse"
+      }
+    ],
+    "subs": [
+      {
+        "nr": 2,
+        "name": "Tigo van Hoorn",
+        "in": true
+      },
+      {
+        "nr": 6,
+        "name": "Samuel van den Broek"
+      },
+      {
+        "nr": 14,
+        "name": "Sjoerd van Herwijnen"
+      }
+    ]
+  },
+  "away": {
+    "team": "sab",
+    "trainer": "Tonie Snoeren",
+    "starters": [
+      {
+        "nr": 21,
+        "name": null,
+        "hidden": true,
+        "pos": "Keeper"
+      },
+      {
+        "nr": 4,
+        "name": "Cas van Gaalen",
+        "out": true
+      },
+      {
+        "nr": 6,
+        "name": "Calvin Vertriest"
+      },
+      {
+        "nr": 8,
+        "name": "Quinten Hermes"
+      },
+      {
+        "nr": 9,
+        "name": "Diego Jansen",
+        "captain": true,
+        "out": true
+      },
+      {
+        "nr": 11,
+        "name": "Djarno van der Lek"
+      },
+      {
+        "nr": 13,
+        "name": "Matheus do Prado Karl"
+      },
+      {
+        "nr": 16,
+        "name": "Jimmy Gimbrere"
+      },
+      {
+        "nr": 17,
+        "name": "Vladyslav Tkachenko"
+      },
+      {
+        "nr": 20,
+        "name": "Ward Tahir"
+      },
+      {
+        "nr": 50,
+        "name": "Max van der Made",
+        "out": true
+      }
+    ],
+    "subs": [
+      {
+        "nr": 2,
+        "name": "Wessel Braat",
+        "in": true
+      },
+      {
+        "nr": 7,
+        "name": "Laurens Jonkers"
+      },
+      {
+        "nr": 19,
+        "name": "Jasper Jonkers"
+      },
+      {
+        "nr": 22,
+        "name": "Tonie Snoeren",
+        "in": true
+      },
+      {
+        "nr": 29,
+        "name": "Swen Voesenek",
+        "in": true
+      }
+    ]
+  }
+}

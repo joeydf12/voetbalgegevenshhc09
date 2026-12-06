@@ -150,7 +150,8 @@ export function squadTab(ctx, id) {
   return html`${section('Selectie', rows.length ? html`<div class="tw"><table class="squad sortable"><thead><tr><th data-type="num">Nr</th><th>Speler</th><th class="hs">Positie</th><th data-type="num" aria-sort="descending">Basis</th><th data-type="num">In</th><th data-type="num">Goals</th><th data-type="num" class="hs">Assists</th><th data-type="num">Kaarten</th></tr></thead><tbody>
       ${rows.map((p) => { const cs = cardStatus(p.apps); const as = assists.get(p.name) || 0; return html`<tr class="${cs.onEdge ? 'edge' : ''}"><td data-v="${p.nr ?? 999}"><span class="shirt sm">${p.nr ?? '–'}</span></td><td>${plink(ctx, id, p.name)}${cs.onEdge ? html` <span class="bd warn" title="Bij de volgende gele kaart geschorst">op scherp</span>` : ''}</td><td class="hs">${mainPosition(p) ?? '–'}</td><td data-v="${p.starts}">${p.starts}</td><td data-v="${p.subIns}">${p.subIns}</td><td data-v="${p.goals.length}">${p.goals.length ? html`<b>${p.goals.length}</b>` : '0'}</td><td class="hs" data-v="${as}">${as || '–'}</td><td data-v="${p.yellow + p.red * 3}">${cardsText(p.yellow, p.red)}</td></tr>`; })}
     </tbody></table></div>` : empty('Nog geen spelers bekend.', { icon: '👥', hint: 'Spelers komen uit de opstellingen op Voetbal.nl en uit verslagen.' }),
-    `Klik op een kolomkop om te sorteren. Uit ${lus} opstelling(en) en de verslagen. Nr = laatst gezien rugnummer. Spelers die op Voetbal.nl "Afgeschermd" zijn, ontbreken.`)}
+    `Klik op een kolomkop om te sorteren. Uit ${lus} opstelling(en) en de verslagen. Nr = laatst gezien rugnummer. Afgeschermde spelers staan erbij als hun nummer aan een naam gekoppeld kon worden (zie hieronder).`)}
+    ${sharedNumbers(ctx, id)}
     ${id === ctx.meta.ownTeam ? html`<p><a class="btn alt small" href="#/selectie">Selectie importeren</a></p>` : ''}`;
 }
 
@@ -196,6 +197,22 @@ export function playerPage(ctx, team, rawName) {
     ${section('Wedstrijden', rows.length ? html`<div class="tw"><table class="games sortable"><thead><tr><th>Datum</th><th>Wedstrijd</th><th>Uitslag</th><th class="hs">Nr</th><th>Rol</th><th data-type="num">Goals</th><th data-type="num">Kaarten</th></tr></thead><tbody>
       ${rows.map(({ m, a, gs, as }) => html`<tr><td data-v="${m.date}">${fmtDate(m.date)}</td><td><a href="#/match/${m.id}">${ctx.tm.get(m.home).name} – ${ctx.tm.get(m.away).name}</a></td><td>${res(m)}</td><td class="hs">${a?.nr ?? '–'}</td><td>${role(a, gs)}</td><td data-v="${gs.length}">${gs.length ? html`<b>${gs.length}</b> <small>${gs.map(minuteText).join(', ')}</small>` : '–'}${as.length ? html` <small>· ${as.length} assist</small>` : ''}</td><td data-v="${a ? (a.yellow || 0) + (a.red || 0) * 3 : 0}">${a ? cardsText(a.yellow, a.red) : '–'}</td></tr>`)}
     </tbody></table></div>` : empty('Nog geen wedstrijden bekend van deze speler.', { icon: '📋', hint: 'Een wedstrijd telt zodra de speler in een opstelling of verslag staat.' }))}`;
+}
+
+/** Rugnummers die door meer dan één speler zijn gedragen, en afgeleide namen bij afgeschermde nummers. */
+function sharedNumbers(ctx, team) {
+  const by = new Map();
+  for (const l of ctx.lineups) for (const L of [l, l.restant].filter(Boolean)) for (const k of ['home', 'away']) {
+    const s = L[k]; if (!s || s.missing || s.team !== team) continue;
+    for (const p of [...s.starters, ...s.subs]) {
+      const label = p.name ?? 'afgeschermd';
+      const e = by.get(p.nr) ?? new Map(); const x = e.get(label) ?? { n: 0, src: p.nameSource ?? null }; x.n++; e.set(label, x); by.set(p.nr, e);
+    }
+  }
+  const rows = [...by.entries()].filter(([, e]) => e.size > 1 || [...e.values()].some((x) => x.src)).sort((a, b) => a[0] - b[0]);
+  if (!rows.length) return '';
+  return section('Rugnummers', html`<ul class="numlist">${rows.map(([nr, e]) => html`<li><span class="shirt sm">${nr}</span> ${[...e.entries()].map(([nm, x], i) => html`${i ? ' · ' : ''}${nm === 'afgeschermd' ? html`<i>afgeschermd</i>` : plink(ctx, team, nm)} <small>${x.n}×${x.src ? html` <span title="${x.src}">(naam afgeleid)</span>` : ''}</small>`)}</li>`)}</ul>`,
+    'Nummers die door meerdere spelers zijn gedragen, of waar een afgeschermde speler via een bron (gebruiker, krant, clubsite of een doelpunt) een naam kreeg. Beweeg over "naam afgeleid" voor de bron.');
 }
 
 // ---------- Topscorers ----------

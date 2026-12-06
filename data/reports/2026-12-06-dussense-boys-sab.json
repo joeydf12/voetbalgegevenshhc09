@@ -1,0 +1,90 @@
+{
+  "matchId": "dussense-boys-sab",
+  "date": "2026-12-06",
+  "home": "dussense-boys",
+  "away": "sab",
+  "result": {
+    "home": 1,
+    "away": 3
+  },
+  "ht": {
+    "home": 0,
+    "away": 2
+  },
+  "goals": [
+    {
+      "minute": 27,
+      "extra": 0,
+      "player": "Jimmy Gimbrere",
+      "team": "sab",
+      "playerTeam": "sab",
+      "score": [
+        0,
+        1
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 37,
+      "extra": 0,
+      "player": "Jimmy Gimbrere",
+      "team": "sab",
+      "playerTeam": "sab",
+      "score": [
+        0,
+        2
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 64,
+      "extra": 0,
+      "player": "Luuk Rosendaal",
+      "team": "dussense-boys",
+      "playerTeam": "dussense-boys",
+      "score": [
+        1,
+        2
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 90,
+      "extra": 0,
+      "player": "Quinten Hermes",
+      "team": "sab",
+      "playerTeam": "sab",
+      "score": [
+        1,
+        3
+      ],
+      "og": false,
+      "note": null
+    }
+  ],
+  "source": {
+    "name": "Brabants Dagblad (Kees Klijn)",
+    "key": "bd",
+    "url": null,
+    "publishedAt": "2026-12-06"
+  },
+  "summary": "SAB stond bij rust met 0-2 voor door Jimmy Gimbrère. Dussense Boys kwam terug tot 1-2, Quinten Hermes besliste het in de slotminuut.",
+  "incomplete": false,
+  "addedOn": "2026-12-06",
+  "articles": [
+    {
+      "source": "Brabants Dagblad (bd.nl)",
+      "author": "Kees Klijn",
+      "published": "2026-12-06",
+      "title": "Luuk keert na een maand terug van een blessure en wordt matchwinnaar bij EDN’56 (deel van het artikel)",
+      "paragraphs": [
+        "Dussense Boys – SAB 1-3 (0-2). 27. Jimmy Gimbrère 0-1 37. Jimmy Gimbrère 0-2 64. Luuk Rosendaal 1-2 90. Quinten Hermes 1-3.",
+        "De Boys, zo wist trainer Tonie Snoeren, had één speler die heel goed in de gaten moet worden gehouden. ,,We hadden ’m in de tang”, vond Snoeren, die na tien minuten zichzelf op moest stellen vanwege een blessure van zijn spits. ,,Dik verdiend gewonnen, alleen hadden we de wedstrijd veel eerder in het slot moeten gooien. Dat is ons manco dit seizoen.”",
+        "Voor Marco de Haas, trainer van de thuisclub, zijn het geen vrolijke tijden: de nederlagen stapelen zich nogal op. Toch blijft hij positief gestemd. ,,We werken hard, ook vandaag lieten de we spirit zien. Dus niet opgeven. Na de winterstop komen we sterker terug.”"
+      ]
+    }
+  ]
+}

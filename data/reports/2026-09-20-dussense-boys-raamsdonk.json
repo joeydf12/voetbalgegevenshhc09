@@ -7,10 +7,13 @@
     "home": 2,
     "away": 5
   },
-  "ht": null,
+  "ht": {
+    "home": 0,
+    "away": 4
+  },
   "goals": [
     {
-      "minute": 14,
+      "minute": 7,
       "extra": 0,
       "player": "Justin van Strien",
       "team": "raamsdonk",
@@ -23,7 +26,7 @@
       "note": null
     },
     {
-      "minute": 21,
+      "minute": 14,
       "extra": 0,
       "player": "Daan Schipperen",
       "team": "raamsdonk",
@@ -36,7 +39,7 @@
       "note": null
     },
     {
-      "minute": 37,
+      "minute": 17,
       "extra": 0,
       "player": "Faas Verschuren",
       "team": "raamsdonk",
@@ -49,7 +52,7 @@
       "note": null
     },
     {
-      "minute": 37,
+      "minute": 30,
       "extra": 0,
       "player": "Faas Verschuren",
       "team": "raamsdonk",
@@ -62,7 +65,7 @@
       "note": null
     },
     {
-      "minute": 67,
+      "minute": 53,
       "extra": 0,
       "player": "Luuk de Rooy",
       "team": "dussense-boys",
@@ -75,24 +78,24 @@
       "note": null
     },
     {
-      "minute": 90,
+      "minute": 65,
       "extra": 0,
-      "player": "Thomas Boons",
-      "team": "raamsdonk",
-      "playerTeam": "raamsdonk",
+      "player": "Justin van den Oudenrijn",
+      "team": "dussense-boys",
+      "playerTeam": "dussense-boys",
       "score": [
-        1,
-        5
+        2,
+        4
       ],
       "og": false,
       "note": null
     },
     {
-      "minute": 90,
+      "minute": 84,
       "extra": 0,
-      "player": "Justin van den Oudenrijn",
-      "team": "dussense-boys",
-      "playerTeam": "dussense-boys",
+      "player": "Thomas Boons",
+      "team": "raamsdonk",
+      "playerTeam": "raamsdonk",
       "score": [
         2,
         5
@@ -102,12 +105,24 @@
     }
   ],
   "source": {
-    "name": "VoetbalNederland",
-    "key": "voetbalnederland",
+    "name": "BN DeStem (Kees Klijn)",
+    "key": "bd",
     "url": null,
-    "publishedAt": null
+    "publishedAt": "2026-09-20"
   },
-  "summary": null,
+  "summary": "Raamsdonk stond na een half uur al met 0-4 voor door snel te counteren. Na rust kwam Dussense Boys terug tot 2-4, maar Thomas Boons besliste het in de slotfase.",
   "incomplete": false,
-  "addedOn": "2026-11-28"
+  "addedOn": "2026-12-05",
+  "articles": [
+    {
+      "source": "BN DeStem (bndestem.nl)",
+      "author": "Kees Klijn",
+      "published": "2026-09-20",
+      "paragraphs": [
+        "Dussense Boys - Raamsdonk 2-5 (0-4). 7. Justin van Strien 0-1, 14. Daan Schipperen 0-2, 17. Faas Verschuren 0-3, 30. Faas Verschuren 0-4, 53. Luuk de Rooij 1-4, 65. Justin van den Oudenrijn 2-4, 84. Thomas Boons 2-5.",
+        "Dussense Boys, dat de poulefase van de beker had overleefd, had in drie wedstrijden veel gescoord. „Daar hebben we op geanticipeerd”, zegt Jordy Valkenstijn, trainer van Raamsdonk. „Niet door met de kont in het strafschopgebied te gaan staan, maar de opbouw snel te verstoren. En in de organisatie te blijven voetballen.” Via de counter wilde Raamsdonk toeslaan. „Dat pakte het eerste halfuur fantastisch uit.”",
+        "In de rust had zijn collega Marco de Haas de spelers twee opties voorgelegd. Of we accepteren de nederlaag, of we proberen er nog wat van te maken. „Dat hebben ze gedaan. Als Jacco de Graaf op één meter voor een open doel de 3-4 had gescoord, had ik nog moeten zien.”"
+      ]
+    }
+  ]
 }

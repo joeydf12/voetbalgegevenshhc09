@@ -79,10 +79,10 @@
       },
       {
         "nr": 10,
-        "name": null,
-        "hidden": true,
+        "name": "Jules van de Pol",
         "pos": "Teamspeler",
-        "in": true
+        "in": true,
+        "nameSource": "doelpunt in gesta-sab (Brabants Dagblad); enige afgeschermde speler van de ploeg"
       },
       {
         "nr": 19,

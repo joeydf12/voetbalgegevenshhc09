@@ -72,10 +72,10 @@
     "subs": [
       {
         "nr": 4,
-        "name": null,
-        "hidden": true,
+        "name": "Mohamed Habtat",
         "pos": "Teamspeler",
-        "in": true
+        "in": true,
+        "nameSource": "gebruiker; BD 6-12 (rode kaart tegen Raamsdonk)"
       },
       {
         "nr": 7,

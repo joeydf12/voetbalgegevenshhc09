@@ -16,9 +16,9 @@
     "starters": [
       {
         "nr": 1,
-        "name": null,
-        "hidden": true,
-        "pos": "Teamspeler"
+        "name": "Vincent Hamelers",
+        "pos": "Teamspeler",
+        "nameSource": "BD 15-11 (doelman van Riel tegen HHC)"
       },
       {
         "nr": 2,

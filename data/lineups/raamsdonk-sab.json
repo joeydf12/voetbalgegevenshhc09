@@ -45,9 +45,9 @@
       },
       {
         "nr": 7,
-        "name": null,
-        "hidden": true,
-        "pos": "Teamspeler"
+        "name": "Mischa Anssems",
+        "pos": "Teamspeler",
+        "nameSource": "afgeleid uit opstelling op de clubsite van Raamsdonk"
       },
       {
         "nr": 8,
@@ -61,9 +61,9 @@
       },
       {
         "nr": 10,
-        "name": null,
-        "hidden": true,
-        "pos": "Teamspeler"
+        "name": "Luuk Nieuwesteeg",
+        "pos": "Teamspeler",
+        "nameSource": "afgeleid uit opstelling op de clubsite van Raamsdonk"
       },
       {
         "nr": 11,
@@ -128,10 +128,10 @@
       },
       {
         "nr": 10,
-        "name": null,
-        "hidden": true,
+        "name": "Jules van de Pol",
         "pos": "Teamspeler",
-        "out": true
+        "out": true,
+        "nameSource": "doelpunt in gesta-sab (Brabants Dagblad); enige afgeschermde speler van de ploeg"
       },
       {
         "nr": 11,

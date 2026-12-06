@@ -103,9 +103,9 @@
     "starters": [
       {
         "nr": 4,
-        "name": null,
-        "hidden": true,
-        "pos": "Teamspeler"
+        "name": "Mohamed Habtat",
+        "pos": "Teamspeler",
+        "nameSource": "gebruiker; BD 6-12 (rode kaart tegen Raamsdonk)"
       },
       {
         "nr": 5,

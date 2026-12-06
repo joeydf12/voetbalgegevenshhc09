@@ -42,7 +42,8 @@
       {
         "nr": 10,
         "name": "Steijn van der Linden",
-        "pos": "Aanvaller"
+        "pos": "Aanvaller",
+        "nameSource": "gebruiker (afgeschermd op Voetbal.nl)"
       },
       {
         "nr": 11,
@@ -62,7 +63,8 @@
         "nr": 18,
         "name": "Rik van de Wiel",
         "pos": "Teamspeler",
-        "out": true
+        "out": true,
+        "nameSource": "gebruiker (afgeschermd op Voetbal.nl)"
       },
       {
         "nr": 70,
@@ -91,7 +93,8 @@
         "nr": 19,
         "name": "Sjoerd Bruinsma",
         "pos": "Aanvaller",
-        "in": true
+        "in": true,
+        "nameSource": "gebruiker (afgeschermd op Voetbal.nl)"
       },
       {
         "nr": 20,

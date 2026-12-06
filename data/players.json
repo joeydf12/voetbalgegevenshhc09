@@ -116,13 +116,13 @@
       "name": "Rik van de Wiel",
       "nr": 18,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-12-06"
     },
     {
       "name": "Sjoerd Bruinsma",
       "nr": 19,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-12-06"
     },
     {
       "name": "Victor van Emmerik",
@@ -150,6 +150,12 @@
     }
   ],
   "riel": [
+    {
+      "name": "Vincent Hamelers",
+      "nr": 1,
+      "aliases": [],
+      "nrSeen": "2026-12-06"
+    },
     {
       "name": "Kirill van Autreve",
       "nr": 2,
@@ -341,12 +347,6 @@
       "nr": null,
       "aliases": [],
       "nrSeen": null
-    },
-    {
-      "name": "Vincent Hamelers",
-      "nr": null,
-      "aliases": [],
-      "nrSeen": null
     }
   ],
   "raamsdonk": [
@@ -400,7 +400,7 @@
       "name": "Mischa Anssems",
       "nr": 7,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-12-06"
     },
     {
       "name": "Justin van Strien",
@@ -420,7 +420,7 @@
       "name": "Luuk Nieuwesteeg",
       "nr": 10,
       "aliases": [],
-      "nrSeen": "2026-11-22"
+      "nrSeen": "2026-12-06"
     },
     {
       "name": "Jayden van Seeters",
@@ -470,7 +470,7 @@
       "name": "Teun Rompa",
       "nr": 17,
       "aliases": [],
-      "nrSeen": "2026-10-11"
+      "nrSeen": "2026-11-08"
     },
     {
       "name": "Teun de Waard",
@@ -816,6 +816,12 @@
     {
       "name": "Brian Verhoeven",
       "nr": 3,
+      "aliases": [],
+      "nrSeen": "2026-12-06"
+    },
+    {
+      "name": "Mohamed Habtat",
+      "nr": 4,
       "aliases": [],
       "nrSeen": "2026-12-06"
     },
@@ -1197,6 +1203,12 @@
       "nr": 9,
       "aliases": [],
       "nrSeen": "2026-12-06"
+    },
+    {
+      "name": "Jules van de Pol",
+      "nr": 10,
+      "aliases": [],
+      "nrSeen": "2026-11-08"
     },
     {
       "name": "Djarno van der Lek",

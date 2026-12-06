@@ -1,0 +1,7 @@
+{
+  "note": "Handmatige koppelingen afgeschermd rugnummer -> naam (bron erbij). Gebruikt door scripts/link-hidden.mjs.",
+  "links": [
+    { "team": "svg", "nr": 4, "name": "Mohamed Habtat", "source": "gebruiker; BD 6-12 (rode kaart tegen Raamsdonk)" },
+    { "team": "riel", "nr": 1, "name": "Vincent Hamelers", "source": "BD 15-11 (doelman van Riel tegen HHC)" }
+  ]
+}

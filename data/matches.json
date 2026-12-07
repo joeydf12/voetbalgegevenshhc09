@@ -1495,6 +1495,13 @@
     "status": "scheduled",
     "evidence": [
       {
+        "source": "hollandsevelden",
+        "home": 3,
+        "away": 3,
+        "retrievedAt": "2026-12-07",
+        "ref": "wedstrijd/149139726"
+      },
+      {
         "source": "voetbalnl",
         "home": 3,
         "away": 3,
@@ -1502,7 +1509,8 @@
       }
     ],
     "note": "Gestaakt op 15 november bij 3-3 (scheidsrechter Cor Copper); restant van 2,5 minuut gespeeld op donderdag 3 december (scheidsrechter Dick van Delft), eindstand 3-3.",
-    "referee": "Cor Copper"
+    "referee": "Cor Copper",
+    "time": "20:15"
   },
   {
     "id": "hz75-svsos",
@@ -1511,6 +1519,13 @@
     "date": "2026-12-03",
     "status": "scheduled",
     "evidence": [
+      {
+        "source": "hollandsevelden",
+        "home": 2,
+        "away": 2,
+        "retrievedAt": "2026-12-07",
+        "ref": "wedstrijd/149139734"
+      },
       {
         "source": "voetbalnl",
         "home": 2,
@@ -1538,6 +1553,13 @@
         "retrievedAt": "2026-12-06"
       },
       {
+        "source": "hollandsevelden",
+        "home": 3,
+        "away": 1,
+        "retrievedAt": "2026-12-07",
+        "ref": "wedstrijd/149139745"
+      },
+      {
         "source": "voetbalnl",
         "home": 3,
         "away": 1,
@@ -1560,6 +1582,13 @@
         "htHome": 0,
         "htAway": 2,
         "retrievedAt": "2026-12-06"
+      },
+      {
+        "source": "hollandsevelden",
+        "home": 1,
+        "away": 3,
+        "retrievedAt": "2026-12-07",
+        "ref": "wedstrijd/149139743"
       },
       {
         "source": "voetbalnl",
@@ -1586,6 +1615,13 @@
         "retrievedAt": "2026-12-06"
       },
       {
+        "source": "hollandsevelden",
+        "home": 1,
+        "away": 0,
+        "retrievedAt": "2026-12-07",
+        "ref": "wedstrijd/149139744"
+      },
+      {
         "source": "voetbalnl",
         "home": 1,
         "away": 0,
@@ -1608,6 +1644,13 @@
         "htHome": 1,
         "htAway": 0,
         "retrievedAt": "2026-12-06"
+      },
+      {
+        "source": "hollandsevelden",
+        "home": 1,
+        "away": 0,
+        "retrievedAt": "2026-12-07",
+        "ref": "wedstrijd/149139747"
       },
       {
         "source": "voetbalnl",
@@ -1634,6 +1677,13 @@
         "retrievedAt": "2026-12-06"
       },
       {
+        "source": "hollandsevelden",
+        "home": 2,
+        "away": 3,
+        "retrievedAt": "2026-12-07",
+        "ref": "wedstrijd/149139742"
+      },
+      {
         "source": "voetbalnl",
         "home": 2,
         "away": 3,
@@ -1656,6 +1706,13 @@
         "htHome": 0,
         "htAway": 1,
         "retrievedAt": "2026-12-06"
+      },
+      {
+        "source": "hollandsevelden",
+        "home": 1,
+        "away": 1,
+        "retrievedAt": "2026-12-07",
+        "ref": "wedstrijd/149139746"
       },
       {
         "source": "voetbalnl",

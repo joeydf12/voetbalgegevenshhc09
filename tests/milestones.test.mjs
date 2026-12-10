@@ -30,3 +30,14 @@ test('aantal wedstrijden: pasfoto uit career.json, anders null', () => {
   assert.equal(a.photo, 'assets/spelers/a.jpg');
   assert.equal(b.photo, null);
 });
+
+test('eerdere seizoenen: som per seizoen, onbekend zodra één seizoen onbekend is', async () => {
+  const { beforeOf, seasonOrder } = await import('../js/lib/milestones.js');
+  assert.equal(beforeOf({ before: 12 }), 12);
+  assert.equal(beforeOf({ before: null, seasons: { '2025/2026': 20, '2024/2025': 18, eerder: 40 } }), 78);
+  assert.equal(beforeOf({ before: null, seasons: { '2025/2026': 20, '2024/2025': null } }), null);
+  assert.equal(beforeOf(undefined), null);
+  assert.deepEqual(seasonOrder(['2023/2024', 'eerder', '2025/2026', '2023/2024']), ['2025/2026', '2023/2024', 'eerder']);
+  const [a] = careerRows({ career: { players: { A: { before: null, seasons: { '2025/2026': 48 } } } }, players: { t: [{ name: 'A' }] }, playerIdx: new Map([['t|a', { team: 't', name: 'A', apps: [{ date: '2026-09-01', role: 'basis' }], goals: [] }]]), matches: [], today: '2026-12-10' }, 't');
+  assert.deepEqual([a.before, a.total, a.next, a.toGo, a.seasons], [48, 49, 50, 1, { '2025/2026': 48 }]);
+});

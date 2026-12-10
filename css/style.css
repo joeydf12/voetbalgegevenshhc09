@@ -544,3 +544,15 @@ tr.faded td{opacity:.55}
   .hof .grid small{font-size:.65rem}
   .hof .ss{font-size:.64rem;margin-top:4px}
 }
+.hof .seasons{margin:30px 0 0}
+.hof .seasons h2{font:italic 400 1.3rem Georgia,serif;color:var(--g1);justify-content:center;margin-bottom:10px}
+.hof .seasons table{width:100%;border-collapse:collapse;font-family:Georgia,serif}
+.hof .seasons th,.hof .seasons td{padding:7px 8px;border-bottom:1px solid #2b2617;text-align:right;white-space:nowrap}
+.hof .seasons thead th{color:var(--g2);font-weight:400;font-size:.8rem;letter-spacing:.08em;border-bottom:1px solid var(--g3)}
+.hof .seasons tbody th,.hof .seasons thead th:first-child{text-align:left;font-weight:400;color:#fff;position:sticky;left:0;background:#0f0f14}
+.hof .seasons td b{color:var(--g1);font-weight:400;font-size:1.1rem}
+.hof .seasons td.unk{color:#5e5848}
+.hof .seasons .hint{text-align:center;font-size:.75rem;font-style:italic;color:#8a826e;margin:8px 0 0}
+.hof .seasons th,.hof .seasons td{padding:6px 5px;font-size:.9rem}
+.hof .seasons tbody th{text-transform:none;letter-spacing:0;white-space:normal;min-width:105px;font-size:.85rem;line-height:1.2}
+.hof .seasons thead th{text-transform:none;font-size:.75rem;letter-spacing:.02em}

@@ -12,9 +12,27 @@ export function nextMilestone(n, step = STEP) {
   return (Math.floor(n / step) + 1) * step;
 }
 
+/** Seizoenslabel "2024/2025" (of een vrij label als "eerder" voor een optelling van oude seizoenen). */
+export const SEASON_RE = /^\d{4}\/\d{4}$/;
+
+/**
+ * Wedstrijden vóór dit seizoen. Met `seasons` (per seizoen) is het de som, maar alleen als elk seizoen bekend is;
+ * anders `before` (één getal). null = onbekend.
+ */
+export function beforeOf(entry) {
+  const vals = Object.values(entry?.seasons || {});
+  if (vals.length) return vals.some((v) => v == null) ? null : vals.reduce((a, b) => a + b, 0);
+  return entry?.before ?? null;
+}
+
+/** Seizoenen nieuw → oud, vrije labels (bijv. "eerder") achteraan. */
+export function seasonOrder(labels) {
+  return [...new Set(labels)].sort((a, b) => (SEASON_RE.test(b) - SEASON_RE.test(a)) || b.localeCompare(a));
+}
+
 /**
  * Rijen voor de pagina /aantalwedstrijden.
- * @returns {{photo, name, nr, before, season, starts, subIns, min, total, next, toGo, reachMatch}[]}
+ * @returns {{photo, seasons, name, nr, before, season, starts, subIns, min, total, next, toGo, reachMatch}[]}
  */
 export function careerRows({ career, players, playerIdx, matches, today }, team) {
   const roster = players?.[team] || [];
@@ -28,12 +46,12 @@ export function careerRows({ career, players, playerIdx, matches, today }, team)
     const p = [...playerIdx.values()].find((x) => x.team === team && norm(x.name) === norm(r.name));
     const apps = (p?.apps || []).filter((a) => !a.date || a.date >= since);
     const season = p ? playedCount({ ...p, apps }) : 0;
-    const before = base[r.name]?.before ?? null;
+    const before = beforeOf(base[r.name]);
     const total = before == null ? null : before + season;
     const next = total == null ? null : nextMilestone(total);
     const toGo = next == null ? null : next - total;
     return {
-      photo: base[r.name]?.photo ?? null,
+      photo: base[r.name]?.photo ?? null, seasons: { ...(base[r.name]?.seasons || {}) },
       name: r.name, nr: r.nr ?? null, before, season,
       starts: apps.filter((a) => a.role === 'basis').length, subIns: apps.filter((a) => a.role !== 'basis').length,
       min: p ? playedIsMinimum(p) : false, total, next, toGo,

@@ -70,35 +70,35 @@ De app toont dit zodra het is ingevuld. Doorgeven mag ook in de Claude-app ("de 
 
 ## Aantal wedstrijden (voor /aantalwedstrijden)
 
-**M2. Pasfoto's voor de Hall of Fame.** Stuur per speler een pasfoto (vierkant, liefst 300×300 of groter). Ik zet ze in `assets/spelers/` en koppel ze in `data/career.json`. Zonder foto staan de initialen.
+**M3. Pasfoto's voor de Hall of Fame.** Stuur per speler een pasfoto (vierkant, liefst 300×300 of groter). Ik zet ze in `assets/spelers/` en koppel ze in `data/career.json`. Zonder foto staan de initialen.
 
-**M1. Wedstrijden vóór dit seizoen.** Vul per speler in hoeveel officiële wedstrijden hij al voor HHC '09 speelde **vóór** seizoen 2026/27 (0 als hij nieuw is). Dit seizoen telt de app zelf. Daarmee ziet de pagina wanneer iemand zijn 50e, 100e, … wedstrijd speelt. Weet je het niet precies, laat dan leeg.
-| Speler | Eerder |
-|---|---|
-| Bram Vermeulen | |
-| Dandy Lommers | |
-| Duncan van Drunen | |
-| Jan Hooijmans | |
-| Jarno Kuijpers | |
-| Jeffrey Fitters | |
-| Jeffrey van der Loo | |
-| Joey de Fijter | |
-| Koen Blikman | |
-| Koen Kops | |
-| Maurice Klop | |
-| Mees de Fijter | |
-| Patryk Gomulski | |
-| Rik van de Wiel | |
-| Samuel Sebastian Szurman | |
-| Sjoerd Bruinsma | |
-| Steijn van der Linden | |
-| Thomas Schalk | |
-| Tim de Fijter | |
-| Timo Willemsen | |
-| Tom de Ruiter | |
-| Tom van der Linden | |
-| Udey Halo Ajouri | |
-| Victor van Emmerik | |
+**M1. Wedstrijden per seizoen.** Vul per speler in hoeveel officiële wedstrijden hij in elk eerder seizoen voor HHC '09 speelde (0 = speelde dat seizoen niet). Dit seizoen (2026/27) telt de app zelf. Oudere seizoenen mag je samen onder "eerder" zetten; wil je ze apart, voeg dan kolommen toe. Weet je een seizoen niet, zet dan `?`: het totaal blijft dan open. Pas als alle seizoenen van een speler bekend zijn, ziet de pagina wanneer hij zijn 50e, 100e, … wedstrijd speelt.
+| Speler | 2025/26 | 2024/25 | 2023/24 | eerder |
+|---|---|---|---|---|
+| Bram Vermeulen | | | | |
+| Dandy Lommers | | | | |
+| Duncan van Drunen | | | | |
+| Jan Hooijmans | | | | |
+| Jarno Kuijpers | | | | |
+| Jeffrey Fitters | | | | |
+| Jeffrey van der Loo | | | | |
+| Joey de Fijter | | | | |
+| Koen Blikman | | | | |
+| Koen Kops | | | | |
+| Maurice Klop | | | | |
+| Mees de Fijter | | | | |
+| Patryk Gomulski | | | | |
+| Rik van de Wiel | | | | |
+| Samuel Sebastian Szurman | | | | |
+| Sjoerd Bruinsma | | | | |
+| Steijn van der Linden | | | | |
+| Thomas Schalk | | | | |
+| Tim de Fijter | | | | |
+| Timo Willemsen | | | | |
+| Tom de Ruiter | | | | |
+| Tom van der Linden | | | | |
+| Udey Halo Ajouri | | | | |
+| Victor van Emmerik | | | | |
 
 **M2. Bekerwedstrijden.** De app telt nu alleen competitiewedstrijden (daar hebben we opstellingen van). Moeten bekerwedstrijden meetellen voor de mijlpalen? Antwoord:
 

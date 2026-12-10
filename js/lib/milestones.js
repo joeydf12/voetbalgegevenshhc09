@@ -4,6 +4,8 @@ import { playedCount, playedIsMinimum } from './insights.js';
 import { norm } from './teams.js';
 
 export const STEP = 50;
+/** "Bijna een mijlpaal": zoveel wedstrijden of minder te gaan. */
+export const NEAR = 5;
 
 /** Eerstvolgende mijlpaal boven n (50, 100, 150, ...); bij precies op een mijlpaal: de volgende. */
 export function nextMilestone(n, step = STEP) {
@@ -12,7 +14,7 @@ export function nextMilestone(n, step = STEP) {
 
 /**
  * Rijen voor de pagina /aantalwedstrijden.
- * @returns {{name, nr, before, season, starts, subIns, min, total, next, toGo, reachMatch}[]}
+ * @returns {{photo, name, nr, before, season, starts, subIns, min, total, next, toGo, reachMatch}[]}
  */
 export function careerRows({ career, players, playerIdx, matches, today }, team) {
   const roster = players?.[team] || [];
@@ -31,6 +33,7 @@ export function careerRows({ career, players, playerIdx, matches, today }, team)
     const next = total == null ? null : nextMilestone(total);
     const toGo = next == null ? null : next - total;
     return {
+      photo: base[r.name]?.photo ?? null,
       name: r.name, nr: r.nr ?? null, before, season,
       starts: apps.filter((a) => a.role === 'basis').length, subIns: apps.filter((a) => a.role !== 'basis').length,
       min: p ? playedIsMinimum(p) : false, total, next, toGo,

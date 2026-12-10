@@ -22,3 +22,11 @@ test('aantal wedstrijden: eerder + dit seizoen, mijlpaal en vroegste wedstrijd',
   assert.deepEqual([a.season, a.starts, a.subIns, a.total, a.next, a.toGo, a.reachMatch.id], [2, 1, 1, 98, 100, 2, 'm4']);
   assert.deepEqual([b.season, b.total, b.next, b.reachMatch], [0, null, null, null]);
 });
+
+test('aantal wedstrijden: pasfoto uit career.json, anders null', () => {
+  const players = { t: [{ name: 'A' }, { name: 'B' }] };
+  const career = { players: { A: { before: 10, photo: 'assets/spelers/a.jpg' }, B: { before: null } } };
+  const [a, b] = careerRows({ career, players, playerIdx: new Map(), matches: [], today: '2026-12-10' }, 't');
+  assert.equal(a.photo, 'assets/spelers/a.jpg');
+  assert.equal(b.photo, null);
+});

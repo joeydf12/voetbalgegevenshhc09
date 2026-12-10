@@ -506,3 +506,29 @@ tr.faded td{opacity:.55}
 .fulltext h4{margin:1rem 0 .25rem;font-size:1rem}
 .fulltext p{margin:.5rem 0}
 .motm{margin:.75rem 0;font-weight:500}
+
+/* ---------- Hall of Fame (#/aantalwedstrijden) ---------- */
+.hof-head{display:flex;align-items:center;gap:14px;margin:4px 0 14px}
+.hof-head h1{margin:0;font-size:2.4rem;text-transform:uppercase;letter-spacing:.04em;background:linear-gradient(90deg,#fff,var(--orange2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hof-alert{background:linear-gradient(135deg,rgba(241,140,33,.22),rgba(241,140,33,.08));border:1px solid var(--orange);border-radius:var(--r);padding:14px 18px;margin:0 0 18px}
+.hof-alert h2{margin:0 0 6px}
+.hof-alert ul{margin:0;padding-left:18px}
+.hof-alert li{margin:3px 0}
+.hof-grid{list-style:none;padding:0;margin:0 0 18px;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.hof-card{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:16px 12px 12px;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--r)}
+.hof-card.near{border:2px solid var(--orange);box-shadow:0 0 18px rgba(241,140,33,.25)}
+.hof-rank{position:absolute;top:8px;left:10px;font:800 1rem var(--display);color:var(--dim)}
+.hof-grid li:nth-child(-n+3) .hof-rank{color:var(--orange2)}
+.hof-photo{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid var(--orange);background:var(--blue)}
+.hof-none{display:grid;place-items:center;font:800 2rem var(--display);color:#fff;border-style:dashed;border-color:var(--line)}
+.hof-name{font:700 1.1rem/1.15 var(--display)}
+.hof-name a{color:#fff;text-decoration:none}
+.hof-badge{font:700 .75rem var(--display);text-transform:uppercase;letter-spacing:.05em;background:var(--orange);color:#1b1d5c;border-radius:999px;padding:2px 9px}
+.hof-nums{display:flex;gap:18px;justify-content:center}
+.hof-nums div{display:flex;flex-direction:column;line-height:1}
+.hof-nums b{font:800 2rem var(--display);color:#fff}
+.hof-nums div:first-child b{color:var(--orange2)}
+.hof-nums small{font-size:.75rem;margin-top:3px}
+.hof-bar{width:100%;height:6px;border-radius:3px;background:var(--line2);overflow:hidden}
+.hof-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--orange),var(--orange2))}
+@media (max-width:420px){.hof-grid{grid-template-columns:repeat(2,1fr)}.hof-photo{width:76px;height:76px}.hof-nums b{font-size:1.7rem}}

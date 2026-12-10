@@ -70,6 +70,8 @@ De app toont dit zodra het is ingevuld. Doorgeven mag ook in de Claude-app ("de 
 
 ## Aantal wedstrijden (voor /aantalwedstrijden)
 
+**M2. Pasfoto's voor de Hall of Fame.** Stuur per speler een pasfoto (vierkant, liefst 300×300 of groter). Ik zet ze in `assets/spelers/` en koppel ze in `data/career.json`. Zonder foto staan de initialen.
+
 **M1. Wedstrijden vóór dit seizoen.** Vul per speler in hoeveel officiële wedstrijden hij al voor HHC '09 speelde **vóór** seizoen 2026/27 (0 als hij nieuw is). Dit seizoen telt de app zelf. Daarmee ziet de pagina wanneer iemand zijn 50e, 100e, … wedstrijd speelt. Weet je het niet precies, laat dan leeg.
 | Speler | Eerder |
 |---|---|

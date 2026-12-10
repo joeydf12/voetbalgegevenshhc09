@@ -10,7 +10,7 @@ Ontwerp de mobiele en desktopschermen voor de **HHC '09 teamomgeving**: een besl
 - **Spelers** (20-35 jaar) kijken op hun telefoon, meestal in de week vóór zondag: wanneer spelen we, tegen wie, hoe staat het, kan ik erbij zijn?
 - **Trainer en aanvoerder** willen zien wie er beschikbaar is en hoe de tegenstander ervoor staat, en de aanvoerder schrijft na de wedstrijd korte feedback.
 - Hoofdtaak van de site: *"Volgende wedstrijd, tegen wie, en geef door of je kunt."*
-- Niet openbaar (noindex). Geen reclame, geen nieuwsartikelen, geen foto's van spelers.
+- Niet openbaar (noindex). Geen reclame, geen nieuwsartikelen, geen foto's van spelers (uitzondering: pasfoto's op de Hall of Fame `#/aantalwedstrijden`, alleen via directe link).
 
 ## Kernprincipe: eerlijk over wat we weten
 De gegevens komen uit losse bronnen (Hollandse Velden, Brabants Dagblad, Voetbal.nl) en zijn vaak onvolledig. Het design moet die zekerheid zichtbaar maken, nooit verbergen:

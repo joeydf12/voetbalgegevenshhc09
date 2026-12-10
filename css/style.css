@@ -533,3 +533,14 @@ tr.faded td{opacity:.55}
 
 .hof .how{margin:26px 6px 0;text-align:center;font-size:.8rem;font-style:italic;color:#8a826e}
 .hof .grid li{display:flex}.hof .grid a{flex:1}
+@media (max-width:600px){
+  .hof .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 8px}
+  .hof .grid a{padding:10px 5px 9px}
+  .hof .frame{padding:2px;border-width:1px;box-shadow:0 0 0 2px #0b0b10,0 0 0 3px var(--g3)}
+  .hof .ph{width:62px;height:76px;font-size:1.4rem}
+  .hof .seal{top:4px;right:4px;width:28px;height:28px;font-size:.62rem}
+  .hof h3{font-size:.72rem;letter-spacing:.04em;margin:9px 0 3px;overflow-wrap:anywhere}
+  .hof .big{font-size:1.8rem}
+  .hof .grid small{font-size:.65rem}
+  .hof .ss{font-size:.64rem;margin-top:4px}
+}

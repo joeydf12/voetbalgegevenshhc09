@@ -49,7 +49,7 @@ function route() {
       case 'uitslagen': return P.results(ctx, params);
       case 'topscorers': return P.scorers(ctx);
       case 'statistieken': return leaguePage(ctx);
-      case 'aantalwedstrijden': return gamesPage(ctx);
+      case 'aantalwedstrijden': return gamesPage(ctx, params);
       case 'ploegen': return P.teams(ctx);
       case 'team': return P.team(ctx, seg[1], params);
       case 'speler': return playerPage(ctx, seg[1], seg.slice(2).join('/'));

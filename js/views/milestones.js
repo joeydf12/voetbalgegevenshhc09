@@ -4,6 +4,7 @@ import { html, fmtDate } from '../lib/util.js';
 import { careerRows, STEP, NEAR } from '../lib/milestones.js';
 import { section, empty, logo } from './ui.js';
 import { plink } from './club.js';
+import { VARIANTS, variantPage } from './hof-variants.js';
 
 const initials = (name) => name.split(/\s+/).filter((w) => /^[A-Z]/.test(w)).map((w) => w[0]).slice(0, 2).join('') || name[0];
 
@@ -13,7 +14,9 @@ function photo(r) {
     : html`<span class="hof-photo hof-none" aria-hidden="true" title="Nog geen pasfoto">${initials(r.name)}</span>`;
 }
 
-export function gamesPage(ctx) {
+export function gamesPage(ctx, params) {
+  const v = Number(params?.get('v'));
+  if (VARIANTS[v]) return variantPage(ctx, v);
   const team = ctx.meta.ownTeam;
   const rows = careerRows(ctx, team).sort((a, b) => (b.total ?? -1) - (a.total ?? -1) || b.season - a.season || a.name.localeCompare(b.name, 'nl'));
   const missing = rows.filter((r) => r.before == null).length;

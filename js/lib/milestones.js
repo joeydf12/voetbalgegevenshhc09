@@ -15,9 +15,12 @@ export function nextMilestone(n, step = STEP) {
 /** Seizoenslabel "2024/2025" (of "eerder" voor een optelling van oude seizoenen). */
 export const SEASON_RE = /^\d{4}\/\d{4}$/;
 
+/** Wat je per eerder seizoen invult. */
+export const KEYS = ['games', 'goals', 'yellow', 'red'];
+
 /**
- * Som van `key` ('games' of 'goals') over de eerdere seizoenen; null zodra één seizoen onbekend is.
- * Zonder seizoenen: voor wedstrijden het losse getal `before`, voor doelpunten onbekend.
+ * Som van `key` ('games', 'goals', 'yellow' of 'red') over de eerdere seizoenen; null zodra één seizoen onbekend is.
+ * Zonder seizoenen: voor wedstrijden het losse getal `before`, de rest onbekend.
  */
 export function sumOf(entry, key) {
   const vals = Object.values(entry?.seasons || {}).map((v) => v?.[key] ?? null);
@@ -25,6 +28,17 @@ export function sumOf(entry, key) {
   return key === 'games' ? entry?.before ?? null : null;
 }
 export const beforeOf = (entry) => sumOf(entry, 'games');
+
+/** Kaarten: dit seizoen (zelfde telling als de app: 2x geel in één wedstrijd = rood), eerder en totaal. */
+function cardsOf(e, apps) {
+  const yellowSeason = apps.filter((a) => a.yellow === 1).length;
+  const redSeason = apps.filter((a) => a.red).length;
+  const yellowBefore = sumOf(e, 'yellow'); const redBefore = sumOf(e, 'red');
+  return {
+    yellowSeason, redSeason, yellowBefore, redBefore,
+    yellowTotal: yellowBefore == null ? null : yellowBefore + yellowSeason, redTotal: redBefore == null ? null : redBefore + redSeason,
+  };
+}
 
 /** Seizoenen nieuw → oud, "eerder" achteraan. */
 export function seasonOrder(labels) {
@@ -34,8 +48,9 @@ export function seasonOrder(labels) {
 /**
  * Rijen voor de Hall of Fame.
  * goalsMin = dit seizoen zijn niet alle HHC-doelpunten aan een maker gekoppeld, dus "minstens".
+ * cardsMin = van een gespeelde HHC-wedstrijd ontbreekt de (volledige) opstelling, dus kaarten "minstens".
  */
-export function careerRows({ career, players, playerIdx, matches, reports, today }, team) {
+export function careerRows({ career, players, playerIdx, matches, reports, lineups, today }, team) {
   const roster = players?.[team] || [];
   const base = career?.players || {};
   const since = career?.seasonStart ?? '0000-00-00';
@@ -54,6 +69,8 @@ export function careerRows({ career, players, playerIdx, matches, reports, today
     named += (rep.get(m.id)?.goals || []).filter((g) => g.team === team && g.player).length;
   }
   const goalsMin = named < teamGoals;
+  const sideOf = new Map((lineups || []).map((l) => [l.matchId, l.home?.team === team ? l.home : l.away?.team === team ? l.away : null]));
+  const cardsMin = own.some((m) => resolveResult(m).state === 'ok' && (() => { const sd = sideOf.get(m.id); return !sd || sd.missing || sd.incomplete; })());
   return roster.map((r) => {
     const p = [...playerIdx.values()].find((x) => x.team === team && norm(x.name) === norm(r.name));
     const apps = (p?.apps || []).filter((a) => !a.date || a.date >= since);
@@ -70,6 +87,7 @@ export function careerRows({ career, players, playerIdx, matches, reports, today
       name: r.name, nr: r.nr ?? null, before, season,
       starts: apps.filter((a) => a.role === 'basis').length, subIns: apps.filter((a) => a.role !== 'basis').length,
       min: p ? playedIsMinimum(p) : false, total, next, toGo,
+      ...cardsOf(e, apps), cardsMin,
       goalsSeason: goals.length, goalsMin, goalsBefore, goalsTotal: goalsBefore == null ? null : goalsBefore + goals.length,
       reachMatch: toGo != null && toGo <= upcoming.length ? upcoming[toGo - 1] : null,
     };

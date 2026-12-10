@@ -1,17 +1,17 @@
 #!/usr/bin/env node
-// Eerdere seizoenen per HHC-speler: wedstrijden en doelpunten (Hall of Fame, #/aantalwedstrijden). Zonder --apply = controle.
+// Eerdere seizoenen per HHC-speler: wedstrijden, doelpunten, gele en rode kaarten (Hall of Fame, #/aantalwedstrijden). Zonder --apply = controle.
 //
-//   Eén seizoen:  node scripts/set-career.mjs --player "Rik van de Wiel" --season 2024/2025 --games 18 --goals 4
-//                 (alleen --games of alleen --goals mag ook; de andere waarde blijft staan)
-//   Onbekend:     --games ? / --goals ?        Oude seizoenen samen:  --season eerder --games 40 --goals 6
+//   Eén seizoen:  node scripts/set-career.mjs --player "Rik van de Wiel" --season 2024/2025 --games 18 --goals 4 --yellow 3 --red 0
+//                 (geef alleen wat je weet; wat je weglaat blijft staan)
+//   Onbekend:     --games ? (enz.)        Oude seizoenen samen:  --season eerder --games 40 --goals 6
 //   Hele lijst:   node scripts/set-career.mjs --file seizoenen.txt
-//                 per regel:  Rik van de Wiel: 2025/2026=22/5, 2024/2025=18/?, eerder=40
-//                 (wedstrijden/doelpunten; zonder /doelpunten blijven de doelpunten zoals ze waren)
+//                 per regel:  Rik van de Wiel: 2025/2026=22/5/3/0, 2024/2025=18/?, eerder=40
+//                 (wedstrijden/doelpunten/geel/rood; wat je weglaat blijft zoals het was)
 // Dit seizoen telt de app zelf uit de opstellingen en verslagen; niet invullen.
 import fs from 'node:fs';
 import { todayNL } from '../js/lib/util.js';
 import { norm } from '../js/lib/teams.js';
-import { sumOf } from '../js/lib/milestones.js';
+import { sumOf, KEYS } from '../js/lib/milestones.js';
 import { loadAll, writeJson, parseArgs } from './lib/io.mjs';
 import { validateData } from './lib/validate-data.mjs';
 
@@ -29,14 +29,15 @@ if (a.file) {
     const m = line.match(/^([^:]+):(.*)$/);
     if (!m) fail(`regel ${i + 1}: verwacht "Naam: 2025/2026=22/5, 2024/2025=18"`);
     for (const part of m[2].split(',').map((x) => x.trim()).filter(Boolean)) {
-      const pm = part.match(/^(\S+)\s*=\s*([^/\s]*)(?:\s*\/\s*(\S*))?$/);
-      if (!pm) fail(`regel ${i + 1}: "${part}" begrijp ik niet (seizoen=wedstrijden/doelpunten)`);
-      entries.push([m[1].trim(), pm[1], { games: pm[2], ...(pm[3] !== undefined ? { goals: pm[3] } : {}) }]);
+      const pm = part.match(/^(\S+)\s*=\s*(\S*)$/);
+      const nums = pm ? pm[2].split('/') : [];
+      if (!pm || nums.length > KEYS.length) fail(`regel ${i + 1}: "${part}" begrijp ik niet (seizoen=wedstrijden/doelpunten/geel/rood)`);
+      entries.push([m[1].trim(), pm[1], Object.fromEntries(nums.map((n, j) => [KEYS[j], n.trim()]))]);
     }
   }
-} else if (a.player && a.season && (a.games !== undefined || a.goals !== undefined)) {
-  entries.push([a.player, a.season, { ...(a.games !== undefined ? { games: String(a.games) } : {}), ...(a.goals !== undefined ? { goals: String(a.goals) } : {}) }]);
-} else fail('gebruik --player "Naam" --season JJJJ/JJJJ --games N [--goals N], of --file <bestand>');
+} else if (a.player && a.season && KEYS.some((k) => a[k] !== undefined)) {
+  entries.push([a.player, a.season, Object.fromEntries(KEYS.filter((k) => a[k] !== undefined).map((k) => [k, String(a[k])]))]);
+} else fail('gebruik --player "Naam" --season JJJJ/JJJJ --games N [--goals N] [--yellow N] [--red N], of --file <bestand>');
 
 const num = (name, raw) => {
   if (raw === '' || raw === '?' || raw === 'true') return null;
@@ -50,17 +51,17 @@ for (const [who, season, vals] of entries) {
   const name = Object.keys(career.players).find((n) => norm(n) === norm(who));
   if (!name) fail(`${who} staat niet in data/career.json (eerst in de selectie zetten)`);
   const p = career.players[name];
-  const cur = { games: null, goals: null, ...(p.seasons?.[season] || {}) };
+  const cur = { ...Object.fromEntries(KEYS.map((k) => [k, null])), ...(p.seasons?.[season] || {}) };
   for (const k of Object.keys(vals)) cur[k] = num(name, vals[k]);
   p.seasons = { ...(p.seasons || {}), [season]: cur };
   if (p.before != null) changes.push(`${name}: los totaal ${p.before} vervalt (nu per seizoen)`);
   p.before = null;
   touched.add(name);
-  changes.push(`${name}: ${season} = ${cur.games ?? '?'} wedstrijden, ${cur.goals ?? '?'} doelpunten`);
+  changes.push(`${name}: ${season} = ${cur.games ?? '?'} wedstrijden, ${cur.goals ?? '?'} doelpunten, ${cur.yellow ?? '?'} geel, ${cur.red ?? '?'} rood`);
 }
 for (const n of touched) {
-  const g = sumOf(career.players[n], 'games'); const d = sumOf(career.players[n], 'goals');
-  changes.push(`  → ${n}: eerdere seizoenen samen ${g ?? '? (niet elk seizoen bekend)'} wedstrijden, ${d ?? '?'} doelpunten`);
+  const [g, d, y, r] = KEYS.map((k) => sumOf(career.players[n], k) ?? '?');
+  changes.push(`  → ${n}: eerdere seizoenen samen ${g} wedstrijden, ${d} doelpunten, ${y} geel, ${r} rood (? = niet elk seizoen bekend)`);
 }
 const v = validateData({ ...data, career }, { today: todayNL() });
 changes.forEach((c) => console.log(c));

@@ -49,6 +49,8 @@ Lees eerst `../CLAUDE.md` en `../taken/README.md`. Dit bestand zegt wat er al ge
 
 - 2026-12-10: Hall of Fame uitgebreid: eregalerij (zoals eerst), `#/aantalwedstrijden/seizoenen` (tabel per seizoen, wedstrijden of doelpunten) en `#/aantalwedstrijden/speler/<naam>` (Hall of Fame-profiel met loopbaan per seizoen; knop door naar het spelersprofiel van de app). Kaarten en namen linken naar dat profiel. Eerdere seizoenen per speler `seasons: {"JJJJ/JJJJ"|"eerder": {games, goals}}` in `data/career.json`, via `scripts/set-career.mjs`. Doelpunten dit seizoen uit de verslagen; zonder maker bij een HHC-doelpunt staat er + (minstens). Nog in te vullen: VRAGEN.md M1.
 
+- 2026-12-10: ook gele en rode kaarten per eerder seizoen (`yellow`, `red`); tabs Gele/Rode kaarten op `/seizoenen` en kaarten in het Hall of Fame-profiel. Dit seizoen uit de opstellingen; ontbreekt een (volledige) HHC-opstelling, dan + (minstens).
+
 - 2026-11-29: volledige BD/ED-teksten (Kees Klijn, toestemming volgens gebruiker) bij 9 verslagen in `articles`; man of the match (`motm`) bij 4; GESTA – HHC en HHC – Chaam nu BD-verslag (minuten BD); Elshout – HHC BD als bron met rust 0-0; SVG – Dussense Boys verslag uit ED (makers onbekend).
 
 - 2026-12-04: inhaalwedstrijden 3-12: HZ '75 – SVSOS 2-2 en Elshout – SVG 3-3 (restant), met opstellingen. Officiële stand Voetbal.nl t/m 3-12 ingevoerd; komt precies overeen met de berekende stand. Periode 1 is af: Raamsdonk (17) voor Elshout (16).

@@ -50,3 +50,14 @@ test('eerdere seizoenen: wedstrijden en doelpunten per seizoen, onbekend zodra �
   assert.deepEqual([a.before, a.total, a.next, a.toGo, a.goalsSeason, a.goalsBefore, a.goalsTotal], [48, 49, 50, 1, 1, 7, 8]);
   assert.equal(a.goalsMin, true, 'één HHC-doelpunt zonder maker');
 });
+
+test('kaarten: dit seizoen uit de opstellingen, minstens als een opstelling ontbreekt', () => {
+  const players = { t: [{ name: 'A' }] };
+  const playerIdx = new Map([['t|a', { team: 't', name: 'A', apps: [{ matchId: 'm1', date: '2026-09-01', role: 'basis', yellow: 1, red: 0 }, { matchId: 'm2', date: '2026-09-08', role: 'basis', yellow: 2, red: 1 }], goals: [] }]]);
+  const ev = [{ source: 'voetbalnl', home: 1, away: 0 }];
+  const matches = [{ id: 'm1', home: 't', away: 'x', date: '2026-09-01', evidence: ev }, { id: 'm2', home: 't', away: 'y', date: '2026-09-08', evidence: ev }, { id: 'm3', home: 't', away: 'z', date: '2026-09-15', evidence: ev }];
+  const lineups = [{ matchId: 'm1', home: { team: 't' }, away: { team: 'x' } }, { matchId: 'm2', home: { team: 't' }, away: { team: 'y' } }];
+  const career = { seasonStart: '2026-08-01', players: { A: { before: null, seasons: { '2025/2026': { games: 20, goals: 1, yellow: 4, red: null } } } } };
+  const [a] = careerRows({ career, players, playerIdx, matches, reports: [], lineups, today: '2026-12-10' }, 't');
+  assert.deepEqual([a.yellowSeason, a.redSeason, a.yellowTotal, a.redTotal, a.cardsMin], [1, 1, 5, null, true]);
+});

@@ -581,3 +581,9 @@ tr.faded td{opacity:.55}
 .hof-profile .seasons .unk{color:#5e5848}
 .hof-profile .cta{text-align:center;margin:26px 0 0}
 .gold-btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;background:linear-gradient(180deg,var(--g1),var(--g2));color:#2a1d05 !important;font:600 .95rem Georgia,serif;box-shadow:0 4px 14px rgba(201,160,67,.25)}
+.hof .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hof .yc,.hof .rc{display:inline-block;width:10px;height:14px;border-radius:2px;background:#f2c94c;vertical-align:-2px;margin:0 2px}
+.hof .rc{background:#e2493e}
+.hof-profile .cards{margin:0 0 6px;color:#b8ae8c;font-size:.9rem}
+.hof-profile .cards .rc{margin-left:12px}
+.hof-kind{gap:5px}

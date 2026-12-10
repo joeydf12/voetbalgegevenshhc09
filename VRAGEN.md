@@ -72,7 +72,7 @@ De app toont dit zodra het is ingevuld. Doorgeven mag ook in de Claude-app ("de 
 
 **M3. Pasfoto's voor de Hall of Fame.** Stuur per speler een pasfoto (vierkant, liefst 300×300 of groter). Ik zet ze in `assets/spelers/` en koppel ze in `data/career.json`. Zonder foto staan de initialen.
 
-**M1. Wedstrijden per seizoen.** Vul per speler in hoeveel officiële wedstrijden hij in elk eerder seizoen voor HHC '09 speelde (0 = speelde dat seizoen niet). Dit seizoen (2026/27) telt de app zelf. Oudere seizoenen mag je samen onder "eerder" zetten; wil je ze apart, voeg dan kolommen toe. Weet je een seizoen niet, zet dan `?`: het totaal blijft dan open. Pas als alle seizoenen van een speler bekend zijn, ziet de pagina wanneer hij zijn 50e, 100e, … wedstrijd speelt.
+**M1. Wedstrijden en doelpunten per seizoen.** Vul per speler per eerder seizoen in: `wedstrijden/doelpunten`, bijvoorbeeld `22/5` (alleen `22` mag ook als je de doelpunten niet weet). 0 = speelde dat seizoen niet, `?` = onbekend. Dit seizoen (2026/27) telt de app zelf. Oudere seizoenen mogen samen onder "eerder"; wil je ze apart, voeg kolommen toe. Een totaal (en de mijlpalen) verschijnt pas als alle seizoenen van een speler bekend zijn.
 | Speler | 2025/26 | 2024/25 | 2023/24 | eerder |
 |---|---|---|---|---|
 | Bram Vermeulen | | | | |

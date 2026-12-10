@@ -120,12 +120,14 @@ export function validateData(data, { today }) {
     for (const [name, v] of Object.entries(c.players || {})) {
       if (!roster.some((p) => p.name === name)) err(`career.json: ${name} staat niet in de selectie van ${c.team}`);
       if (v.before != null && (!isInt(v.before) || v.before < 0)) err(`career.json: ongeldig aantal bij ${name}`);
-      for (const [season, n] of Object.entries(v.seasons || {})) {
+      for (const [season, x] of Object.entries(v.seasons || {})) {
         if (!/^\d{4}\/\d{4}$/.test(season) && season !== 'eerder') err(`career.json: ${name}: seizoen "${season}" hoort JJJJ/JJJJ of "eerder" te zijn`);
         else if (/^\d{4}\//.test(season) && Number(season.slice(5)) !== Number(season.slice(0, 4)) + 1) err(`career.json: ${name}: seizoen ${season} klopt niet`);
         if (/^\d{4}\//.test(season) && meta?.season && season > meta.season) err(`career.json: ${name}: ${season} ligt in de toekomst`);
         if (season === meta?.season) err(`career.json: ${name}: dit seizoen (${season}) telt de app zelf, niet invullen`);
-        if (n != null && (!isInt(n) || n < 0)) err(`career.json: ${name}: ongeldig aantal in ${season}`);
+        if (!x || typeof x !== 'object' || Object.keys(x).some((k) => k !== 'games' && k !== 'goals')) { err(`career.json: ${name}: ${season} hoort {games, goals} te zijn`); continue; }
+        for (const k of ['games', 'goals']) if (x[k] != null && (!isInt(x[k]) || x[k] < 0)) err(`career.json: ${name}: ongeldig aantal ${k} in ${season}`);
+        if (isInt(x.games) && isInt(x.goals) && x.games === 0 && x.goals > 0) err(`career.json: ${name}: ${season} doelpunten zonder wedstrijden`);
       }
       if (v.seasons && Object.keys(v.seasons).length && v.before != null) err(`career.json: ${name}: vul óf before óf seasons in, niet allebei`);
     }

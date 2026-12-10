@@ -1,4 +1,4 @@
-// Mijlpalen: totaal aantal wedstrijden per speler (eerdere seizoenen + dit seizoen).
+// Hall of Fame: wedstrijden en doelpunten per HHC-speler (eerdere seizoenen uit data/career.json + dit seizoen uit de app).
 import { resolveResult } from './matches.js';
 import { playedCount, playedIsMinimum } from './insights.js';
 import { norm } from './teams.js';
@@ -12,49 +12,65 @@ export function nextMilestone(n, step = STEP) {
   return (Math.floor(n / step) + 1) * step;
 }
 
-/** Seizoenslabel "2024/2025" (of een vrij label als "eerder" voor een optelling van oude seizoenen). */
+/** Seizoenslabel "2024/2025" (of "eerder" voor een optelling van oude seizoenen). */
 export const SEASON_RE = /^\d{4}\/\d{4}$/;
 
 /**
- * Wedstrijden vóór dit seizoen. Met `seasons` (per seizoen) is het de som, maar alleen als elk seizoen bekend is;
- * anders `before` (één getal). null = onbekend.
+ * Som van `key` ('games' of 'goals') over de eerdere seizoenen; null zodra één seizoen onbekend is.
+ * Zonder seizoenen: voor wedstrijden het losse getal `before`, voor doelpunten onbekend.
  */
-export function beforeOf(entry) {
-  const vals = Object.values(entry?.seasons || {});
+export function sumOf(entry, key) {
+  const vals = Object.values(entry?.seasons || {}).map((v) => v?.[key] ?? null);
   if (vals.length) return vals.some((v) => v == null) ? null : vals.reduce((a, b) => a + b, 0);
-  return entry?.before ?? null;
+  return key === 'games' ? entry?.before ?? null : null;
 }
+export const beforeOf = (entry) => sumOf(entry, 'games');
 
-/** Seizoenen nieuw → oud, vrije labels (bijv. "eerder") achteraan. */
+/** Seizoenen nieuw → oud, "eerder" achteraan. */
 export function seasonOrder(labels) {
   return [...new Set(labels)].sort((a, b) => (SEASON_RE.test(b) - SEASON_RE.test(a)) || b.localeCompare(a));
 }
 
 /**
- * Rijen voor de pagina /aantalwedstrijden.
- * @returns {{photo, seasons, name, nr, before, season, starts, subIns, min, total, next, toGo, reachMatch}[]}
+ * Rijen voor de Hall of Fame.
+ * goalsMin = dit seizoen zijn niet alle HHC-doelpunten aan een maker gekoppeld, dus "minstens".
  */
-export function careerRows({ career, players, playerIdx, matches, today }, team) {
+export function careerRows({ career, players, playerIdx, matches, reports, today }, team) {
   const roster = players?.[team] || [];
   const base = career?.players || {};
   const since = career?.seasonStart ?? '0000-00-00';
+  const own = matches.filter((m) => (m.home === team || m.away === team) && m.date >= since);
   // Komende wedstrijden van de ploeg (afgelaste tellen niet: datum onbekend).
-  const upcoming = matches
-    .filter((m) => (m.home === team || m.away === team) && m.date >= since && resolveResult(m).state !== 'ok' && m.status !== 'afgelast' && m.date >= today)
+  const upcoming = own
+    .filter((m) => resolveResult(m).state !== 'ok' && m.status !== 'afgelast' && m.date >= today)
     .sort((a, b) => a.date.localeCompare(b.date));
+  // Dekking doelpunten dit seizoen: HHC-doelpunten volgens de uitslagen tegen doelpunten met een bekende maker.
+  const rep = new Map((reports || []).map((r) => [r.matchId, r]));
+  let teamGoals = 0; let named = 0;
+  for (const m of own) {
+    const res = resolveResult(m);
+    if (res.state !== 'ok') continue;
+    teamGoals += m.home === team ? res.home : res.away;
+    named += (rep.get(m.id)?.goals || []).filter((g) => g.team === team && g.player).length;
+  }
+  const goalsMin = named < teamGoals;
   return roster.map((r) => {
     const p = [...playerIdx.values()].find((x) => x.team === team && norm(x.name) === norm(r.name));
     const apps = (p?.apps || []).filter((a) => !a.date || a.date >= since);
-    const season = p ? playedCount({ ...p, apps }) : 0;
-    const before = beforeOf(base[r.name]);
+    const goals = (p?.goals || []).filter((g) => !g.date || g.date >= since);
+    const season = p ? playedCount({ ...p, apps, goals }) : 0;
+    const e = base[r.name];
+    const before = sumOf(e, 'games');
+    const goalsBefore = sumOf(e, 'goals');
     const total = before == null ? null : before + season;
     const next = total == null ? null : nextMilestone(total);
     const toGo = next == null ? null : next - total;
     return {
-      photo: base[r.name]?.photo ?? null, seasons: { ...(base[r.name]?.seasons || {}) },
+      photo: e?.photo ?? null, seasons: structuredClone(e?.seasons || {}),
       name: r.name, nr: r.nr ?? null, before, season,
       starts: apps.filter((a) => a.role === 'basis').length, subIns: apps.filter((a) => a.role !== 'basis').length,
       min: p ? playedIsMinimum(p) : false, total, next, toGo,
+      goalsSeason: goals.length, goalsMin, goalsBefore, goalsTotal: goalsBefore == null ? null : goalsBefore + goals.length,
       reachMatch: toGo != null && toGo <= upcoming.length ? upcoming[toGo - 1] : null,
     };
   });

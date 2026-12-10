@@ -31,13 +31,22 @@ test('aantal wedstrijden: pasfoto uit career.json, anders null', () => {
   assert.equal(b.photo, null);
 });
 
-test('eerdere seizoenen: som per seizoen, onbekend zodra één seizoen onbekend is', async () => {
-  const { beforeOf, seasonOrder } = await import('../js/lib/milestones.js');
+test('eerdere seizoenen: wedstrijden en doelpunten per seizoen, onbekend zodra één seizoen onbekend is', async () => {
+  const { sumOf, beforeOf, seasonOrder } = await import('../js/lib/milestones.js');
   assert.equal(beforeOf({ before: 12 }), 12);
-  assert.equal(beforeOf({ before: null, seasons: { '2025/2026': 20, '2024/2025': 18, eerder: 40 } }), 78);
-  assert.equal(beforeOf({ before: null, seasons: { '2025/2026': 20, '2024/2025': null } }), null);
+  const e = { before: null, seasons: { '2025/2026': { games: 20, goals: 3 }, '2024/2025': { games: 18, goals: 1 }, eerder: { games: 40, goals: null } } };
+  assert.equal(sumOf(e, 'games'), 78);
+  assert.equal(sumOf(e, 'goals'), null);
+  assert.equal(sumOf({ seasons: { '2025/2026': { games: 20, goals: null } } }, 'games'), 20);
+  assert.equal(sumOf({ before: 12 }, 'goals'), null);
   assert.equal(beforeOf(undefined), null);
   assert.deepEqual(seasonOrder(['2023/2024', 'eerder', '2025/2026', '2023/2024']), ['2025/2026', '2023/2024', 'eerder']);
-  const [a] = careerRows({ career: { players: { A: { before: null, seasons: { '2025/2026': 48 } } } }, players: { t: [{ name: 'A' }] }, playerIdx: new Map([['t|a', { team: 't', name: 'A', apps: [{ date: '2026-09-01', role: 'basis' }], goals: [] }]]), matches: [], today: '2026-12-10' }, 't');
-  assert.deepEqual([a.before, a.total, a.next, a.toGo, a.seasons], [48, 49, 50, 1, { '2025/2026': 48 }]);
+  const players = { t: [{ name: 'A' }] };
+  const playerIdx = new Map([['t|a', { team: 't', name: 'A', apps: [{ matchId: 'm1', date: '2026-09-01', role: 'basis' }], goals: [{ matchId: 'm1', date: '2026-09-01' }] }]]);
+  const matches = [{ id: 'm1', home: 't', away: 'x', date: '2026-09-01', status: 'played', evidence: [{ source: 'voetbalnl', home: 2, away: 0 }] }];
+  const reports = [{ matchId: 'm1', goals: [{ team: 't', player: 'A' }, { team: 't', player: null }] }];
+  const career = { seasonStart: '2026-08-01', players: { A: { before: null, seasons: { '2025/2026': { games: 48, goals: 7 } } } } };
+  const [a] = careerRows({ career, players, playerIdx, matches, reports, today: '2026-12-10' }, 't');
+  assert.deepEqual([a.before, a.total, a.next, a.toGo, a.goalsSeason, a.goalsBefore, a.goalsTotal], [48, 49, 50, 1, 1, 7, 8]);
+  assert.equal(a.goalsMin, true, 'één HHC-doelpunt zonder maker');
 });

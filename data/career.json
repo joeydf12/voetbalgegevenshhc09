@@ -1,79 +1,703 @@
 {
   "team": "hhc09",
   "seasonStart": "2026-08-01",
-  "note": "before = officiële wedstrijden voor HHC 09 vóór dit seizoen (in te vullen). Dit seizoen telt de app zelf uit de opstellingen.",
+  "note": "Eerdere seizoenen per speler (seasons): 2023/24 t/m 2025/26 uit Sportlink (HHC'09 1, wedstrijden met speeltijd, competitie + beker; doelpunten registreert Sportlink niet, dus onbekend). 'eerder' (voor 2023/24) volgt nog. Dit seizoen telt de app zelf uit de opstellingen.",
   "players": {
     "Bram Vermeulen": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 16,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 19,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 18,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Dandy Lommers": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 2,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 10,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Duncan van Drunen": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 8,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Jan Hooijmans": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Jarno Kuijpers": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Jeffrey Fitters": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 9,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 9,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Jeffrey van der Loo": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 21,
+          "goals": null,
+          "yellow": 4,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 21,
+          "goals": null,
+          "yellow": 4,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 18,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Joey de Fijter": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 21,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 12,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 17,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Koen Blikman": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 18,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 7,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 13,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Koen Kops": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 23,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 23,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Maurice Klop": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 10,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 15,
+          "goals": null,
+          "yellow": 2,
+          "red": 1
+        },
+        "2023/2024": {
+          "games": 19,
+          "goals": null,
+          "yellow": 5,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Mees de Fijter": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 7,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Patryk Gomulski": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Rik van de Wiel": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 15,
+          "goals": null,
+          "yellow": 4,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Samuel Sebastian Szurman": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Sjoerd Bruinsma": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 10,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Steijn van der Linden": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 20,
+          "goals": null,
+          "yellow": 4,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 22,
+          "goals": null,
+          "yellow": 5,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 22,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Thomas Schalk": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 11,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 11,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 15,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Tim de Fijter": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 16,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 25,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 18,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Timo Willemsen": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 18,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 24,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 23,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Tom de Ruiter": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 13,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 23,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 20,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Tom van der Linden": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 20,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 23,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 22,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Udey Halo Ajouri": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     },
     "Victor van Emmerik": {
-      "before": null
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
     }
   }
 }

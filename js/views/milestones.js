@@ -75,7 +75,7 @@ export function seasonsPage(ctx, params) {
     ${rows.length ? html`<section class="seasons"><div class="tw"><table class="sortable"><thead><tr><th>Speler</th>
         <th data-type="num" title="${ctx.meta.season}, uit de app">${short(ctx.meta.season)}</th>${cols.map((c) => html`<th data-type="num">${short(c)}</th>`)}<th data-type="num" aria-sort="descending">Totaal</th></tr></thead>
       <tbody>${sorted.map((r) => { const [n, min] = K.now(r); const t = K.total(r); return html`<tr><th scope="row"><a href="${hofHref(r.name)}">${r.name}</a></th><td data-v="${n}">${n}${plus(min)}</td>${cols.map((c) => cell(r, c))}<td data-v="${t ?? -1}"><b>${t ?? '?'}${t != null ? plus(min) : ''}</b></td></tr>`; })}</tbody></table></div></section>` : empty('Nog geen selectie bekend.')}
-    <p class="how">– = nog niet ingevuld, ? = onbekend; het totaal staat er pas als elk ingevuld seizoen bekend is. ${short(ctx.meta.season)} komt uit de app (${K.from})${anyMin ? '; + = minstens, niet alles is bekend' : ''}.</p>
+    <p class="how">– = nog niet ingevuld, ? = onbekend; het totaal staat er pas als elk ingevuld seizoen bekend is. ${short(ctx.meta.season)} komt uit de app (${K.from}, alleen competitie)${anyMin ? '; + = minstens, niet alles is bekend' : ''}. Eerdere seizoenen: Sportlink, wedstrijden met speeltijd in competitie en beker${K.key === 'goals' ? '; doelpunten registreert Sportlink niet' : ''}.</p>
   </div>`;
 }
 
@@ -114,6 +114,6 @@ export function hofPlayerPage(ctx, name) {
         <tr class="sum"><th scope="row">Totaal</th><td>${r.total ?? '?'}</td><td>${r.goalsTotal ?? '?'}${r.goalsTotal != null ? plus(r.goalsMin) : ''}</td><td>${r.yellowTotal ?? '?'}${r.yellowTotal != null ? plus(r.cardsMin) : ''}</td><td>${r.redTotal ?? '?'}${r.redTotal != null ? plus(r.cardsMin) : ''}</td></tr>
       </tbody></table></div></section>
     <p class="cta"><a class="gold-btn" href="${playerHref(team, r.name)}">Naar het spelersprofiel in de app →</a></p>
-    <p class="how">${long(ctx.meta.season)} komt uit de app (opstellingen en verslagen; + = minstens). Basis/ingevallen dit seizoen: ${r.starts}/${r.subIns}. Eerdere seizoenen zijn handmatig ingevuld.</p>
+    <p class="how">${long(ctx.meta.season)} komt uit de app (opstellingen en verslagen; + = minstens). Basis/ingevallen dit seizoen: ${r.starts}/${r.subIns}. Eerdere seizoenen: Sportlink (wedstrijden met speeltijd, competitie + beker; doelpunten registreert Sportlink niet).</p>
   </div>`;
 }

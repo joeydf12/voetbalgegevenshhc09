@@ -72,35 +72,9 @@ De app toont dit zodra het is ingevuld. Doorgeven mag ook in de Claude-app ("de 
 
 **M3. Pasfoto's voor de Hall of Fame.** Stuur per speler een pasfoto (vierkant, liefst 300×300 of groter). Ik zet ze in `assets/spelers/` en koppel ze in `data/career.json`. Zonder foto staan de initialen.
 
-**M1. Wedstrijden, doelpunten en kaarten per seizoen.** Vul per speler per eerder seizoen in: `wedstrijden/doelpunten/geel/rood`, bijvoorbeeld `22/5/3/0`. Weet je alleen het begin, laat de rest weg (`22` of `22/5`). 0 = speelde dat seizoen niet, `?` = onbekend. Dit seizoen (2026/27) telt de app zelf. Oudere seizoenen mogen samen onder "eerder"; wil je ze apart, voeg kolommen toe. Een totaal (en de mijlpalen) verschijnt pas als alle seizoenen van een speler bekend zijn.
-| Speler | 2025/26 | 2024/25 | 2023/24 | eerder |
-|---|---|---|---|---|
-| Bram Vermeulen | | | | |
-| Dandy Lommers | | | | |
-| Duncan van Drunen | | | | |
-| Jan Hooijmans | | | | |
-| Jarno Kuijpers | | | | |
-| Jeffrey Fitters | | | | |
-| Jeffrey van der Loo | | | | |
-| Joey de Fijter | | | | |
-| Koen Blikman | | | | |
-| Koen Kops | | | | |
-| Maurice Klop | | | | |
-| Mees de Fijter | | | | |
-| Patryk Gomulski | | | | |
-| Rik van de Wiel | | | | |
-| Samuel Sebastian Szurman | | | | |
-| Sjoerd Bruinsma | | | | |
-| Steijn van der Linden | | | | |
-| Thomas Schalk | | | | |
-| Tim de Fijter | | | | |
-| Timo Willemsen | | | | |
-| Tom de Ruiter | | | | |
-| Tom van der Linden | | | | |
-| Udey Halo Ajouri | | | | |
-| Victor van Emmerik | | | | |
+**M1. Seizoenen vóór 2023/24.** 2023/24 t/m 2025/26 staan erin (Sportlink, wedstrijden met speeltijd, competitie + beker). Stuur de oudere seizoenen nog (screenshots uit Sportlink zijn prima). Tot dan staat "eerder" op onbekend en tonen de Hall of Fame-totalen en mijlpalen een ?. Wie vóór 2023/24 nog niet in HHC'09 1 speelde, kan op 0: zeg welke spelers.
 
-**M2. Bekerwedstrijden.** De app telt nu alleen competitiewedstrijden (daar hebben we opstellingen van). Moeten bekerwedstrijden meetellen voor de mijlpalen? Antwoord:
+**M2. Bekerwedstrijden 2026/27.** Beker telt mee voor de Hall of Fame, maar de app kent van dit seizoen alleen competitiewedstrijden (opstellingen). Stuur de bekerwedstrijden van dit seizoen (uitslag + opstelling of Sportlink-screenshot met speeltijd), dan tel ik ze erbij. Tot dan is dit seizoen alleen competitie.
 
 ## Verwerkt op 28 november (ter info)
 

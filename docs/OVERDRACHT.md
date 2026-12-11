@@ -51,6 +51,8 @@ Lees eerst `../CLAUDE.md` en `../taken/README.md`. Dit bestand zegt wat er al ge
 
 - 2026-12-10: ook gele en rode kaarten per eerder seizoen (`yellow`, `red`); tabs Gele/Rode kaarten op `/seizoenen` en kaarten in het Hall of Fame-profiel. Dit seizoen uit de opstellingen; ontbreekt een (volledige) HHC-opstelling, dan + (minstens).
 
+- 2026-12-11: seizoenen 2023/24 t/m 2025/26 voor alle 24 spelers ingevuld uit Sportlink-screenshots (wedstrijden met speeltijd, competitie + beker, geel/rood; staf met 0 speeltijd genegeerd; niet in de lijst = 0). Doelpunten onbekend (Sportlink registreert ze niet). 'eerder' (voor 2023/24) staat op onbekend tot de gebruiker die stuurt; daarom nog geen totalen/mijlpalen. Beker telt mee, maar 2026/27 bevat nog alleen competitie (VRAGEN.md M1, M2).
+
 - 2026-11-29: volledige BD/ED-teksten (Kees Klijn, toestemming volgens gebruiker) bij 9 verslagen in `articles`; man of the match (`motm`) bij 4; GESTA – HHC en HHC – Chaam nu BD-verslag (minuten BD); Elshout – HHC BD als bron met rust 0-0; SVG – Dussense Boys verslag uit ED (makers onbekend).
 
 - 2026-12-04: inhaalwedstrijden 3-12: HZ '75 – SVSOS 2-2 en Elshout – SVG 3-3 (restant), met opstellingen. Officiële stand Voetbal.nl t/m 3-12 ingevoerd; komt precies overeen met de berekende stand. Periode 1 is af: Raamsdonk (17) voor Elshout (16).

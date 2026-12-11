@@ -61,3 +61,11 @@ test('kaarten: dit seizoen uit de opstellingen, minstens als een opstelling ontb
   const [a] = careerRows({ career, players, playerIdx, matches, reports: [], lineups, today: '2026-12-10' }, 't');
   assert.deepEqual([a.yellowSeason, a.redSeason, a.yellowTotal, a.redTotal, a.cardsMin], [1, 1, 5, null, true]);
 });
+
+test('voorlopig totaal: som van bekende seizoenen + dit seizoen, ook als "eerder" onbekend is', () => {
+  const players = { t: [{ name: 'A' }] };
+  const playerIdx = new Map([['t|a', { team: 't', name: 'A', apps: [{ matchId: 'm1', date: '2026-09-01', role: 'basis', yellow: 1, red: 0 }], goals: [] }]]);
+  const career = { seasonStart: '2026-08-01', players: { A: { before: null, seasons: { '2025/2026': { games: 16, goals: null, yellow: 2, red: 0 }, eerder: { games: null, goals: null, yellow: null, red: null } } } } };
+  const [a] = careerRows({ career, players, playerIdx, matches: [], reports: [], lineups: [], today: '2026-12-10' }, 't');
+  assert.deepEqual([a.total, a.totalLow, a.next, a.goalsLow, a.yellowLow, a.redLow], [null, 17, null, 0, 3, 0]);
+});

@@ -28,6 +28,12 @@ export function sumOf(entry, key) {
   return key === 'games' ? entry?.before ?? null : null;
 }
 export const beforeOf = (entry) => sumOf(entry, 'games');
+/** Som van alleen de bekende eerdere seizoenen (ondergrens; voor een voorlopig totaal "minstens"). */
+export function knownSum(entry, key) {
+  const vals = Object.values(entry?.seasons || {}).map((v) => v?.[key]).filter((v) => v != null);
+  if (!Object.keys(entry?.seasons || {}).length && key === 'games') return entry?.before ?? 0;
+  return vals.reduce((a, b) => a + b, 0);
+}
 
 /** Kaarten: dit seizoen (zelfde telling als de app: 2x geel in één wedstrijd = rood), eerder en totaal. */
 function cardsOf(e, apps) {
@@ -36,6 +42,7 @@ function cardsOf(e, apps) {
   const yellowBefore = sumOf(e, 'yellow'); const redBefore = sumOf(e, 'red');
   return {
     yellowSeason, redSeason, yellowBefore, redBefore,
+    yellowLow: knownSum(e, 'yellow') + yellowSeason, redLow: knownSum(e, 'red') + redSeason,
     yellowTotal: yellowBefore == null ? null : yellowBefore + yellowSeason, redTotal: redBefore == null ? null : redBefore + redSeason,
   };
 }
@@ -89,6 +96,7 @@ export function careerRows({ career, players, playerIdx, matches, reports, lineu
       min: p ? playedIsMinimum(p) : false, total, next, toGo,
       ...cardsOf(e, apps), cardsMin,
       goalsSeason: goals.length, goalsMin, goalsBefore, goalsTotal: goalsBefore == null ? null : goalsBefore + goals.length,
+      totalLow: knownSum(e, 'games') + season, goalsLow: knownSum(e, 'goals') + goals.length,
       reachMatch: toGo != null && toGo <= upcoming.length ? upcoming[toGo - 1] : null,
     };
   });

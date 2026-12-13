@@ -1680,6 +1680,14 @@
     "status": "scheduled",
     "evidence": [
       {
+        "source": "bd",
+        "home": 2,
+        "away": 2,
+        "htHome": 2,
+        "htAway": 0,
+        "retrievedAt": "2026-12-13"
+      },
+      {
         "source": "voetbalnl",
         "home": 2,
         "away": 2,
@@ -1720,6 +1728,14 @@
     "status": "scheduled",
     "evidence": [
       {
+        "source": "bd",
+        "home": 3,
+        "away": 1,
+        "htHome": 1,
+        "htAway": 0,
+        "retrievedAt": "2026-12-13"
+      },
+      {
         "source": "voetbalnl",
         "home": 3,
         "away": 1,
@@ -1759,6 +1775,14 @@
     "date": "2026-12-13",
     "status": "scheduled",
     "evidence": [
+      {
+        "source": "bd",
+        "home": 4,
+        "away": 1,
+        "htHome": 2,
+        "htAway": 1,
+        "retrievedAt": "2026-12-13"
+      },
       {
         "source": "voetbalnl",
         "home": 4,

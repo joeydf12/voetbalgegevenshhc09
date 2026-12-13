@@ -21,9 +21,9 @@ export function normalizeText(t) {
 const HEADER =
   /^\s*(?<home>\S.*?)\s-\s(?<away>\S.*?)\s(?<h>\d{1,2})-(?<a>\d{1,2})\s\((?<hh>\d{1,2})-(?<ha>\d{1,2})\)\.?\s*(?<rest>.*)$/;
 const LOOKS_LIKE_MATCH = /\s\d{1,2}-\d{1,2}\s\(\d{1,2}-\d{1,2}\)/;
-// minuut. naam tussenstand [(toevoeging)]
+// minuut. naam tussenstand [(toevoeging)]; minuut ? = niet vermeld in de krant
 const GOAL =
-  /(?<min>\d{1,3})(?:\+(?<extra>\d{1,2}))?\.\s+(?<name>(?:(?!\d{1,3}(?:\+\d{1,2})?\.\s)[^])+?)\s(?<sh>\d{1,2})-(?<sa>\d{1,2})(?<tail>\s*\([^)]*\))?(?=\s|\.|$)/y;
+  /(?<min>\d{1,3}|\?)(?:\+(?<extra>\d{1,2}))?\.\s+(?<name>(?:(?!(?:\d{1,3}(?:\+\d{1,2})?|\?)\.\s)[^])+?)\s(?<sh>\d{1,2})-(?<sa>\d{1,2})(?<tail>\s*\([^)]*\))?(?=\s|\.|$)/y;
 const KNOWN_NOTES = /^(pen\.?|penalty|strafschop|eigen doelpunt|e\.?d\.?)$/i;
 
 /**
@@ -67,7 +67,7 @@ export function parseMatchLines(text) {
         if (!KNOWN_NOTES.test(note)) out.warnings.push(`Onbekende toevoeging "${note}" bij ${name}: controleer dit.`);
       }
       out.goals.push({
-        minute: Number(gg.min),
+        minute: gg.min === '?' ? null : Number(gg.min),
         extra: gg.extra ? Number(gg.extra) : 0,
         player: name === '?' ? null : name, // '?' = maker niet vermeld
         score: [Number(gg.sh), Number(gg.sa)],
@@ -134,7 +134,9 @@ export function checkInternal(parsed) {
   }
   // Rust: doelpunten tot en met minuut 45 (incl. blessuretijd van de 1e helft) horen bij de eerste helft.
   if (hasHt && parsed.goals.some((g) => g.minute === null)) {
-    errs.push('Rust opgegeven terwijl een minuut onbekend is; laat de rust dan leeg.');
+    // Minuten onbekend maar volgorde wel: de rust moet een van de tussenstanden zijn.
+    const seq = [[0, 0], ...parsed.goals.map((g) => g.score)];
+    if (!seq.some(([a, b]) => a === hh && b === ha)) errs.push(`Rust ${hh}-${ha} komt niet voor in de volgorde van de doelpunten.`);
   } else if (hasHt) {
     let htScore = [0, 0];
     for (const g of parsed.goals) if (g.minute <= 45 && g.side) htScore = g.score;

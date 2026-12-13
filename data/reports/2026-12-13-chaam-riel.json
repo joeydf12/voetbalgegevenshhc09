@@ -1,0 +1,77 @@
+{
+  "matchId": "chaam-riel",
+  "date": "2026-12-13",
+  "home": "chaam",
+  "away": "riel",
+  "result": {
+    "home": 2,
+    "away": 2
+  },
+  "ht": {
+    "home": 2,
+    "away": 0
+  },
+  "goals": [
+    {
+      "minute": 3,
+      "extra": 0,
+      "player": "Sebas van Engelen",
+      "team": "chaam",
+      "playerTeam": "chaam",
+      "score": [
+        1,
+        0
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 30,
+      "extra": 0,
+      "player": "Sebas van Engelen",
+      "team": "chaam",
+      "playerTeam": "chaam",
+      "score": [
+        2,
+        0
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 60,
+      "extra": 0,
+      "player": "Bram Fonken",
+      "team": "riel",
+      "playerTeam": "riel",
+      "score": [
+        2,
+        1
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 90,
+      "extra": 0,
+      "player": "Koen Schellekens",
+      "team": "riel",
+      "playerTeam": "riel",
+      "score": [
+        2,
+        2
+      ],
+      "og": false,
+      "note": null
+    }
+  ],
+  "source": {
+    "name": "Brabants Dagblad",
+    "key": "bd",
+    "url": null,
+    "publishedAt": "2026-12-13"
+  },
+  "summary": "Chaam leidde bij rust met 2-0 door twee doelpunten van Sebas van Engelen en liet in de eerste helft veel kansen liggen. Het krappe Riel kwam na rust terug en Koen Schellekens maakte in de laatste minuut gelijk.",
+  "incomplete": false,
+  "addedOn": "2026-12-13"
+}

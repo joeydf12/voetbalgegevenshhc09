@@ -95,3 +95,14 @@ test('HV-parser: onbekende uitslagtekst wordt niet overgenomen', () => {
 test('html-sjabloon escapet gebruikersinhoud', () => {
   assert.equal(toStr(html`<p>${'<img src=x onerror=1>'}</p>`), '<p>&lt;img src=x onerror=1&gt;</p>');
 });
+
+test('BD-regel zonder minuten (?.) wordt gelezen; rust moet in de volgorde passen', () => {
+  const [p] = parseMatchLines("HHC'09 - HZ'75 4-1 (2-1). ?. Stijn Groen 0-1 ?. Timo Willemsen 1-1 ?. Sjoerd Bruinsma 2-1 ?. Timo Willemsen 3-1 ?. Tom van der Linden 4-1.");
+  checkInternal(p);
+  assert.deepEqual(p.errors, []);
+  assert.equal(p.goals.length, 5);
+  assert.ok(p.goals.every((g) => g.minute === null));
+  const [q] = parseMatchLines("HHC'09 - HZ'75 4-1 (3-0). ?. Stijn Groen 0-1 ?. Timo Willemsen 1-1 ?. Sjoerd Bruinsma 2-1 ?. Timo Willemsen 3-1 ?. Tom van der Linden 4-1.");
+  checkInternal(q);
+  assert.ok(q.errors.some((e) => /Rust 3-0/.test(e)));
+});

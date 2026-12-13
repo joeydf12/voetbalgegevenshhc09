@@ -1,0 +1,77 @@
+{
+  "matchId": "elshout-raamsdonk",
+  "date": "2026-12-13",
+  "home": "elshout",
+  "away": "raamsdonk",
+  "result": {
+    "home": 3,
+    "away": 1
+  },
+  "ht": {
+    "home": 1,
+    "away": 0
+  },
+  "goals": [
+    {
+      "minute": 25,
+      "extra": 0,
+      "player": "Stan de Jong",
+      "team": "elshout",
+      "playerTeam": "elshout",
+      "score": [
+        1,
+        0
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 55,
+      "extra": 0,
+      "player": "Luuk Nieuwesteeg",
+      "team": "raamsdonk",
+      "playerTeam": "raamsdonk",
+      "score": [
+        1,
+        1
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 60,
+      "extra": 0,
+      "player": "Luc v.d. Aker",
+      "team": "elshout",
+      "playerTeam": "elshout",
+      "score": [
+        2,
+        1
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 63,
+      "extra": 0,
+      "player": "Niels van Iersel",
+      "team": "elshout",
+      "playerTeam": "elshout",
+      "score": [
+        3,
+        1
+      ],
+      "og": false,
+      "note": null
+    }
+  ],
+  "source": {
+    "name": "Brabants Dagblad",
+    "key": "bd",
+    "url": null,
+    "publishedAt": "2026-12-13"
+  },
+  "summary": "Elshout won de inhaalkraker van Raamsdonk en nam met twee punten voorsprong de koppositie over, en is daarmee winterkampioen. Raamsdonk maakte na rust nog 1-1, maar binnen acht minuten zette Elshout de 3-1 op het bord.",
+  "incomplete": false,
+  "addedOn": "2026-12-13"
+}

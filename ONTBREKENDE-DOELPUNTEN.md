@@ -2,8 +2,13 @@
 
 Overzicht uit de data (geen bron; opnieuw op te bouwen met `node scripts/dev/ontbrekende-doelpunten.mjs`). Weet je iets, zet het achter de regel (bijv. `64. Bas Goos 1-0`) en zeg in Claude: *"verwerk ONTBREKENDE-DOELPUNTEN.md"*.
 
-## Wedstrijden zonder doelpunten (1)
+## Wedstrijden zonder doelpunten (6)
 - [ ] **03-12 · VV HZ '75 – SVSOS 2-2**: nog geen doelpunten.
+- [ ] **13-12 · VV Chaam – VV Riel 2-2**: nog geen doelpunten.
+- [ ] **13-12 · EDN '56 – SAB 1-4**: nog geen doelpunten.
+- [ ] **13-12 · SC Elshout – VV Raamsdonk 3-1**: nog geen doelpunten.
+- [ ] **13-12 · HHC '09 – VV HZ '75 4-1**: nog geen doelpunten.
+- [ ] **13-12 · SVSOS – RKVV GESTA 2-2**: nog geen doelpunten.
 
 ## Maker onbekend (2)
 - [ ] **29-11 · VV SVG – Dussense Boys 2-0**: (VV SVG), (VV SVG).
@@ -50,8 +55,25 @@ Wel in onze verslagen, niet op de topscorerslijst (2 of meer): Kursat Bucakli (V
 - 03-12 · SC Elshout – VV SVG 3-3 (3 van VV SVG)
 ### SC Elshout
 - 03-12 · SC Elshout – VV SVG 3-3 (3 van SC Elshout)
+- 13-12 · SC Elshout – VV Raamsdonk 3-1 (3 van SC Elshout)
 ### VV HZ '75
 - 03-12 · VV HZ '75 – SVSOS 2-2 (2 van VV HZ '75)
+- 13-12 · HHC '09 – VV HZ '75 4-1 (1 van VV HZ '75)
 ### SVSOS
 - 03-12 · VV HZ '75 – SVSOS 2-2 (2 van SVSOS)
+- 13-12 · SVSOS – RKVV GESTA 2-2 (2 van SVSOS)
+### VV Chaam
+- 13-12 · VV Chaam – VV Riel 2-2 (2 van VV Chaam)
+### VV Riel
+- 13-12 · VV Chaam – VV Riel 2-2 (2 van VV Riel)
+### EDN '56
+- 13-12 · EDN '56 – SAB 1-4 (1 van EDN '56)
+### SAB
+- 13-12 · EDN '56 – SAB 1-4 (4 van SAB)
+### VV Raamsdonk
+- 13-12 · SC Elshout – VV Raamsdonk 3-1 (1 van VV Raamsdonk)
+### HHC '09
+- 13-12 · HHC '09 – VV HZ '75 4-1 (4 van HHC '09)
+### RKVV GESTA
+- 13-12 · SVSOS – RKVV GESTA 2-2 (2 van RKVV GESTA)
 

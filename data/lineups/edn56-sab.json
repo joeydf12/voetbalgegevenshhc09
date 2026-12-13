@@ -1,0 +1,181 @@
+{
+  "matchId": "edn56-sab",
+  "date": "2026-12-13",
+  "score": [
+    1,
+    4
+  ],
+  "source": {
+    "name": "Voetbal.nl",
+    "key": "voetbalnl",
+    "matchNr": null
+  },
+  "addedOn": "2026-12-13",
+  "home": {
+    "team": "edn56",
+    "starters": [
+      {
+        "nr": 1,
+        "name": "Floris de Bas"
+      },
+      {
+        "nr": 4,
+        "name": "Stijn van de Wiel"
+      },
+      {
+        "nr": 7,
+        "name": "Kevin Paulissen",
+        "out": true
+      },
+      {
+        "nr": 8,
+        "name": "Luuk van Doormaal",
+        "out": true
+      },
+      {
+        "nr": 9,
+        "name": "Greg van Gils"
+      },
+      {
+        "nr": 10,
+        "name": "Hein de Bresser"
+      },
+      {
+        "nr": 11,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler",
+        "out": true
+      },
+      {
+        "nr": 13,
+        "name": "Teun Verhoeven",
+        "out": true
+      },
+      {
+        "nr": 14,
+        "name": "Teun Reijrink",
+        "captain": true,
+        "yellow": 1
+      },
+      {
+        "nr": 15,
+        "name": "Sven van Gils"
+      },
+      {
+        "nr": 17,
+        "name": "Robin van den Broek"
+      }
+    ],
+    "subs": [
+      {
+        "nr": 2,
+        "name": "Jens van Dorst",
+        "in": true
+      },
+      {
+        "nr": 3,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler",
+        "in": true
+      },
+      {
+        "nr": 6,
+        "name": "Milan Paulissen",
+        "in": true
+      },
+      {
+        "nr": 12,
+        "name": "Harm van den Brand",
+        "in": true
+      },
+      {
+        "nr": 18,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler"
+      }
+    ],
+    "trainer": "Coen Vos"
+  },
+  "away": {
+    "team": "sab",
+    "starters": [
+      {
+        "nr": 2,
+        "name": "Wessel Braat"
+      },
+      {
+        "nr": 4,
+        "name": "Cas van Gaalen",
+        "yellow": 1
+      },
+      {
+        "nr": 6,
+        "name": "Calvin Vertriest",
+        "out": true
+      },
+      {
+        "nr": 8,
+        "name": "Quinten Hermes",
+        "out": true
+      },
+      {
+        "nr": 11,
+        "name": "Djarno van der Lek"
+      },
+      {
+        "nr": 13,
+        "name": "Matheus do Prado Karl"
+      },
+      {
+        "nr": 14,
+        "name": "Dani Verhoeven",
+        "out": true
+      },
+      {
+        "nr": 17,
+        "name": "Vladyslav Tkachenko"
+      },
+      {
+        "nr": 20,
+        "name": "Ward Tahir",
+        "captain": true
+      },
+      {
+        "nr": 33,
+        "name": "Sep Luiijf"
+      },
+      {
+        "nr": 50,
+        "name": "Max van der Made",
+        "yellow": 1,
+        "out": true
+      }
+    ],
+    "subs": [
+      {
+        "nr": 7,
+        "name": "Laurens Jonkers",
+        "in": true
+      },
+      {
+        "nr": 19,
+        "name": "Jasper Jonkers",
+        "in": true
+      },
+      {
+        "nr": 22,
+        "name": "Tonie Snoeren",
+        "in": true
+      },
+      {
+        "nr": 29,
+        "name": "Swen Voesenek",
+        "in": true
+      }
+    ],
+    "trainer": null
+  }
+}

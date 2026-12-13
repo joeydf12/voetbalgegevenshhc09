@@ -1,0 +1,182 @@
+{
+  "matchId": "elshout-raamsdonk",
+  "date": "2026-12-13",
+  "score": [
+    3,
+    1
+  ],
+  "source": {
+    "name": "Voetbal.nl",
+    "key": "voetbalnl",
+    "matchNr": null
+  },
+  "addedOn": "2026-12-13",
+  "home": {
+    "team": "elshout",
+    "starters": [
+      {
+        "nr": 2,
+        "name": "Stan de Jong"
+      },
+      {
+        "nr": 3,
+        "name": "Stan Muskens",
+        "pos": "Verdediger",
+        "captain": true
+      },
+      {
+        "nr": 4,
+        "name": "Willem Sangers"
+      },
+      {
+        "nr": 6,
+        "name": "Thomas Dankers",
+        "out": true
+      },
+      {
+        "nr": 7,
+        "name": "Gijs de Kort"
+      },
+      {
+        "nr": 8,
+        "name": "Remco v.d. Hooven",
+        "yellow": 1
+      },
+      {
+        "nr": 10,
+        "name": "Edgar Brok",
+        "out": true
+      },
+      {
+        "nr": 11,
+        "name": "Luc v.d. Aker"
+      },
+      {
+        "nr": 12,
+        "name": "Niels van Iersel",
+        "out": true
+      },
+      {
+        "nr": 13,
+        "name": "Thijs Lommers",
+        "out": true
+      },
+      {
+        "nr": 18,
+        "name": "Rens de Kruijf"
+      }
+    ],
+    "subs": [
+      {
+        "nr": 1,
+        "name": "Wout Brok"
+      },
+      {
+        "nr": 9,
+        "name": "Teun Hendriks",
+        "in": true
+      },
+      {
+        "nr": 14,
+        "name": "Remco Dirks",
+        "in": true
+      },
+      {
+        "nr": 16,
+        "name": "Thijs van den Bijgaart",
+        "in": true
+      },
+      {
+        "nr": 17,
+        "name": "Thieleman van Aerle",
+        "in": true
+      }
+    ],
+    "trainer": null
+  },
+  "away": {
+    "team": "raamsdonk",
+    "starters": [
+      {
+        "nr": 1,
+        "name": "Tijs Rutters"
+      },
+      {
+        "nr": 2,
+        "name": "Daan Schipperen"
+      },
+      {
+        "nr": 4,
+        "name": "Lars van Strien",
+        "captain": true,
+        "out": true
+      },
+      {
+        "nr": 5,
+        "name": "Bas de Nijs"
+      },
+      {
+        "nr": 6,
+        "name": "Joep Leijten",
+        "out": true
+      },
+      {
+        "nr": 7,
+        "name": "Mischa Anssems",
+        "pos": "Teamspeler",
+        "nameSource": "afgeleid uit opstelling op de clubsite van Raamsdonk"
+      },
+      {
+        "nr": 9,
+        "name": "Faas Verschuren",
+        "yellow": 1,
+        "out": true
+      },
+      {
+        "nr": 10,
+        "name": "Luuk Nieuwesteeg",
+        "pos": "Teamspeler",
+        "nameSource": "afgeleid uit opstelling op de clubsite van Raamsdonk"
+      },
+      {
+        "nr": 11,
+        "name": "Lars Krabbendam"
+      },
+      {
+        "nr": 12,
+        "name": "Jari Meeuwissen"
+      },
+      {
+        "nr": 14,
+        "name": "Coen van Avendonk"
+      }
+    ],
+    "subs": [
+      {
+        "nr": 3,
+        "name": "Jordi van de Korput",
+        "yellow": 1,
+        "in": true
+      },
+      {
+        "nr": 8,
+        "name": "Justin van Strien",
+        "in": true
+      },
+      {
+        "nr": 13,
+        "name": "Thomas Boons"
+      },
+      {
+        "nr": 16,
+        "name": "Owen Kramer"
+      },
+      {
+        "nr": 17,
+        "name": "Kevin Meijnhardt",
+        "in": true
+      }
+    ],
+    "trainer": null
+  }
+}

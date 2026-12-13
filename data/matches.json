@@ -1415,36 +1415,6 @@
     "time": "14:30"
   },
   {
-    "id": "edn56-sab",
-    "home": "edn56",
-    "away": "sab",
-    "date": "2026-11-29",
-    "time": "14:00",
-    "status": "afgelast",
-    "evidence": [],
-    "note": "Afgelast op 29 november vanwege het weer; wordt ingehaald na 13 december (datum nog niet bekend)."
-  },
-  {
-    "id": "elshout-raamsdonk",
-    "home": "elshout",
-    "away": "raamsdonk",
-    "date": "2026-11-29",
-    "time": "14:00",
-    "status": "afgelast",
-    "evidence": [],
-    "note": "Afgelast op 29 november vanwege het weer; wordt ingehaald na 13 december (datum nog niet bekend)."
-  },
-  {
-    "id": "hhc09-hz75",
-    "home": "hhc09",
-    "away": "hz75",
-    "date": "2026-11-29",
-    "time": "14:00",
-    "status": "afgelast",
-    "evidence": [],
-    "note": "Afgelast op 29 november vanwege het weer; wordt ingehaald na 13 december (datum nog niet bekend)."
-  },
-  {
     "id": "svg-dussense-boys",
     "home": "svg",
     "away": "dussense-boys",
@@ -1466,26 +1436,6 @@
         "retrievedAt": "2026-11-29"
       }
     ]
-  },
-  {
-    "id": "chaam-riel",
-    "home": "chaam",
-    "away": "riel",
-    "date": "2026-11-29",
-    "time": "14:30",
-    "status": "afgelast",
-    "evidence": [],
-    "note": "Afgelast op 29 november vanwege het weer; wordt ingehaald na 13 december (datum nog niet bekend)."
-  },
-  {
-    "id": "svsos-gesta",
-    "home": "svsos",
-    "away": "gesta",
-    "date": "2026-11-29",
-    "time": "14:30",
-    "status": "afgelast",
-    "evidence": [],
-    "note": "Afgelast op 29 november vanwege het weer; wordt ingehaald na 13 december (datum nog niet bekend)."
   },
   {
     "id": "elshout-svg",
@@ -1721,6 +1671,86 @@
         "retrievedAt": "2026-12-06"
       }
     ]
+  },
+  {
+    "id": "chaam-riel",
+    "home": "chaam",
+    "away": "riel",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "evidence": [
+      {
+        "source": "voetbalnl",
+        "home": 2,
+        "away": 2,
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "note": "Afgelast op 29 november vanwege het weer; ingehaald op zondag 13 december (aftrap onbekend)."
+  },
+  {
+    "id": "edn56-sab",
+    "home": "edn56",
+    "away": "sab",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "evidence": [
+      {
+        "source": "voetbalnl",
+        "home": 1,
+        "away": 4,
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "note": "Afgelast op 29 november vanwege het weer; ingehaald op zondag 13 december (aftrap onbekend)."
+  },
+  {
+    "id": "elshout-raamsdonk",
+    "home": "elshout",
+    "away": "raamsdonk",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "evidence": [
+      {
+        "source": "voetbalnl",
+        "home": 3,
+        "away": 1,
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "note": "Afgelast op 29 november vanwege het weer; ingehaald op zondag 13 december (aftrap onbekend)."
+  },
+  {
+    "id": "hhc09-hz75",
+    "home": "hhc09",
+    "away": "hz75",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "evidence": [
+      {
+        "source": "voetbalnl",
+        "home": 4,
+        "away": 1,
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "note": "Afgelast op 29 november vanwege het weer; ingehaald op zondag 13 december (aftrap onbekend)."
+  },
+  {
+    "id": "svsos-gesta",
+    "home": "svsos",
+    "away": "gesta",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "evidence": [
+      {
+        "source": "voetbalnl",
+        "home": 2,
+        "away": 2,
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "note": "Afgelast op 29 november vanwege het weer; ingehaald op zondag 13 december (aftrap onbekend)."
   },
   {
     "id": "gesta-svg",

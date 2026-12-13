@@ -1,0 +1,90 @@
+{
+  "matchId": "edn56-sab",
+  "date": "2026-12-13",
+  "home": "edn56",
+  "away": "sab",
+  "result": {
+    "home": 1,
+    "away": 4
+  },
+  "ht": {
+    "home": 0,
+    "away": 3
+  },
+  "goals": [
+    {
+      "minute": 7,
+      "extra": 0,
+      "player": "Quinten Hermes",
+      "team": "sab",
+      "playerTeam": "sab",
+      "score": [
+        0,
+        1
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 16,
+      "extra": 0,
+      "player": "Dani Verhoeven",
+      "team": "sab",
+      "playerTeam": "sab",
+      "score": [
+        0,
+        2
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 32,
+      "extra": 0,
+      "player": "Djarno van der Lek",
+      "team": "sab",
+      "playerTeam": "sab",
+      "score": [
+        0,
+        3
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 54,
+      "extra": 0,
+      "player": "Stijn van de Wiel",
+      "team": "edn56",
+      "playerTeam": "edn56",
+      "score": [
+        1,
+        3
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 58,
+      "extra": 0,
+      "player": "Cas van Gaalen",
+      "team": "sab",
+      "playerTeam": "sab",
+      "score": [
+        1,
+        4
+      ],
+      "og": false,
+      "note": null
+    }
+  ],
+  "source": {
+    "name": "Brabants Dagblad",
+    "key": "bd",
+    "url": null,
+    "publishedAt": "2026-12-13"
+  },
+  "summary": "SAB stond bij rust al met 0-3 voor, mede door slordigheid van EDN'56. Kort na de 1-3 van Stijn van de Wiel maakte Cas van Gaalen er 1-4 van. Voor beide ploegen de laatste wedstrijd voor de winterstop.",
+  "incomplete": false,
+  "addedOn": "2026-12-13"
+}

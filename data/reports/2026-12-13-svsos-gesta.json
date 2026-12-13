@@ -1,0 +1,77 @@
+{
+  "matchId": "svsos-gesta",
+  "date": "2026-12-13",
+  "home": "svsos",
+  "away": "gesta",
+  "result": {
+    "home": 2,
+    "away": 2
+  },
+  "ht": {
+    "home": 2,
+    "away": 1
+  },
+  "goals": [
+    {
+      "minute": 15,
+      "extra": 0,
+      "player": "Jesper Priems",
+      "team": "svsos",
+      "playerTeam": "svsos",
+      "score": [
+        1,
+        0
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 30,
+      "extra": 0,
+      "player": "Dorus Boers",
+      "team": "svsos",
+      "playerTeam": "svsos",
+      "score": [
+        2,
+        0
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 44,
+      "extra": 0,
+      "player": "Roy van Alphen",
+      "team": "gesta",
+      "playerTeam": "gesta",
+      "score": [
+        2,
+        1
+      ],
+      "og": false,
+      "note": null
+    },
+    {
+      "minute": 90,
+      "extra": 4,
+      "player": "Boaz den Ouden",
+      "team": "gesta",
+      "playerTeam": "gesta",
+      "score": [
+        2,
+        2
+      ],
+      "og": false,
+      "note": null
+    }
+  ],
+  "source": {
+    "name": "Brabants Dagblad",
+    "key": "bd",
+    "url": null,
+    "publishedAt": "2026-12-13"
+  },
+  "summary": "SVSOS leidde tot diep in blessuretijd, maar gaf de zege in de laatste minuut weg: een vrije trap van SVSOS werd door de keeper van GESTA gevangen en uit de snelle uittrap viel de 2-2. Eerder die week verlengde SVSOS het contract van trainer Albert de Laat.",
+  "incomplete": false,
+  "addedOn": "2026-12-13"
+}

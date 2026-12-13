@@ -2,13 +2,11 @@
 
 Overzicht uit de data (geen bron; opnieuw op te bouwen met `node scripts/dev/ontbrekende-doelpunten.mjs`). Weet je iets, zet het achter de regel (bijv. `64. Bas Goos 1-0`) en zeg in Claude: *"verwerk ONTBREKENDE-DOELPUNTEN.md"*.
 
-## Wedstrijden zonder doelpunten (6)
+## Wedstrijden zonder doelpunten (4)
 - [ ] **03-12 · VV HZ '75 – SVSOS 2-2**: nog geen doelpunten.
 - [ ] **13-12 · VV Chaam – VV Riel 2-2**: nog geen doelpunten.
-- [ ] **13-12 · EDN '56 – SAB 1-4**: nog geen doelpunten.
 - [ ] **13-12 · SC Elshout – VV Raamsdonk 3-1**: nog geen doelpunten.
 - [ ] **13-12 · HHC '09 – VV HZ '75 4-1**: nog geen doelpunten.
-- [ ] **13-12 · SVSOS – RKVV GESTA 2-2**: nog geen doelpunten.
 
 ## Maker onbekend (2)
 - [ ] **29-11 · VV SVG – Dussense Boys 2-0**: (VV SVG), (VV SVG).
@@ -39,15 +37,17 @@ Overzicht uit de data (geen bron; opnieuw op te bouwen met `node scripts/dev/ont
 - [ ] **Remco v.d. Hooven** (SC Elshout): 8 op VoetbalNederland, 4 geplaatst → nog **4**.
 - [ ] **Jordi van de Korput** (VV Raamsdonk): 6 op VoetbalNederland, 2 geplaatst → nog **4**.
 
-## Bij ons méér dan op de topscorerslijst (controleren) (6)
+## Bij ons méér dan op de topscorerslijst (controleren) (8)
 - **Luuk Nieuwesteeg** (VV Raamsdonk): 14 in onze verslagen, 12 op VoetbalNederland.
 - **Rik van de Wiel** (HHC '09): 9 in onze verslagen, 8 op VoetbalNederland.
+- **Djarno van der Lek** (SAB): 6 in onze verslagen, 5 op VoetbalNederland.
 - **Teun Reijrink** (EDN '56): 5 in onze verslagen, 4 op VoetbalNederland.
-- **Quinten Hermes** (SAB): 5 in onze verslagen, 4 op VoetbalNederland.
-- **Dorus Boers** (SVSOS): 5 in onze verslagen, 4 op VoetbalNederland.
+- **Boaz den Ouden** (RKVV GESTA): 5 in onze verslagen, 4 op VoetbalNederland.
+- **Quinten Hermes** (SAB): 6 in onze verslagen, 4 op VoetbalNederland.
+- **Dorus Boers** (SVSOS): 6 in onze verslagen, 4 op VoetbalNederland.
 - **Luuk Rosendaal** (Dussense Boys): 5 in onze verslagen, 4 op VoetbalNederland.
 
-Wel in onze verslagen, niet op de topscorerslijst (2 of meer): Kursat Bucakli (VV HZ '75, 2), Calvin Vertriest (SAB, 2), Joris van de Bruggen (VV Riel, 2), Tom Verschueren (RKVV GESTA, 2), Joshua Paymans (VV Riel, 2), Shuburney Rosaria (VV SVG, 2), Bas Goos (VV Chaam, 3), Dani Verhoeven (SAB, 2), Jules van de Pol (SAB, 2), Joep Melis (VV SVG, 2), Jayden van Seeters (VV Raamsdonk, 2), Lars van Strien (VV Raamsdonk, 3), Owen Kramer (VV Raamsdonk, 2), Jesper Priems (SVSOS, 2), Hein de Bresser (EDN '56, 2), Thomas Dankers (SC Elshout, 3), Luuk Oomen (VV Chaam, 2), Cas van Gaalen (SAB, 2), Jimmy Gimbrere (SAB, 3), Wessel van Engelen (VV Chaam, 2).
+Wel in onze verslagen, niet op de topscorerslijst (2 of meer): Kursat Bucakli (VV HZ '75, 2), Calvin Vertriest (SAB, 2), Joris van de Bruggen (VV Riel, 2), Tom Verschueren (RKVV GESTA, 2), Joshua Paymans (VV Riel, 2), Shuburney Rosaria (VV SVG, 2), Bas Goos (VV Chaam, 3), Dani Verhoeven (SAB, 3), Jules van de Pol (SAB, 2), Joep Melis (VV SVG, 2), Jayden van Seeters (VV Raamsdonk, 2), Lars van Strien (VV Raamsdonk, 3), Owen Kramer (VV Raamsdonk, 2), Jesper Priems (SVSOS, 3), Hein de Bresser (EDN '56, 2), Thomas Dankers (SC Elshout, 3), Luuk Oomen (VV Chaam, 2), Cas van Gaalen (SAB, 3), Jimmy Gimbrere (SAB, 3), Wessel van Engelen (VV Chaam, 2).
 
 ## Zoekhulp: per ploeg de wedstrijden met ontbrekende makers
 ### VV SVG
@@ -61,19 +61,12 @@ Wel in onze verslagen, niet op de topscorerslijst (2 of meer): Kursat Bucakli (V
 - 13-12 · HHC '09 – VV HZ '75 4-1 (1 van VV HZ '75)
 ### SVSOS
 - 03-12 · VV HZ '75 – SVSOS 2-2 (2 van SVSOS)
-- 13-12 · SVSOS – RKVV GESTA 2-2 (2 van SVSOS)
 ### VV Chaam
 - 13-12 · VV Chaam – VV Riel 2-2 (2 van VV Chaam)
 ### VV Riel
 - 13-12 · VV Chaam – VV Riel 2-2 (2 van VV Riel)
-### EDN '56
-- 13-12 · EDN '56 – SAB 1-4 (1 van EDN '56)
-### SAB
-- 13-12 · EDN '56 – SAB 1-4 (4 van SAB)
 ### VV Raamsdonk
 - 13-12 · SC Elshout – VV Raamsdonk 3-1 (1 van VV Raamsdonk)
 ### HHC '09
 - 13-12 · HHC '09 – VV HZ '75 4-1 (4 van HHC '09)
-### RKVV GESTA
-- 13-12 · SVSOS – RKVV GESTA 2-2 (2 van RKVV GESTA)
 

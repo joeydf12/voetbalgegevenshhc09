@@ -1,0 +1,179 @@
+{
+  "matchId": "chaam-riel",
+  "date": "2026-12-13",
+  "score": [
+    2,
+    2
+  ],
+  "source": {
+    "name": "Voetbal.nl",
+    "key": "voetbalnl",
+    "matchNr": null
+  },
+  "addedOn": "2026-12-13",
+  "home": {
+    "team": "chaam",
+    "starters": [
+      {
+        "nr": 1,
+        "name": "Kevin Aarts"
+      },
+      {
+        "nr": 2,
+        "name": "Luc Goos"
+      },
+      {
+        "nr": 3,
+        "name": "Aron de Bruyn"
+      },
+      {
+        "nr": 4,
+        "name": "Gerard Verbiest",
+        "out": true
+      },
+      {
+        "nr": 6,
+        "name": "Juul van Eil"
+      },
+      {
+        "nr": 7,
+        "name": "Bas Goos",
+        "captain": true,
+        "yellow": 1
+      },
+      {
+        "nr": 8,
+        "name": "Teun van Gestel",
+        "out": true
+      },
+      {
+        "nr": 13,
+        "name": "Sebas van Engelen",
+        "out": true
+      },
+      {
+        "nr": 16,
+        "name": "Lars de Bie"
+      },
+      {
+        "nr": 17,
+        "name": "Brent Goosen",
+        "out": true
+      },
+      {
+        "nr": 18,
+        "name": "Daan Jochems",
+        "out": true
+      }
+    ],
+    "subs": [
+      {
+        "nr": 5,
+        "name": "Henryc van Dongen",
+        "yellow": 1,
+        "in": true
+      },
+      {
+        "nr": 9,
+        "name": "Bailey Krijnen",
+        "in": true
+      },
+      {
+        "nr": 12,
+        "name": "Wout van Wassenhove",
+        "in": true
+      },
+      {
+        "nr": 14,
+        "name": "Ibrahim Rahmanli",
+        "in": true
+      },
+      {
+        "nr": 15,
+        "name": "Owen Moelands",
+        "in": true
+      }
+    ],
+    "trainer": null
+  },
+  "away": {
+    "team": "riel",
+    "starters": [
+      {
+        "nr": 1,
+        "name": "Vincent Hamelers",
+        "pos": "Teamspeler",
+        "nameSource": "BD 15-11 (doelman van Riel tegen HHC)"
+      },
+      {
+        "nr": 2,
+        "name": "Kirill van Autreve",
+        "yellow": 1
+      },
+      {
+        "nr": 3,
+        "name": "Bram Schellekens"
+      },
+      {
+        "nr": 5,
+        "name": "Koen Schellekens"
+      },
+      {
+        "nr": 6,
+        "name": "Joris van der Bruggen",
+        "out": true
+      },
+      {
+        "nr": 8,
+        "name": "Lars Bokma",
+        "out": true
+      },
+      {
+        "nr": 9,
+        "name": "Joshua Paymans"
+      },
+      {
+        "nr": 10,
+        "name": "Jesse van den Corput",
+        "captain": true
+      },
+      {
+        "nr": 12,
+        "name": "Mats Loots",
+        "yellow": 1
+      },
+      {
+        "nr": 13,
+        "name": "Bram Fonken"
+      },
+      {
+        "nr": 18,
+        "name": "Lucas van der Bruggen"
+      }
+    ],
+    "subs": [
+      {
+        "nr": 7,
+        "name": "Per Timmermans",
+        "yellow": 1,
+        "in": true
+      },
+      {
+        "nr": 14,
+        "name": null,
+        "hidden": true,
+        "pos": "Teamspeler",
+        "in": true
+      },
+      {
+        "nr": 15,
+        "name": "Sjors de Beer"
+      },
+      {
+        "nr": 16,
+        "name": "Tom Fonken"
+      }
+    ],
+    "trainer": "Gerben Burgmans"
+  }
+}

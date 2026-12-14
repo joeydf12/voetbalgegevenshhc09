@@ -1004,7 +1004,8 @@
           "yellow": 1,
           "red": 0
         }
-      }
+      },
+      "photo": "assets/spelers/barry-buys.jpg"
     },
     "Bart Musters": {
       "archive": true,
@@ -1750,7 +1751,8 @@
           "yellow": 5,
           "red": 0
         }
-      }
+      },
+      "photo": "assets/spelers/dandy-lommers.jpg"
     },
     "Deniz Alkan": {
       "archive": true,
@@ -1944,7 +1946,8 @@
             "goals": 1
           }
         ]
-      }
+      },
+      "photo": "assets/spelers/duncan-van-drunen.jpg"
     },
     "Eric Willemse": {
       "archive": true,
@@ -2755,7 +2758,8 @@
           "yellow": 0,
           "red": 0
         }
-      }
+      },
+      "photo": "assets/spelers/jan-hooijmans.jpg"
     },
     "Jan Nijholt": {
       "archive": true,
@@ -2934,7 +2938,8 @@
           "yellow": 0,
           "red": 0
         }
-      }
+      },
+      "photo": "assets/spelers/jarno-kuijpers.jpg"
     },
     "Jayden Biljouw": {
       "archive": true,
@@ -4365,7 +4370,8 @@
           "yellow": 2,
           "red": 0
         }
-      }
+      },
+      "photo": "assets/spelers/koen-kops.jpg"
     },
     "Kyan Klerkx": {
       "archive": true,
@@ -6435,7 +6441,8 @@
           "yellow": 0,
           "red": 0
         }
-      }
+      },
+      "photo": "assets/spelers/patryk-gomulski.jpg"
     },
     "Pieter van der Poel": {
       "archive": true,
@@ -9532,7 +9539,8 @@
           "yellow": 0,
           "red": 0
         }
-      }
+      },
+      "photo": "assets/spelers/tom-de-ruiter.jpg"
     },
     "Tom van der Linden": {
       "before": null,
@@ -9660,7 +9668,8 @@
             "goals": 1
           }
         ]
-      }
+      },
+      "photo": "assets/spelers/tom-van-der-linden.jpg"
     },
     "Udey Halo Ajouri": {
       "before": null,
@@ -9928,7 +9937,8 @@
           "yellow": 0,
           "red": 0
         }
-      }
+      },
+      "photo": "assets/spelers/victor-van-emmerik.jpg"
     },
     "Wouter van der Poel": {
       "archive": true,

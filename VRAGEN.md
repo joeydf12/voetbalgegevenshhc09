@@ -70,7 +70,7 @@ De app toont dit zodra het is ingevuld. Doorgeven mag ook in de Claude-app ("de 
 
 ## Aantal wedstrijden (voor /aantalwedstrijden)
 
-**M3. Pasfoto's voor de Hall of Fame.** 19 foto's staan erin (14-12). Nog zonder foto in de selectie: Dandy Lommers, Duncan van Drunen, Jan Hooijmans, Jarno Kuijpers, Koen Kops, Patryk Gomulski, Tom de Ruiter, Tom van der Linden, Udey Halo Ajouri, Victor van Emmerik. **Johan Schalk** (foto 7) staat niet in de app: speler onder een andere naam, of staf (dan geen Hall of Fame-profiel)? Zonder foto staan de initialen.
+**M3. Pasfoto's.** Alle spelers van de huidige selectie hebben een foto behalve Udey Halo Ajouri (14-12). Open: (a) foto 22 en foto 15 zijn allebei als Samuel opgegeven; nu staat foto 15. Welke moet het zijn? (b) **Johan Schalk** staat niet in de app: speler onder een andere naam of staf?
 
 ## Verwerkt op 28 november (ter info)
 

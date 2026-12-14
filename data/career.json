@@ -1,7 +1,7 @@
 {
   "team": "hhc09",
   "seasonStart": "2026-08-01",
-  "note": "Eerdere seizoenen per speler (seasons) uit Sportlink (HHC'09 1): wedstrijden met speeltijd (competitie + beker + nacompetitie), gele en rode kaarten. Doelpunten houdt Sportlink niet bij: onbekend, volgen later van de gebruiker (2020/21 competitie was 0-9, dus 0 voor wie geen beker speelde). 2021/22 en 2022/23: geen eerste elftal (niet opgenomen). 2018/19: lijst nog niet compleet in beeld. 'eerder' = vóór 2016/17, volgt nog. Dit seizoen telt de app zelf uit de opstellingen.",
+  "note": "Eerdere seizoenen per speler (seasons) uit Sportlink (HHC'09 1): wedstrijden met speeltijd (competitie + beker + nacompetitie), gele en rode kaarten. Doelpunten houdt Sportlink niet bij: onbekend, volgen later van de gebruiker (2020/21 competitie was 0-9, dus 0 voor wie geen beker speelde). 2021/22 en 2022/23: geen eerste elftal (niet opgenomen). 2018/19: mogelijk één regel niet in beeld (tussen Pim Kivits en Bram Vermeulen). 'eerder' = vóór 2013/14, volgt nog. Dit seizoen telt de app zelf uit de opstellingen.",
   "players": {
     "Bram Vermeulen": {
       "before": null,
@@ -56,6 +56,24 @@
         },
         "2016/2017": {
           "games": 10,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 10,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 3,
           "goals": null,
           "yellow": 0,
           "red": 0
@@ -118,6 +136,24 @@
           "goals": null,
           "yellow": 4,
           "red": 1
+        },
+        "2015/2016": {
+          "games": 21,
+          "goals": null,
+          "yellow": 6,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 24,
+          "goals": null,
+          "yellow": 7,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 25,
+          "goals": null,
+          "yellow": 5,
+          "red": 0
         }
       }
     },
@@ -173,6 +209,24 @@
           "red": 0
         },
         "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
           "games": 0,
           "goals": 0,
           "yellow": 0,
@@ -236,6 +290,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       }
     },
@@ -291,6 +363,24 @@
           "red": 0
         },
         "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
           "games": 0,
           "goals": 0,
           "yellow": 0,
@@ -354,6 +444,24 @@
           "goals": null,
           "yellow": 2,
           "red": 1
+        },
+        "2015/2016": {
+          "games": 17,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 26,
+          "goals": null,
+          "yellow": 4,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 22,
+          "goals": null,
+          "yellow": 5,
+          "red": 0
         }
       }
     },
@@ -409,6 +517,24 @@
           "red": 0
         },
         "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
           "games": 0,
           "goals": 0,
           "yellow": 0,
@@ -472,6 +598,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       }
     },
@@ -531,6 +675,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       }
     },
@@ -574,10 +736,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
+          "games": 1,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 20,
@@ -587,6 +749,24 @@
         },
         "2016/2017": {
           "games": 16,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 28,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 22,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 27,
           "goals": null,
           "yellow": 3,
           "red": 0
@@ -645,6 +825,24 @@
           "red": 0
         },
         "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
           "games": 0,
           "goals": 0,
           "yellow": 0,
@@ -708,6 +906,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       }
     },
@@ -763,6 +979,24 @@
           "red": 0
         },
         "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
           "games": 0,
           "goals": 0,
           "yellow": 0,
@@ -826,6 +1060,24 @@
           "goals": null,
           "yellow": 6,
           "red": 0
+        },
+        "2015/2016": {
+          "games": 10,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 22,
+          "goals": null,
+          "yellow": 4,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 13,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
         }
       }
     },
@@ -881,6 +1133,24 @@
           "red": 0
         },
         "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
           "games": 0,
           "goals": 0,
           "yellow": 0,
@@ -944,6 +1214,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 21,
+          "goals": null,
+          "yellow": 4,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       }
     },
@@ -999,6 +1287,24 @@
           "red": 0
         },
         "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
           "games": 0,
           "goals": 0,
           "yellow": 0,
@@ -1062,6 +1368,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       }
     },
@@ -1117,6 +1441,24 @@
           "red": 0
         },
         "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
           "games": 0,
           "goals": 0,
           "yellow": 0,
@@ -1180,6 +1522,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       }
     },
@@ -1235,6 +1595,24 @@
           "red": 0
         },
         "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
           "games": 0,
           "goals": 0,
           "yellow": 0,
@@ -1298,6 +1676,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       }
     },
@@ -1357,6 +1753,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       }
     },
@@ -1412,6 +1826,24 @@
           "red": 0
         },
         "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
           "games": 0,
           "goals": 0,
           "yellow": 0,

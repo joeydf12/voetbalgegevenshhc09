@@ -1390,7 +1390,8 @@
             "goals": 1
           }
         ]
-      }
+      },
+      "photo": "assets/spelers/bram-vermeulen.jpg"
     },
     "Burak Ozkan": {
       "archive": true,
@@ -2213,7 +2214,8 @@
           "yellow": 1,
           "red": 0
         }
-      }
+      },
+      "photo": "assets/spelers/frank-hendriks.jpg"
     },
     "Gilbert de Fijter": {
       "archive": true,
@@ -2303,7 +2305,8 @@
           "yellow": 3,
           "red": 0
         }
-      }
+      },
+      "photo": "assets/spelers/gilbert-de-fijter.jpg"
     },
     "Hakan Buyuk": {
       "archive": true,
@@ -3173,7 +3176,8 @@
             "goals": 1
           }
         ]
-      }
+      },
+      "photo": "assets/spelers/jeffrey-fitters.jpg"
     },
     "Jeffrey Smits": {
       "archive": true,
@@ -3352,7 +3356,8 @@
           "yellow": 0,
           "red": 0
         }
-      }
+      },
+      "photo": "assets/spelers/jeffrey-van-der-loo.jpg"
     },
     "Jeffrey Verhoeven": {
       "archive": true,
@@ -3621,7 +3626,8 @@
           "yellow": 0,
           "red": 0
         }
-      }
+      },
+      "photo": "assets/spelers/joey-de-fijter.jpg"
     },
     "Johnny Dekker": {
       "archive": true,
@@ -4269,7 +4275,8 @@
             "goals": 1
           }
         ]
-      }
+      },
+      "photo": "assets/spelers/koen-blikman.jpg"
     },
     "Koen Kops": {
       "before": null,
@@ -4628,7 +4635,8 @@
           "yellow": 0,
           "red": 0
         }
-      }
+      },
+      "photo": "assets/spelers/luuk-lobe.jpg"
     },
     "Marco Storchart": {
       "archive": true,
@@ -5077,7 +5085,8 @@
           "yellow": 0,
           "red": 0
         }
-      }
+      },
+      "photo": "assets/spelers/maurice-klop.jpg"
     },
     "Mees de Fijter": {
       "before": null,
@@ -5166,7 +5175,8 @@
           "yellow": 0,
           "red": 0
         }
-      }
+      },
+      "photo": "assets/spelers/mees-de-fijter.jpg"
     },
     "Mert Karahan": {
       "archive": true,
@@ -6515,7 +6525,8 @@
           "yellow": 0,
           "red": 0
         }
-      }
+      },
+      "photo": "assets/spelers/pieter-van-der-poel.jpg"
     },
     "Pim Kivits": {
       "archive": true,
@@ -7090,7 +7101,8 @@
             "goals": 1
           }
         ]
-      }
+      },
+      "photo": "assets/spelers/rico-vaesen.jpg"
     },
     "Rik van de Wiel": {
       "before": null,
@@ -7266,7 +7278,8 @@
             "goals": 1
           }
         ]
-      }
+      },
+      "photo": "assets/spelers/rik-van-de-wiel.jpg"
     },
     "River Dekker": {
       "archive": true,
@@ -7895,7 +7908,8 @@
           "yellow": 0,
           "red": 0
         }
-      }
+      },
+      "photo": "assets/spelers/samuel-sebastian-szurman.jpg"
     },
     "Sander Sonneveld": {
       "archive": true,
@@ -8489,7 +8503,8 @@
             "goals": 1
           }
         ]
-      }
+      },
+      "photo": "assets/spelers/sjoerd-bruinsma.jpg"
     },
     "Stef Schraven": {
       "archive": true,
@@ -8797,7 +8812,8 @@
             "goals": 1
           }
         ]
-      }
+      },
+      "photo": "assets/spelers/steijn-van-der-linden.jpg"
     },
     "Tarik Inan": {
       "archive": true,
@@ -9156,7 +9172,8 @@
           "yellow": 0,
           "red": 0
         }
-      }
+      },
+      "photo": "assets/spelers/thomas-schalk.jpg"
     },
     "Tim de Fijter": {
       "before": null,
@@ -9276,7 +9293,8 @@
             "goals": 1
           }
         ]
-      }
+      },
+      "photo": "assets/spelers/tim-de-fijter.jpg"
     },
     "Timo Willemsen": {
       "before": null,
@@ -9424,7 +9442,8 @@
             "goals": 1
           }
         ]
-      }
+      },
+      "photo": "assets/spelers/timo-willemsen.jpg"
     },
     "Tom de Ruiter": {
       "before": null,

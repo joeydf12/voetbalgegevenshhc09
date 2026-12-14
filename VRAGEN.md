@@ -70,7 +70,7 @@ De app toont dit zodra het is ingevuld. Doorgeven mag ook in de Claude-app ("de 
 
 ## Aantal wedstrijden (voor /aantalwedstrijden)
 
-**M3. Pasfoto's.** Alle spelers van de huidige selectie hebben een foto behalve Udey Halo Ajouri (14-12). Open: (a) foto 22 en foto 15 zijn allebei als Samuel opgegeven; nu staat foto 15. Welke moet het zijn? (b) **Johan Schalk** staat niet in de app: speler onder een andere naam of staf?
+**M3. Pasfoto's.** Nog zonder foto in de selectie: Udey Halo Ajouri. (Samuel: foto 15 blijft; Johan Schalk: laten zitten, gebruiker 14-12.)
 
 ## Verwerkt op 28 november (ter info)
 

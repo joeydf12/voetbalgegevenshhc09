@@ -66,12 +66,27 @@
     }
   ],
   "source": {
-    "name": "Brabants Dagblad",
+    "name": "Brabants Dagblad (Kees Klijn)",
     "key": "bd",
     "url": null,
     "publishedAt": "2026-12-13"
   },
   "summary": "Elshout won de inhaalkraker van Raamsdonk en nam met twee punten voorsprong de koppositie over, en is daarmee winterkampioen. Raamsdonk maakte na rust nog 1-1, maar binnen acht minuten zette Elshout de 3-1 op het bord.",
   "incomplete": false,
-  "addedOn": "2026-12-13"
+  "addedOn": "2026-12-13",
+  "articles": [
+    {
+      "source": "Brabants Dagblad (bd.nl)",
+      "author": "Kees Klijn",
+      "published": "2026-12-13",
+      "title": "Overzicht vijfde klasse B, 13 december (deel van het artikel; titel niet aangeleverd)",
+      "partial": true,
+      "paragraphs": [
+        "SC Elshout – Raamsdonk 3-1 (1-0). 25. Stan de Jong 1-0, 55. Luuk Nieuwesteeg 1-1, 60. Luc van den Aker 2-1, 63. Niels van Iersel 3-1.",
+        "Trainer Roy Fitters was opgetogen. „Al twee jaar op rij zijn we promotie in de nacompetitie op strafschoppen misgelopen. Vorig seizoen konden we winterkampioen worden, maar verloren we de laatste wedstrijd. Nu is het wel gelukt om een prijsje te pakken. Zij we heel blij, al koop je er niks voor. Teletekstpagina 819 staat de hele kerst bij ons thuis aan.”",
+        "Dat met zo’n tussendoortje de competitie niet wordt beslist, is een waarheid als een koe. Tegelijkertijd: SC Elshout heeft door het kloppen van Raamsdonk zich wel mooiere papieren verschaft voor promotie. De voorsprong bedraagt nu twee punten.",
+        "SC Elshout was dit seizoen al eerder koploper. ,,Dan wordt er op je gejaagd. Dat is een heel ander gevoel dan dat je zelf de jager bent. Dat heb ik in de wedstrijdbespreking aangehaald. Raamsdonk geen rust gunnen, volle bak ervoor gaan. Dat hebben de jongens fantastisch ingevuld. En we hebben bovendien een goede wedstrijd gespeeld.”"
+      ]
+    }
+  ]
 }

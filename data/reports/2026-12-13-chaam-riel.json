@@ -66,12 +66,27 @@
     }
   ],
   "source": {
-    "name": "Brabants Dagblad",
+    "name": "Brabants Dagblad (Kees Klijn)",
     "key": "bd",
     "url": null,
     "publishedAt": "2026-12-13"
   },
   "summary": "Chaam leidde bij rust met 2-0 door twee doelpunten van Sebas van Engelen en liet in de eerste helft veel kansen liggen. Het krappe Riel kwam na rust terug en Koen Schellekens maakte in de laatste minuut gelijk.",
   "incomplete": false,
-  "addedOn": "2026-12-13"
+  "addedOn": "2026-12-13",
+  "articles": [
+    {
+      "source": "Brabants Dagblad (bd.nl)",
+      "author": "Kees Klijn",
+      "published": "2026-12-13",
+      "title": "Overzicht vijfde klasse B, 13 december (deel van het artikel; titel niet aangeleverd)",
+      "partial": true,
+      "paragraphs": [
+        "Chaam – Riel 2-2 (2-0). 3. Sebas van Engelen 1-0, 30. Sebas van Engelen 2-0, 60. Bram Fonken 2-1, 90. Koen Schellekens 2-2.",
+        "Riel, dat de laatste drie wedstrijden had verloren, moest uit alle hoeken en gaten spelers halen voor een elftal en een gevulde bank. Zelfs Per Timmermans, al lang en breed gestopt, werd opgeduikeld. De man van glas maakte ook die reputatie weer eens waar: in de 55e minuut ingevallen, in de 80e naar de kant vanwege een kwetsuur.",
+        "Chaam was de competitie bar slecht begonnen. Tegen Riel was de thuisclub voor de zesde keer op rij ongeslagen. Toch baalde trainer Marc van der Meeren als een stekker. „Voor rust hadden we al vijf keer moeten scoren. In de laatste minuut geef je toch nog twee punten weg. Da’s heel vervelend. Daarmee doen we ook slechte zaken voor de tweede periode.”",
+        "„Maar Per heeft met zijn instelling het team wel een enorme boost gegeven”, vond trainer Gerben Burgmans. „Dat was ook hard nodig, want in de eerste helft was het slecht. Toen had het zomaar 4-0 voor Chaam kunnen staan.”"
+      ]
+    }
+  ]
 }

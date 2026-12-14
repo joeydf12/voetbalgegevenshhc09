@@ -66,12 +66,28 @@
     }
   ],
   "source": {
-    "name": "Brabants Dagblad",
+    "name": "Brabants Dagblad (Kees Klijn)",
     "key": "bd",
     "url": null,
     "publishedAt": "2026-12-13"
   },
   "summary": "SVSOS leidde tot diep in blessuretijd, maar gaf de zege in de laatste minuut weg: een vrije trap van SVSOS werd door de keeper van GESTA gevangen en uit de snelle uittrap viel de 2-2. Eerder die week verlengde SVSOS het contract van trainer Albert de Laat.",
   "incomplete": false,
-  "addedOn": "2026-12-13"
+  "addedOn": "2026-12-13",
+  "articles": [
+    {
+      "source": "Brabants Dagblad (bd.nl)",
+      "author": "Kees Klijn",
+      "published": "2026-12-13",
+      "title": "Overzicht vijfde klasse B, 13 december (deel van het artikel; titel niet aangeleverd)",
+      "partial": true,
+      "paragraphs": [
+        "SVSOS – GESTA 2-2 (2-1). 15. Jesper Priems 1-0, 30. Dorus Broers 2-0, 44. Roy van Alphen 2-1, 90+4. Boaz den Ouden 2-2.",
+        "Goed nieuws kwam er donderdag uit de bestuurskamer van SVSOS: het contract met trainer Albert de Laat is verlengd. Minder goed nieuws kwam er zondagmiddag tegen 16.00 uur vanaf het veld: in extremis had de thuisclub twee punten laten liggen.",
+        "De Laat had het hoofdschuddend aanschouwd. „Wij krijgen diep op hun helft een vrije trap, nog geen minuut meer te spelen. Dan moet je de bal in de ploeg houden, de cornervlag opzoeken. Nee, we gooien ’m voor de pot. De keeper ving de bal, trapte uit en het werd gelijk.",
+        "En dat is niet de eerste keer dat ons dat overkomt.” Toch mag De Laat niet mopperen, want SVSOS is niet meer het lelijke eendje. „We liggen wat ik in gedachten heb op schema met de punten. Maar het hadden er al zes meer kunnen zijn.”",
+        ",,Die fout die SVSOS maakte in de laatste minuut, had ons ook kunnen overkomen”, zegt Dirk Godrie, trainer van GESTA. ,,Dat hoort bij het voetballen in deze klasse.” GESTA staat een na laatste."
+      ]
+    }
+  ]
 }

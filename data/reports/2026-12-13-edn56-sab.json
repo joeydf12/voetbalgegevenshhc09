@@ -79,12 +79,27 @@
     }
   ],
   "source": {
-    "name": "Brabants Dagblad",
+    "name": "Brabants Dagblad (Kees Klijn)",
     "key": "bd",
     "url": null,
     "publishedAt": "2026-12-13"
   },
   "summary": "SAB stond bij rust al met 0-3 voor, mede door slordigheid van EDN'56. Kort na de 1-3 van Stijn van de Wiel maakte Cas van Gaalen er 1-4 van. Voor beide ploegen de laatste wedstrijd voor de winterstop.",
   "incomplete": false,
-  "addedOn": "2026-12-13"
+  "addedOn": "2026-12-13",
+  "articles": [
+    {
+      "source": "Brabants Dagblad (bd.nl)",
+      "author": "Kees Klijn",
+      "published": "2026-12-13",
+      "title": "Overzicht vijfde klasse B, 13 december (deel van het artikel; titel niet aangeleverd)",
+      "partial": true,
+      "paragraphs": [
+        "EDN’56 – SAB 1-4 (0-3). 7. Quinten Hermes 0-1, 16. Dani Verhoeven 0-2, 32. Djarno van der Lek 0-3, 54. Stijn van de Wiel 1-3, 58. Cas van Gaalen 1-4.",
+        "Door ongelukkige glijdpartij van een verdediger werd Quinten Hermes geen strobreed meer in de weg gelegd om de score te openen. ,,Dat doelpunt was illustratief voor de hele wedstrijd”, vond Coen Vos, trainer van EDN’56. ,,Er lukte maar heel weinig. Op de helft van de tegenstander waren we slordig aan de bal. Daar profiteerde SAB in de eerste helft goed van.”",
+        "Na de hervatting kwam er een andere thuisclub uit de kleedkamer, werd het snel 1-3. „Vijf minuten later was de marge weer drie. Een wedstrijd om snel te vergeten. Jammer dat we deze goede periode voor de winterstop op deze manier hebben afgesloten.”",
+        "Tonie Snoeren, trainer van SAB, was heel content. ,,We hebben in de eerste helft hun fouten goed afgestraft. Na rust wankelde het even na de tegentreffer. Na ons vierde doelpunt was het voorbij.” Hij is tevreden over de ontwikkeling. ,,Ik denk dat we de best voetballende ploeg in 5B hebben. Ik zie het dus rooskleurig in als we eind januari weer beginnen.”"
+      ]
+    }
+  ]
 }

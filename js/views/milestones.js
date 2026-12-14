@@ -127,6 +127,6 @@ export function hofPlayerPage(ctx, name) {
         <tr class="sum"><th scope="row">Totaal</th><td>${tot(r.total, r.totalLow, r.min)}</td><td>${tot(r.goalsTotal, r.goalsLow, r.goalsMin)}</td><td>${tot(r.yellowTotal, r.yellowLow, r.cardsMin)}</td><td>${tot(r.redTotal, r.redLow, r.cardsMin)}</td></tr>
       </tbody></table></div></section>
     <p class="cta">${r.inRoster ? html`<a class="gold-btn" href="${playerHref(team, r.name)}">Naar het spelersprofiel in de app →</a>` : html`<a class="gold-btn" href="#/aantalwedstrijden?g=archief">← Terug naar het archief</a>`}</p>
-    <p class="how">${long(ctx.meta.season)} komt uit de app (opstellingen en verslagen; + = minstens). Basis/ingevallen dit seizoen (competitie): ${r.starts}/${r.subIns}${r.cupGames ? `, plus ${r.cupGames} bekerwedstrijd(en) (Sportlink)` : ''}. Eerdere seizoenen (vanaf 2010/11): Sportlink (wedstrijden met speeltijd, competitie + beker + nacompetitie); doelpunten uit het spelersprofiel op VoetbalNederland.</p>
+    <p class="how">${long(ctx.meta.season)} komt uit de app (opstellingen en verslagen; + = minstens). Basis/ingevallen dit seizoen (competitie): ${r.starts}/${r.subIns}${r.cupGames ? `, plus ${r.cupGames} bekerwedstrijd(en) (Sportlink)` : ''}. Eerdere seizoenen (vanaf 2010/11): Sportlink (wedstrijden met speeltijd, competitie + beker + nacompetitie); doelpunten uit het spelersprofiel op VoetbalNederland, anders Sportlink (onvolledig).</p>
   </div>`;
 }

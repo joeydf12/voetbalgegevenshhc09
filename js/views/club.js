@@ -193,7 +193,7 @@ export function playerPage(ctx, team, rawName, params) {
   return html`<section class="card accent phero">${logo(team, 88)}<div><p class="kicker"><a href="#/team/${team}?tab=selectie">${t.name}</a> · selectie</p>
     <h1>${e.nr != null ? html`<span class="shirt">${e.nr}</span>` : ''}${e.name}</h1>
     <div class="chips"><span class="chip">${played} wedstrijden</span><span class="chip">⚽ ${e.goals.length}</span>${assists.length ? html`<span class="chip">🅰️ ${assists.length} assist(s)</span>` : ''}<span class="chip">${e.starts}× basis · ${e.subIns}× in</span>${pos ? html`<span class="chip">${pos}</span>` : ''}${foot ? html`<span class="chip">Voorkeursbeen: ${foot}</span>` : ''}${cs.onEdge ? html`<span class="chip warn">🟨 Op scherp: ${cs.yellows} gele kaarten</span>` : cs.yellows ? html`<span class="chip">🟨 ${cs.yellows} · schorsing bij de ${cs.next}e</span>` : ''}</div></div></section>
-    ${tabNav}${tab === 'archief' ? careerArchive(ctx, car, e.name) : html`${section('Seizoen', html`<div class="kpis">
+    ${tabNav}${tab === 'archief' ? careerArchive(ctx, car, e.name, team, e.goals) : html`${section('Seizoen', html`<div class="kpis">
       ${tile(played, 'wedstrijden', `${e.starts} basis · ${e.subIns} ingevallen${played > e.apps.length ? ` · ${played - e.apps.length} alleen uit verslag` : ''}`)}
       ${tile(e.goals.length, 'doelpunten', e.goals.length ? e.goals.map(minuteText).join(' ') : 'uit verslagen')}
       ${tile(assists.length, 'assists', 'zelf bijgehouden')}
@@ -206,25 +206,35 @@ export function playerPage(ctx, team, rawName, params) {
 }
 
 /** Archief in het spelersprofiel: loopbaan per seizoen (Sportlink + VoetbalNederland) en doelpunten per tegenstander. */
-function careerArchive(ctx, r, name) {
+function careerArchive(ctx, r, name, team, seasonGoals = []) {
   const entry = ctx.career.players[name];
   const cols = seasonOrder(Object.keys(r.seasons));
   const label = (s) => `${s.slice(0, 4)}/${s.slice(7)}`;
   const v = (n) => (n == null ? html`<span title="onbekend">?</span>` : n);
   const plus = (b) => (b ? '+' : '');
   const tot = (exact, low, min) => (exact != null ? `${exact}${plus(min)}` : `${low}+`);
+  // Gescoord tegen: VoetbalNederland (hele loopbaan); zonder profiel alleen dit seizoen uit de verslagen.
+  const fromApp = () => {
+    const m = new Map();
+    for (const g of seasonGoals) {
+      const x = ctx.matches.find((y) => y.id === g.matchId); if (!x) continue;
+      const club = ctx.tm.get(x.home === team ? x.away : x.home).name;
+      m.set(club, (m.get(club) || 0) + 1);
+    }
+    return [...m].map(([club, goals]) => ({ club, goals }));
+  };
   const by = entry.goalsBy;
-  const byRows = (by?.rows || []).slice().sort((a, b) => b.goals - a.goals || a.club.localeCompare(b.club, 'nl'));
+  const byRows = (by?.rows || fromApp()).slice().sort((a, b) => b.goals - a.goals || a.club.localeCompare(b.club, 'nl'));
   return html`${section('Loopbaan bij HHC \'09', html`<div class="tw"><table class="sortable"><thead><tr><th>Seizoen</th><th data-type="num">Wedstrijden</th><th data-type="num">Doelpunten</th><th data-type="num">Geel</th><th data-type="num">Rood</th></tr></thead><tbody>
       <tr><th scope="row">${label(ctx.meta.season)} <small>(nu)</small></th><td data-v="${r.season}">${r.season}${plus(r.min)}</td><td data-v="${r.goalsSeason}">${r.goalsSeason}${plus(r.goalsMin)}</td><td data-v="${r.yellowSeason}">${r.yellowSeason}${plus(r.cardsMin)}</td><td data-v="${r.redSeason}">${r.redSeason}${plus(r.cardsMin)}</td></tr>
       ${cols.map((c) => { const x = r.seasons[c] || {}; return html`<tr><th scope="row">${label(c)}</th><td data-v="${x.games ?? -1}">${v(x.games)}</td><td data-v="${x.goals ?? -1}">${v(x.goals)}</td><td data-v="${x.yellow ?? -1}">${v(x.yellow)}</td><td data-v="${x.red ?? -1}">${v(x.red)}</td></tr>`; })}
     </tbody><tfoot><tr><th scope="row">Totaal</th><td>${tot(r.total, r.totalLow, r.min)}</td><td>${tot(r.goalsTotal, r.goalsLow, r.goalsMin)}</td><td>${tot(r.yellowTotal, r.yellowLow, r.cardsMin)}</td><td>${tot(r.redTotal, r.redLow, r.cardsMin)}</td></tr></tfoot></table></div>
     <p><a href="#/aantalwedstrijden/speler/${encodeURIComponent(name)}">Bekijk in de Hall of Fame →</a></p>`,
-    `Dit seizoen uit de app (competitie: opstellingen en verslagen)${r.cupGames ? ` plus ${r.cupGames} bekerwedstrijd(en) uit Sportlink` : ''}. Eerdere seizoenen: wedstrijden met speeltijd en kaarten uit Sportlink (competitie, beker en nacompetitie; vanaf 2010/11), doelpunten uit het spelersprofiel op VoetbalNederland. ? = onbekend, + = minstens.`)}
+    `Dit seizoen uit de app (competitie: opstellingen en verslagen)${r.cupGames ? ` plus ${r.cupGames} bekerwedstrijd(en) uit Sportlink` : ''}. Eerdere seizoenen: wedstrijden met speeltijd en kaarten uit Sportlink (competitie, beker en nacompetitie; vanaf 2010/11), doelpunten uit het spelersprofiel op VoetbalNederland, anders Sportlink (onvolledig). ? = onbekend, + = minstens.`)}
     ${section('Gescoord tegen', byRows.length ? html`<div class="tw"><table class="sortable"><thead><tr><th>Tegenstander</th><th data-type="num" aria-sort="descending">Doelpunten</th></tr></thead><tbody>
       ${byRows.map((x) => html`<tr><td>${x.club}</td><td data-v="${x.goals}">${x.goals}</td></tr>`)}
     </tbody><tfoot><tr><th scope="row">Totaal</th><td>${byRows.reduce((a, x) => a + x.goals, 0)}</td></tr></tfoot></table></div>` : empty('Nog niet bekend tegen wie hij scoorde.', { icon: '⚽' }),
-    by ? `${by.source} (${fmtDate(by.asOf)}). ${by.note}` : 'Komt uit het spelersprofiel op VoetbalNederland.')}`;
+    by ? `${by.source} (${fmtDate(by.asOf)}). ${by.note}` : `Alleen dit seizoen (${ctx.meta.season}), uit de verslagen in de app. Eerdere seizoenen per tegenstander zijn niet bekend.`)}`;
 }
 
 /** Rugnummers die door meer dan één speler zijn gedragen, en afgeleide namen bij afgeschermde nummers. */

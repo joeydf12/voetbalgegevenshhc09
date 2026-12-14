@@ -70,9 +70,7 @@ De app toont dit zodra het is ingevuld. Doorgeven mag ook in de Claude-app ("de 
 
 ## Aantal wedstrijden (voor /aantalwedstrijden)
 
-**M3. Pasfoto's voor de Hall of Fame.** Stuur per speler een pasfoto (vierkant, liefst 300×300 of groter). Ik zet ze in `assets/spelers/` en koppel ze in `data/career.json`. Zonder foto staan de initialen.
-
-**M1. Doelpunten in eerdere seizoenen.** Wedstrijden en kaarten staan er voor iedereen vanaf 2010/11 (Sportlink). Doelpunten heb ik alleen van wie je het VoetbalNederland-profiel stuurde: Rik van de Wiel, Timo Willemsen, Jeffrey Fitters, Steijn en Tom van der Linden, Rico Vaesen, Sjoerd Bruinsma, Tim de Fijter, Bram Vermeulen, Koen Blikman en Duncan van Drunen. Stuur de profielen van de anderen nog (vooral de huidige selectie), dan vul ik hun doelpunten en "gescoord tegen" aan.
+**M3. Pasfoto's voor de Hall of Fame.** Stuur per speler een pasfoto (vierkant, liefst 300×300 of groter). Ik zet ze in `assets/spelers/` en koppel ze in `data/career.json`. Zonder foto staan de initialen. (Gebruiker stuurt ze.)
 
 ## Verwerkt op 28 november (ter info)
 

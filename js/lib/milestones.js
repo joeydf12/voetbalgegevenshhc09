@@ -36,9 +36,9 @@ export function knownSum(entry, key) {
 }
 
 /** Kaarten: dit seizoen (zelfde telling als de app: 2x geel in één wedstrijd = rood), eerder en totaal. */
-function cardsOf(e, apps) {
-  const yellowSeason = apps.filter((a) => a.yellow === 1).length;
-  const redSeason = apps.filter((a) => a.red).length;
+function cardsOf(e, apps, cup) {
+  const yellowSeason = apps.filter((a) => a.yellow === 1).length + (cup?.yellow ?? 0);
+  const redSeason = apps.filter((a) => a.red).length + (cup?.red ?? 0);
   const yellowBefore = sumOf(e, 'yellow'); const redBefore = sumOf(e, 'red');
   return {
     yellowSeason, redSeason, yellowBefore, redBefore,
@@ -84,7 +84,10 @@ export function careerRows({ career, players, playerIdx, matches, reports, lineu
     const p = r.archive ? null : [...playerIdx.values()].find((x) => x.team === team && norm(x.name) === norm(r.name));
     const apps = (p?.apps || []).filter((a) => !a.date || a.date >= since);
     const goals = (p?.goals || []).filter((g) => !g.date || g.date >= since);
-    const season = p ? playedCount({ ...p, apps, goals }) : 0;
+    // Beker dit seizoen (Sportlink; de app kent alleen competitie).
+    const cup = career?.cup?.players?.[r.name] ?? null;
+    const cupGames = cup?.games ?? 0;
+    const season = (p ? playedCount({ ...p, apps, goals }) : 0) + cupGames;
     const e = base[r.name];
     const before = sumOf(e, 'games');
     const goalsBefore = sumOf(e, 'goals');
@@ -95,10 +98,10 @@ export function careerRows({ career, players, playerIdx, matches, reports, lineu
       photo: e?.photo ?? null, seasons: structuredClone(e?.seasons || {}),
       name: r.name, nr: r.nr ?? null, before, season,
       // Huidige selectie = speelde dit seizoen (basis of ingevallen); de rest staat in het archief.
-      current: !r.archive && season > 0, inRoster: !r.archive,
+      current: season > 0, inRoster: !r.archive,
       starts: apps.filter((a) => a.role === 'basis').length, subIns: apps.filter((a) => a.role !== 'basis').length,
       min: p ? playedIsMinimum(p) : false, total, next, toGo,
-      ...cardsOf(e, apps), cardsMin,
+      ...cardsOf(e, apps, cup), cardsMin, cupGames,
       goalsSeason: goals.length, goalsMin, goalsBefore, goalsTotal: goalsBefore == null ? null : goalsBefore + goals.length,
       totalLow: knownSum(e, 'games') + season, goalsLow: knownSum(e, 'goals') + goals.length,
       reachMatch: toGo != null && toGo <= upcoming.length ? upcoming[toGo - 1] : null,

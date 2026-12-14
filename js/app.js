@@ -53,7 +53,7 @@ function route() {
       case 'aantalwedstrijden': return seg[1] === 'seizoenen' ? seasonsPage(ctx, params) : seg[1] === 'speler' ? hofPlayerPage(ctx, decodeURIComponent(seg.slice(2).join('/'))) : gamesPage(ctx, params);
       case 'ploegen': return P.teams(ctx);
       case 'team': return P.team(ctx, seg[1], params);
-      case 'speler': return playerPage(ctx, seg[1], seg.slice(2).join('/'));
+      case 'speler': return playerPage(ctx, seg[1], seg.slice(2).join('/'), params);
       case 'match': return P.match(ctx, seg[1]);
       case 'verslagen': return P.reports(ctx);
       case 'selectie': return importView(ctx);

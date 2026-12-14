@@ -1,29 +1,132 @@
 {
   "team": "hhc09",
   "seasonStart": "2026-08-01",
-  "note": "Eerdere seizoenen per speler (seasons) uit Sportlink (HHC'09 1): wedstrijden met speeltijd (competitie + beker + nacompetitie), gele en rode kaarten. Oud-spelers hebben archive: true (alleen in het archief van de Hall of Fame). Doelpunten houdt Sportlink niet bij: onbekend, volgen later van de gebruiker (2020/21 competitie was 0-9, dus 0 voor wie geen beker speelde). 2021/22 en 2022/23: geen eerste elftal (niet opgenomen). 2018/19: mogelijk één regel niet in beeld (tussen Pim Kivits en Bram Vermeulen), daarom onbekend voor wie er niet op staat. Oud-spelers: 2023/24 t/m 2025/26 nog onbekend. 'eerder' = vóór 2010/11, volgt nog. Dit seizoen telt de app zelf uit de opstellingen.",
+  "note": "Eerdere seizoenen per speler (seasons) uit Sportlink (HHC'09 1, 2010/11 t/m 2025/26; vóór 2010/11 geen gegevens; 2021/22 en 2022/23 geen eerste elftal): wedstrijden met speeltijd (competitie + beker + nacompetitie), gele en rode kaarten. Staf zonder speeltijd telt niet mee. Oud-spelers hebben archive: true. Doelpunten houdt Sportlink niet bij: uit het spelersprofiel op VoetbalNederland (competitie + beker, geen oefen; seizoen niet vermeld = 0), anders onbekend. goalsBy = competitiedoelpunten per tegenstander (VoetbalNederland, hele loopbaan). cup = bekerwedstrijden van dit seizoen (Sportlink), want de app kent alleen competitie. Dit seizoen telt de app verder zelf uit de opstellingen.",
+  "cup": {
+    "season": "2026/2027",
+    "source": "Sportlink",
+    "asOf": "2026-12-14",
+    "note": "Bekerwedstrijden dit seizoen met speeltijd en kaarten (de app kent alleen competitie).",
+    "players": {
+      "Tom van der Linden": {
+        "games": 3,
+        "yellow": 0,
+        "red": 0
+      },
+      "Tim de Fijter": {
+        "games": 3,
+        "yellow": 0,
+        "red": 0
+      },
+      "Steijn van der Linden": {
+        "games": 3,
+        "yellow": 1,
+        "red": 0
+      },
+      "Rik van de Wiel": {
+        "games": 3,
+        "yellow": 1,
+        "red": 0
+      },
+      "Mees de Fijter": {
+        "games": 3,
+        "yellow": 0,
+        "red": 0
+      },
+      "Joey de Fijter": {
+        "games": 3,
+        "yellow": 0,
+        "red": 0
+      },
+      "Jan Hooijmans": {
+        "games": 3,
+        "yellow": 1,
+        "red": 0
+      },
+      "Timo Willemsen": {
+        "games": 2,
+        "yellow": 0,
+        "red": 0
+      },
+      "Thomas Schalk": {
+        "games": 2,
+        "yellow": 0,
+        "red": 0
+      },
+      "Sjoerd Bruinsma": {
+        "games": 2,
+        "yellow": 2,
+        "red": 0
+      },
+      "Rico Vaesen": {
+        "games": 2,
+        "yellow": 0,
+        "red": 0
+      },
+      "Jeffrey van der Loo": {
+        "games": 2,
+        "yellow": 1,
+        "red": 0
+      },
+      "Jeffrey Fitters": {
+        "games": 2,
+        "yellow": 0,
+        "red": 0
+      },
+      "Tom de Ruiter": {
+        "games": 1,
+        "yellow": 0,
+        "red": 0
+      },
+      "Samuel Sebastian Szurman": {
+        "games": 1,
+        "yellow": 0,
+        "red": 0
+      },
+      "Patryk Gomulski": {
+        "games": 1,
+        "yellow": 0,
+        "red": 0
+      },
+      "Maurice Klop": {
+        "games": 1,
+        "yellow": 0,
+        "red": 0
+      },
+      "Koen Blikman": {
+        "games": 1,
+        "yellow": 0,
+        "red": 0
+      },
+      "Jarno Kuijpers": {
+        "games": 1,
+        "yellow": 0,
+        "red": 0
+      }
+    }
+  },
   "players": {
     "Abdullah Demirci": {
       "archive": true,
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -38,10 +141,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -90,12 +193,96 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
+        }
+      }
+    },
+    "Abdulrezzak Halo Ajouri": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 1,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       }
     },
@@ -104,22 +291,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -186,12 +373,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -200,22 +381,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -282,12 +463,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -296,22 +471,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -326,10 +501,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -378,12 +553,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -392,22 +561,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -474,12 +643,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -488,22 +651,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -518,10 +681,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -570,12 +733,96 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
+        }
+      }
+    },
+    "Armagan Aktas": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 1,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       }
     },
@@ -584,22 +831,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -666,12 +913,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -680,22 +921,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 2,
@@ -762,12 +1003,6 @@
           "goals": null,
           "yellow": 1,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -776,22 +1011,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 1,
@@ -806,10 +1041,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 6,
@@ -858,12 +1093,6 @@
           "goals": null,
           "yellow": 1,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -872,22 +1101,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -954,12 +1183,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -968,22 +1191,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -998,10 +1221,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 3,
@@ -1050,12 +1273,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -1064,19 +1281,19 @@
       "seasons": {
         "2025/2026": {
           "games": 16,
-          "goals": null,
+          "goals": 1,
           "yellow": 2,
           "red": 0
         },
         "2024/2025": {
           "games": 19,
-          "goals": null,
+          "goals": 1,
           "yellow": 2,
           "red": 0
         },
         "2023/2024": {
           "games": 18,
-          "goals": null,
+          "goals": 0,
           "yellow": 2,
           "red": 0
         },
@@ -1088,49 +1305,49 @@
         },
         "2019/2020": {
           "games": 10,
-          "goals": null,
+          "goals": 1,
           "yellow": 1,
           "red": 0
         },
         "2018/2019": {
           "games": 14,
-          "goals": null,
+          "goals": 1,
           "yellow": 0,
           "red": 0
         },
         "2017/2018": {
           "games": 16,
-          "goals": null,
+          "goals": 1,
           "yellow": 3,
           "red": 0
         },
         "2016/2017": {
           "games": 10,
-          "goals": null,
+          "goals": 0,
           "yellow": 0,
           "red": 0
         },
         "2015/2016": {
           "games": 10,
-          "goals": null,
+          "goals": 0,
           "yellow": 0,
           "red": 0
         },
         "2014/2015": {
           "games": 2,
-          "goals": null,
+          "goals": 0,
           "yellow": 0,
           "red": 0
         },
         "2013/2014": {
           "games": 3,
-          "goals": null,
+          "goals": 0,
           "yellow": 0,
           "red": 0
         },
         "2012/2013": {
           "games": 1,
-          "goals": null,
+          "goals": 0,
           "yellow": 0,
           "red": 0
         },
@@ -1142,16 +1359,37 @@
         },
         "2010/2011": {
           "games": 2,
-          "goals": null,
+          "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
+      },
+      "goalsBy": {
+        "source": "VoetbalNederland",
+        "asOf": "2026-12-14",
+        "note": "Competitiedoelpunten in de hele loopbaan, ook dit seizoen.",
+        "rows": [
+          {
+            "club": "Oisterwijk",
+            "goals": 1
+          },
+          {
+            "club": "RKVSC",
+            "goals": 1
+          },
+          {
+            "club": "Drunen FC",
+            "goals": 1
+          },
+          {
+            "club": "OSC 45",
+            "goals": 1
+          },
+          {
+            "club": "TSV Gudok",
+            "goals": 1
+          }
+        ]
       }
     },
     "Burak Ozkan": {
@@ -1159,22 +1397,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
+          "games": 4,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
+          "games": 1,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 3,
@@ -1241,12 +1479,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -1255,22 +1487,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -1337,12 +1569,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -1351,22 +1577,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -1381,10 +1607,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -1433,12 +1659,6 @@
           "goals": null,
           "yellow": 2,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -1528,12 +1748,6 @@
           "goals": null,
           "yellow": 5,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -1542,22 +1756,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -1624,12 +1838,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -1650,7 +1858,7 @@
         },
         "2023/2024": {
           "games": 8,
-          "goals": null,
+          "goals": 0,
           "yellow": 0,
           "red": 0
         },
@@ -1667,10 +1875,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -1719,13 +1927,22 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
+      },
+      "goalsBy": {
+        "source": "VoetbalNederland",
+        "asOf": "2026-12-14",
+        "note": "Competitiedoelpunten in de hele loopbaan, ook dit seizoen.",
+        "rows": [
+          {
+            "club": "Riel",
+            "goals": 1
+          },
+          {
+            "club": "SAB",
+            "goals": 1
+          }
+        ]
       }
     },
     "Eric Willemse": {
@@ -1733,22 +1950,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -1763,10 +1980,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -1815,12 +2032,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -1829,22 +2040,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
+          "games": 1,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -1859,10 +2070,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -1911,12 +2122,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -1925,22 +2130,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 3,
@@ -1955,10 +2160,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -2007,12 +2212,6 @@
           "goals": null,
           "yellow": 1,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -2021,22 +2220,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -2051,10 +2250,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -2103,12 +2302,6 @@
           "goals": null,
           "yellow": 3,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -2117,22 +2310,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
+          "games": 1,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -2199,12 +2392,6 @@
           "goals": null,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -2213,22 +2400,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -2243,10 +2430,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -2295,12 +2482,6 @@
           "goals": null,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -2309,22 +2490,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
+          "games": 2,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 1,
+          "red": 0
         },
         "2020/2021": {
           "games": 2,
@@ -2339,10 +2520,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -2391,12 +2572,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -2405,22 +2580,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -2487,12 +2662,6 @@
           "goals": null,
           "yellow": 2,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -2530,10 +2699,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -2582,12 +2751,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -2596,22 +2759,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -2626,10 +2789,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -2678,12 +2841,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -2721,10 +2878,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -2773,12 +2930,96 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        }
+      }
+    },
+    "Jayden Biljouw": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
-        "eerder": {
-          "games": null,
+        "2024/2025": {
+          "games": 1,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       }
     },
@@ -2787,13 +3028,13 @@
       "seasons": {
         "2025/2026": {
           "games": 9,
-          "goals": null,
+          "goals": 2,
           "yellow": 1,
           "red": 0
         },
         "2024/2025": {
           "games": 9,
-          "goals": null,
+          "goals": 0,
           "yellow": 0,
           "red": 0
         },
@@ -2805,76 +3046,133 @@
         },
         "2020/2021": {
           "games": 2,
-          "goals": null,
+          "goals": 0,
           "yellow": 0,
           "red": 0
         },
         "2019/2020": {
           "games": 12,
-          "goals": null,
+          "goals": 1,
           "yellow": 0,
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 14,
-          "goals": null,
+          "goals": 0,
           "yellow": 2,
           "red": 0
         },
         "2016/2017": {
           "games": 22,
-          "goals": null,
+          "goals": 1,
           "yellow": 2,
           "red": 1
         },
         "2015/2016": {
           "games": 17,
-          "goals": null,
+          "goals": 2,
           "yellow": 1,
           "red": 0
         },
         "2014/2015": {
           "games": 26,
-          "goals": null,
+          "goals": 4,
           "yellow": 4,
           "red": 0
         },
         "2013/2014": {
           "games": 22,
-          "goals": null,
+          "goals": 1,
           "yellow": 5,
           "red": 0
         },
         "2012/2013": {
           "games": 24,
-          "goals": null,
+          "goals": 3,
           "yellow": 1,
           "red": 0
         },
         "2011/2012": {
           "games": 5,
-          "goals": null,
+          "goals": 1,
           "yellow": 2,
           "red": 0
         },
         "2010/2011": {
           "games": 6,
-          "goals": null,
+          "goals": 2,
           "yellow": 1,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
+      },
+      "goalsBy": {
+        "source": "VoetbalNederland",
+        "asOf": "2026-12-14",
+        "note": "Competitiedoelpunten in de hele loopbaan, ook dit seizoen.",
+        "rows": [
+          {
+            "club": "RKTVC",
+            "goals": 3
+          },
+          {
+            "club": "Were Di",
+            "goals": 2
+          },
+          {
+            "club": "Buren",
+            "goals": 1
+          },
+          {
+            "club": "Nieuwkuijk",
+            "goals": 1
+          },
+          {
+            "club": "Riel",
+            "goals": 1
+          },
+          {
+            "club": "Jan van Arckel",
+            "goals": 1
+          },
+          {
+            "club": "Boxtel",
+            "goals": 1
+          },
+          {
+            "club": "Elshout SC",
+            "goals": 1
+          },
+          {
+            "club": "Engelen FC",
+            "goals": 1
+          },
+          {
+            "club": "WSJ",
+            "goals": 1
+          },
+          {
+            "club": "TGG",
+            "goals": 1
+          },
+          {
+            "club": "Raptim G",
+            "goals": 1
+          },
+          {
+            "club": "Beesd",
+            "goals": 1
+          },
+          {
+            "club": "Alem",
+            "goals": 1
+          }
+        ]
       }
     },
     "Jeffrey Smits": {
@@ -2882,22 +3180,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -2964,12 +3262,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -3007,10 +3299,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -3059,12 +3351,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -3073,22 +3359,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 1,
@@ -3155,12 +3441,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -3169,22 +3449,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -3199,10 +3479,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -3251,12 +3531,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -3294,10 +3568,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -3346,12 +3620,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -3360,22 +3628,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -3390,10 +3658,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 1,
@@ -3442,12 +3710,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -3456,22 +3718,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -3486,10 +3748,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -3538,12 +3800,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -3552,22 +3808,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 3,
@@ -3582,10 +3838,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -3634,12 +3890,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -3648,22 +3898,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -3730,36 +3980,30 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
-    "Karlo Eijkemans": {
+    "Joshua Schoemans": {
       "archive": true,
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
+          "games": 8,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
+          "games": 6,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -3774,10 +4018,100 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        }
+      }
+    },
+    "Karlo Eijkemans": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -3826,12 +4160,6 @@
           "goals": null,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -3840,19 +4168,19 @@
       "seasons": {
         "2025/2026": {
           "games": 18,
-          "goals": null,
+          "goals": 3,
           "yellow": 0,
           "red": 0
         },
         "2024/2025": {
           "games": 7,
-          "goals": null,
+          "goals": 1,
           "yellow": 0,
           "red": 0
         },
         "2023/2024": {
           "games": 13,
-          "goals": null,
+          "goals": 0,
           "yellow": 0,
           "red": 0
         },
@@ -3869,10 +4197,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -3921,13 +4249,26 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
+      },
+      "goalsBy": {
+        "source": "VoetbalNederland",
+        "asOf": "2026-12-14",
+        "note": "Competitiedoelpunten in de hele loopbaan, ook dit seizoen.",
+        "rows": [
+          {
+            "club": "Buren",
+            "goals": 2
+          },
+          {
+            "club": "Ophemert",
+            "goals": 1
+          },
+          {
+            "club": "MEC 07",
+            "goals": 1
+          }
+        ]
       }
     },
     "Koen Kops": {
@@ -4016,36 +4357,30 @@
           "goals": null,
           "yellow": 2,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
-    "Luuk Kops": {
+    "Kyan Klerkx": {
       "archive": true,
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
+          "games": 3,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -4060,10 +4395,100 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        }
+      }
+    },
+    "Luuk Kops": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -4112,12 +4537,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -4126,22 +4545,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
+          "games": 10,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
+          "games": 22,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 3,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 4,
@@ -4156,10 +4575,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -4208,12 +4627,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -4222,22 +4635,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -4252,10 +4665,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -4304,12 +4717,6 @@
           "goals": null,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -4318,22 +4725,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -4348,10 +4755,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -4400,12 +4807,6 @@
           "goals": null,
           "yellow": 1,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -4414,22 +4815,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -4444,10 +4845,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -4496,12 +4897,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -4510,22 +4905,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -4540,10 +4935,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -4592,12 +4987,6 @@
           "goals": null,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -4635,10 +5024,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -4687,12 +5076,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -4730,10 +5113,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -4782,12 +5165,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -4796,22 +5173,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -4826,10 +5203,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -4878,12 +5255,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -4892,22 +5263,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -4974,12 +5345,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -4988,22 +5353,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -5018,10 +5383,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 1,
@@ -5070,12 +5435,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -5084,22 +5443,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -5114,10 +5473,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -5166,12 +5525,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -5180,22 +5533,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -5262,12 +5615,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -5276,22 +5623,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -5358,12 +5705,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -5372,22 +5713,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 4,
@@ -5402,10 +5743,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -5454,12 +5795,186 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        }
+      }
+    },
+    "Noah Kokje": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
-        "eerder": {
-          "games": null,
+        "2024/2025": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 12,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        }
+      }
+    },
+    "Noel Burgos Espino": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       }
     },
@@ -5468,22 +5983,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -5498,10 +6013,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -5550,12 +6065,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -5564,22 +6073,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -5594,10 +6103,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -5646,12 +6155,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -5660,22 +6163,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -5690,10 +6193,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 1,
@@ -5742,12 +6245,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -5756,22 +6253,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -5786,10 +6283,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 1,
@@ -5838,12 +6335,6 @@
           "goals": null,
           "yellow": 1,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -5881,10 +6372,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -5933,12 +6424,96 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
+        }
+      }
+    },
+    "Pieter van der Poel": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 11,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       }
     },
@@ -5947,22 +6522,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
+          "games": 4,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 2,
+          "red": 0
         },
         "2020/2021": {
           "games": 3,
@@ -6029,12 +6604,6 @@
           "goals": null,
           "yellow": 1,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -6043,22 +6612,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 2,
@@ -6073,10 +6642,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -6125,12 +6694,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -6139,22 +6702,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -6169,10 +6732,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -6221,12 +6784,96 @@
           "goals": null,
           "yellow": 0,
           "red": 0
+        }
+      }
+    },
+    "Renzo Teijgeler": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
-        "eerder": {
-          "games": null,
+        "2024/2025": {
+          "games": 4,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       }
     },
@@ -6235,22 +6882,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
+          "games": 8,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 1,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
+          "games": 22,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 1,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
+          "games": 20,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -6317,12 +6964,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -6331,26 +6972,26 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 11,
+          "goals": 4,
+          "yellow": 1,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 19,
+          "goals": 3,
+          "yellow": 5,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 21,
+          "goals": 6,
+          "yellow": 1,
+          "red": 0
         },
         "2020/2021": {
           "games": 1,
-          "goals": null,
+          "goals": 0,
           "yellow": 0,
           "red": 0
         },
@@ -6361,10 +7002,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -6413,13 +7054,42 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
+      },
+      "goalsBy": {
+        "source": "VoetbalNederland",
+        "asOf": "2026-12-14",
+        "note": "Competitiedoelpunten in de hele loopbaan, ook dit seizoen.",
+        "rows": [
+          {
+            "club": "Ophemert",
+            "goals": 3
+          },
+          {
+            "club": "MEC 07",
+            "goals": 3
+          },
+          {
+            "club": "Buren",
+            "goals": 2
+          },
+          {
+            "club": "SCZ",
+            "goals": 1
+          },
+          {
+            "club": "Drunen FC",
+            "goals": 1
+          },
+          {
+            "club": "Kismet",
+            "goals": 1
+          },
+          {
+            "club": "Raptim G",
+            "goals": 1
+          }
+        ]
       }
     },
     "Rik van de Wiel": {
@@ -6427,7 +7097,7 @@
       "seasons": {
         "2025/2026": {
           "games": 15,
-          "goals": null,
+          "goals": 16,
           "yellow": 4,
           "red": 0
         },
@@ -6439,7 +7109,7 @@
         },
         "2023/2024": {
           "games": 2,
-          "goals": null,
+          "goals": 2,
           "yellow": 0,
           "red": 0
         },
@@ -6451,43 +7121,43 @@
         },
         "2019/2020": {
           "games": 15,
-          "goals": null,
+          "goals": 0,
           "yellow": 5,
           "red": 1
         },
         "2018/2019": {
           "games": 28,
-          "goals": null,
+          "goals": 4,
           "yellow": 2,
           "red": 0
         },
         "2017/2018": {
           "games": 22,
-          "goals": null,
+          "goals": 0,
           "yellow": 6,
           "red": 0
         },
         "2016/2017": {
           "games": 22,
-          "goals": null,
+          "goals": 4,
           "yellow": 6,
           "red": 0
         },
         "2015/2016": {
           "games": 10,
-          "goals": null,
+          "goals": 2,
           "yellow": 3,
           "red": 0
         },
         "2014/2015": {
           "games": 22,
-          "goals": null,
+          "goals": 2,
           "yellow": 4,
           "red": 0
         },
         "2013/2014": {
           "games": 13,
-          "goals": null,
+          "goals": 1,
           "yellow": 2,
           "red": 0
         },
@@ -6508,13 +7178,94 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
+      },
+      "goalsBy": {
+        "source": "VoetbalNederland",
+        "asOf": "2026-12-14",
+        "note": "Competitiedoelpunten in de hele loopbaan, ook dit seizoen.",
+        "rows": [
+          {
+            "club": "Wadenoijen",
+            "goals": 9
+          },
+          {
+            "club": "SAB",
+            "goals": 4
+          },
+          {
+            "club": "GESTA",
+            "goals": 3
+          },
+          {
+            "club": "Buren",
+            "goals": 3
+          },
+          {
+            "club": "Elshout SC",
+            "goals": 3
+          },
+          {
+            "club": "Kismet",
+            "goals": 2
+          },
+          {
+            "club": "Audacia",
+            "goals": 2
+          },
+          {
+            "club": "Ophemert",
+            "goals": 1
+          },
+          {
+            "club": "HRC 14",
+            "goals": 1
+          },
+          {
+            "club": "Raamsdonk",
+            "goals": 1
+          },
+          {
+            "club": "Raptim G",
+            "goals": 1
+          },
+          {
+            "club": "Be Ready",
+            "goals": 1
+          },
+          {
+            "club": "Beesd",
+            "goals": 1
+          },
+          {
+            "club": "Engelen FC",
+            "goals": 1
+          },
+          {
+            "club": "VCW",
+            "goals": 1
+          },
+          {
+            "club": "SVSOS",
+            "goals": 1
+          },
+          {
+            "club": "SCR",
+            "goals": 1
+          },
+          {
+            "club": "Oisterwijk",
+            "goals": 1
+          },
+          {
+            "club": "Teisterbanders",
+            "goals": 1
+          },
+          {
+            "club": "Dussense Boys",
+            "goals": 1
+          }
+        ]
       }
     },
     "River Dekker": {
@@ -6522,22 +7273,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
+          "games": 6,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 1
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 4,
@@ -6552,10 +7303,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 2,
@@ -6604,12 +7355,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -6618,22 +7363,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -6648,10 +7393,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -6700,12 +7445,6 @@
           "goals": null,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -6714,22 +7453,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -6744,10 +7483,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -6796,12 +7535,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -6810,22 +7543,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -6840,10 +7573,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -6892,12 +7625,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -6906,22 +7633,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -6936,10 +7663,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -6988,12 +7715,6 @@
           "goals": null,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -7002,22 +7723,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -7084,12 +7805,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -7127,10 +7842,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -7179,12 +7894,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -7193,22 +7902,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
+          "games": 5,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 1,
+          "red": 0
         },
         "2020/2021": {
           "games": 2,
@@ -7223,10 +7932,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -7275,12 +7984,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -7289,22 +7992,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -7319,10 +8022,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -7371,12 +8074,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -7385,22 +8082,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
+          "games": 1,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
+          "games": 1,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -7467,12 +8164,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -7481,22 +8172,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -7563,12 +8254,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -7577,22 +8262,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -7659,12 +8344,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -7673,7 +8352,7 @@
       "seasons": {
         "2025/2026": {
           "games": 10,
-          "goals": null,
+          "goals": 4,
           "yellow": 0,
           "red": 0
         },
@@ -7702,10 +8381,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -7727,7 +8406,7 @@
         },
         "2014/2015": {
           "games": 21,
-          "goals": null,
+          "goals": 5,
           "yellow": 4,
           "red": 0
         },
@@ -7754,13 +8433,62 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
+      },
+      "goalsBy": {
+        "source": "VoetbalNederland",
+        "asOf": "2026-12-14",
+        "note": "Competitiedoelpunten in de hele loopbaan, ook dit seizoen; inclusief 4 doelpunten voor RKDSV (2011/12 en 2012/13).",
+        "rows": [
+          {
+            "club": "Engelen FC",
+            "goals": 2
+          },
+          {
+            "club": "Steensel",
+            "goals": 2
+          },
+          {
+            "club": "Alem",
+            "goals": 2
+          },
+          {
+            "club": "HRC 14",
+            "goals": 1
+          },
+          {
+            "club": "Rhelico",
+            "goals": 1
+          },
+          {
+            "club": "SCZ",
+            "goals": 1
+          },
+          {
+            "club": "RKVSC",
+            "goals": 1
+          },
+          {
+            "club": "HZ 75",
+            "goals": 1
+          },
+          {
+            "club": "Teisterbanders",
+            "goals": 1
+          },
+          {
+            "club": "BES",
+            "goals": 1
+          },
+          {
+            "club": "DOSKO 32",
+            "goals": 1
+          },
+          {
+            "club": "SVG",
+            "goals": 1
+          }
+        ]
       }
     },
     "Stef Schraven": {
@@ -7768,22 +8496,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
+          "games": 5,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 4,
@@ -7850,12 +8578,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -7864,22 +8586,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -7894,10 +8616,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -7946,12 +8668,6 @@
           "goals": null,
           "yellow": 2,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -7960,19 +8676,19 @@
       "seasons": {
         "2025/2026": {
           "games": 20,
-          "goals": null,
+          "goals": 1,
           "yellow": 4,
           "red": 0
         },
         "2024/2025": {
-          "games": 22,
-          "goals": null,
+          "games": 23,
+          "goals": 2,
           "yellow": 5,
           "red": 0
         },
         "2023/2024": {
           "games": 22,
-          "goals": null,
+          "goals": 7,
           "yellow": 2,
           "red": 0
         },
@@ -7989,10 +8705,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -8041,13 +8757,46 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
+      },
+      "goalsBy": {
+        "source": "VoetbalNederland",
+        "asOf": "2026-12-14",
+        "note": "Competitiedoelpunten in de hele loopbaan, ook dit seizoen.",
+        "rows": [
+          {
+            "club": "Wadenoijen",
+            "goals": 3
+          },
+          {
+            "club": "SVG",
+            "goals": 2
+          },
+          {
+            "club": "Ophemert",
+            "goals": 2
+          },
+          {
+            "club": "HRC 14",
+            "goals": 1
+          },
+          {
+            "club": "Dussense Boys",
+            "goals": 1
+          },
+          {
+            "club": "Chaam",
+            "goals": 1
+          },
+          {
+            "club": "Drunen FC",
+            "goals": 1
+          },
+          {
+            "club": "Teisterbanders",
+            "goals": 1
+          }
+        ]
       }
     },
     "Tarik Inan": {
@@ -8055,22 +8804,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -8085,10 +8834,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -8137,12 +8886,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -8151,22 +8894,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -8233,12 +8976,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -8247,22 +8984,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -8277,10 +9014,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -8329,12 +9066,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -8372,10 +9103,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -8424,12 +9155,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -8438,19 +9163,19 @@
       "seasons": {
         "2025/2026": {
           "games": 16,
-          "goals": null,
+          "goals": 4,
           "yellow": 2,
           "red": 0
         },
         "2024/2025": {
           "games": 25,
-          "goals": null,
+          "goals": 0,
           "yellow": 0,
           "red": 0
         },
         "2023/2024": {
           "games": 18,
-          "goals": null,
+          "goals": 1,
           "yellow": 1,
           "red": 0
         },
@@ -8467,10 +9192,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -8519,13 +9244,38 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
+      },
+      "goalsBy": {
+        "source": "VoetbalNederland",
+        "asOf": "2026-12-14",
+        "note": "Competitiedoelpunten in de hele loopbaan, ook dit seizoen.",
+        "rows": [
+          {
+            "club": "Raamsdonk",
+            "goals": 2
+          },
+          {
+            "club": "Wadenoijen",
+            "goals": 1
+          },
+          {
+            "club": "Buren",
+            "goals": 1
+          },
+          {
+            "club": "Drunen FC",
+            "goals": 1
+          },
+          {
+            "club": "Ophemert",
+            "goals": 1
+          },
+          {
+            "club": "Elshout SC",
+            "goals": 1
+          }
+        ]
       }
     },
     "Timo Willemsen": {
@@ -8533,19 +9283,19 @@
       "seasons": {
         "2025/2026": {
           "games": 18,
-          "goals": null,
+          "goals": 5,
           "yellow": 1,
           "red": 0
         },
         "2024/2025": {
           "games": 24,
-          "goals": null,
+          "goals": 3,
           "yellow": 2,
           "red": 0
         },
         "2023/2024": {
           "games": 23,
-          "goals": null,
+          "goals": 5,
           "yellow": 2,
           "red": 0
         },
@@ -8562,10 +9312,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -8614,13 +9364,66 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
+      },
+      "goalsBy": {
+        "source": "VoetbalNederland",
+        "asOf": "2026-12-14",
+        "note": "Competitiedoelpunten in de hele loopbaan, ook dit seizoen.",
+        "rows": [
+          {
+            "club": "Buren",
+            "goals": 2
+          },
+          {
+            "club": "HZ 75",
+            "goals": 2
+          },
+          {
+            "club": "Kismet",
+            "goals": 2
+          },
+          {
+            "club": "SAB",
+            "goals": 2
+          },
+          {
+            "club": "DSS 14",
+            "goals": 2
+          },
+          {
+            "club": "HRC 14",
+            "goals": 2
+          },
+          {
+            "club": "Riel",
+            "goals": 1
+          },
+          {
+            "club": "GESTA",
+            "goals": 1
+          },
+          {
+            "club": "Elshout SC",
+            "goals": 1
+          },
+          {
+            "club": "BZS",
+            "goals": 1
+          },
+          {
+            "club": "Teisterbanders",
+            "goals": 1
+          },
+          {
+            "club": "SCZ",
+            "goals": 1
+          },
+          {
+            "club": "RKKSV",
+            "goals": 1
+          }
+        ]
       }
     },
     "Tom de Ruiter": {
@@ -8657,10 +9460,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -8709,12 +9512,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -8723,19 +9520,19 @@
       "seasons": {
         "2025/2026": {
           "games": 20,
-          "goals": null,
+          "goals": 3,
           "yellow": 2,
           "red": 0
         },
         "2024/2025": {
           "games": 23,
-          "goals": null,
+          "goals": 1,
           "yellow": 1,
           "red": 0
         },
         "2023/2024": {
           "games": 22,
-          "goals": null,
+          "goals": 0,
           "yellow": 1,
           "red": 0
         },
@@ -8752,10 +9549,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -8804,13 +9601,46 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
+      },
+      "goalsBy": {
+        "source": "VoetbalNederland",
+        "asOf": "2026-12-14",
+        "note": "Competitiedoelpunten in de hele loopbaan, ook dit seizoen.",
+        "rows": [
+          {
+            "club": "Wadenoijen",
+            "goals": 1
+          },
+          {
+            "club": "Riel",
+            "goals": 1
+          },
+          {
+            "club": "Chaam",
+            "goals": 1
+          },
+          {
+            "club": "HZ 75",
+            "goals": 1
+          },
+          {
+            "club": "Ophemert",
+            "goals": 1
+          },
+          {
+            "club": "Elshout SC",
+            "goals": 1
+          },
+          {
+            "club": "Raamsdonk",
+            "goals": 1
+          },
+          {
+            "club": "Raptim G",
+            "goals": 1
+          }
+        ]
       }
     },
     "Udey Halo Ajouri": {
@@ -8847,10 +9677,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -8899,12 +9729,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -8913,22 +9737,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -8943,10 +9767,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -8995,12 +9819,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -9038,10 +9856,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -9090,36 +9908,30 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
-    "Yasin Bolat": {
+    "Wouter van der Poel": {
       "archive": true,
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
+          "games": 4,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 1,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -9134,10 +9946,100 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        }
+      }
+    },
+    "Yasin Bolat": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -9186,12 +10088,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -9200,22 +10096,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 0,
@@ -9230,10 +10126,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 0,
@@ -9282,12 +10178,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     },
@@ -9296,22 +10186,22 @@
       "before": null,
       "seasons": {
         "2025/2026": {
-          "games": null,
+          "games": 19,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 2,
+          "red": 0
         },
         "2024/2025": {
-          "games": null,
+          "games": 13,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
         },
         "2023/2024": {
-          "games": null,
+          "games": 2,
           "goals": null,
-          "yellow": null,
-          "red": null
+          "yellow": 0,
+          "red": 0
         },
         "2020/2021": {
           "games": 4,
@@ -9326,10 +10216,10 @@
           "red": 0
         },
         "2018/2019": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         },
         "2017/2018": {
           "games": 1,
@@ -9378,12 +10268,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         }
       }
     }

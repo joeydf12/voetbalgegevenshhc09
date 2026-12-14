@@ -84,3 +84,13 @@ test('Hall of Fame: huidige selectie = speelde dit seizoen, de rest (ook oud-spe
   assert.deepEqual([by.A.inRoster, by.B.inRoster, by.C.inRoster], [true, true, false]);
   assert.deepEqual([by.C.season, by.C.total, by.C.yellowTotal], [0, 20, 3]);
 });
+
+test('Hall of Fame: bekerwedstrijden dit seizoen (Sportlink) tellen mee, ook voor een oud-speler', () => {
+  const players = { t: [{ name: 'A' }] };
+  const playerIdx = new Map([['t|a', { team: 't', name: 'A', apps: [{ matchId: 'm1', date: '2026-09-01', role: 'basis', yellow: 1 }], goals: [] }]]);
+  const career = { seasonStart: '2026-08-01', cup: { season: '2026/2027', asOf: '2026-12-14', players: { A: { games: 2, yellow: 1, red: 0 }, C: { games: 1, yellow: 0, red: 0 } } }, players: {
+    A: { before: null, seasons: {} }, C: { archive: true, before: null, seasons: {} } } };
+  const by = Object.fromEntries(careerRows({ career, players, playerIdx, matches: [], today: '2026-12-14' }, 't').map((r) => [r.name, r]));
+  assert.deepEqual([by.A.season, by.A.cupGames, by.A.yellowSeason, by.A.current], [3, 2, 2, true]);
+  assert.deepEqual([by.C.season, by.C.current, by.C.inRoster], [1, true, false]);
+});

@@ -72,13 +72,7 @@ De app toont dit zodra het is ingevuld. Doorgeven mag ook in de Claude-app ("de 
 
 **M3. Pasfoto's voor de Hall of Fame.** Stuur per speler een pasfoto (vierkant, liefst 300×300 of groter). Ik zet ze in `assets/spelers/` en koppel ze in `data/career.json`. Zonder foto staan de initialen.
 
-**M1. Oudere seizoenen (Hall of Fame).** 2010/11 t/m 2025/26 staan erin (Sportlink, wedstrijden met speeltijd + kaarten; 2021/22 en 2022/23 geen eerste elftal). Oud-spelers (74) staan in het archief. Nog open:
-- **2018/19:** tussen Pim Kivits (14 met speeltijd) en Bram Vermeulen (13) kan één regel ontbreken. Stond daar iemand, en wie? Tot dan staat 2018/19 op onbekend voor wie niet op de lijst staat (o.a. Jeffrey Fitters).
-- **2023/24 t/m 2025/26 voor oud-spelers:** eerder heb ik alleen de huidige selectie ingevuld. Stuur die drie seizoenen nog een keer (hele lijst), dan vul ik de oud-spelers aan.
-- **2009/10** (en eventueel eerder): volgt nog.
-- **Doelpunten:** Sportlink houdt ze niet bij; die lever je later aan.
-
-**M2. Bekerwedstrijden 2026/27.** Beker telt mee voor de Hall of Fame, maar de app kent van dit seizoen alleen competitiewedstrijden (opstellingen). Stuur de bekerwedstrijden van dit seizoen (uitslag + opstelling of Sportlink-screenshot met speeltijd), dan tel ik ze erbij. Tot dan is dit seizoen alleen competitie.
+**M1. Doelpunten in eerdere seizoenen.** Wedstrijden en kaarten staan er voor iedereen vanaf 2010/11 (Sportlink). Doelpunten heb ik alleen van wie je het VoetbalNederland-profiel stuurde: Rik van de Wiel, Timo Willemsen, Jeffrey Fitters, Steijn en Tom van der Linden, Rico Vaesen, Sjoerd Bruinsma, Tim de Fijter, Bram Vermeulen, Koen Blikman en Duncan van Drunen. Stuur de profielen van de anderen nog (vooral de huidige selectie), dan vul ik hun doelpunten en "gescoord tegen" aan.
 
 ## Verwerkt op 28 november (ter info)
 

@@ -57,7 +57,7 @@ export function gamesPage(ctx, params) {
         <div class="big">${tot(r.total, r.totalLow)}</div><small>wedstrijden${r.total == null ? ' · voorlopig' : ''}</small>
         <p class="ss">${r.inRoster ? `${r.season}${plus(r.min)} dit seizoen` : 'oud-speler'}${r.current && r.toGo != null ? ` · nog ${r.toGo} tot ${r.next}` : ''}</p></a></li>`;
     })}</ol>` : empty(g ? 'Nog niemand in het archief.' : 'Nog niemand heeft dit seizoen gespeeld.')}
-    <p class="how">Dit seizoen = competitiewedstrijden in de basis of ingevallen (opstellingen Voetbal.nl; + = minstens). Totaal = eerdere seizoenen + dit seizoen. Mijlpalen per ${STEP}. Vroegst = als hij vanaf nu elke wedstrijd speelt. Huidige selectie = wie dit seizoen in de basis stond of inviel; de rest staat in het archief.${missing ? ` Van ${missing} speler(s) zijn nog niet alle eerdere seizoenen bekend: hun totaal is voorlopig (+ = minstens) en mijlpalen volgen zodra alles er is.` : ''}</p>
+    <p class="how">Dit seizoen = competitiewedstrijden in de basis of ingevallen (opstellingen Voetbal.nl; + = minstens) plus bekerwedstrijden met speeltijd (Sportlink${ctx.career?.cup ? `, ${fmtDate(ctx.career.cup.asOf)}` : ''}). Totaal = eerdere seizoenen + dit seizoen. Mijlpalen per ${STEP}. Vroegst = als hij vanaf nu elke wedstrijd speelt. Huidige selectie = wie dit seizoen in de basis stond of inviel; de rest staat in het archief.${missing ? ` Van ${missing} speler(s) zijn nog niet alle eerdere seizoenen bekend: hun totaal is voorlopig (+ = minstens) en mijlpalen volgen zodra alles er is.` : ''}</p>
   </div>`;
 }
 
@@ -88,7 +88,7 @@ export function seasonsPage(ctx, params) {
     ${rows.length ? html`<section class="seasons"><div class="tw"><table class="sortable"><thead><tr><th>Speler</th>
         <th data-type="num" title="${ctx.meta.season}, uit de app">${short(ctx.meta.season)}</th>${cols.map((c) => html`<th data-type="num">${short(c)}</th>`)}<th data-type="num" aria-sort="descending">Totaal</th></tr></thead>
       <tbody>${sorted.map((r) => { const [n, min] = K.now(r); const t = K.total(r); return html`<tr><th scope="row"><a href="${hofHref(r.name)}">${r.name}</a></th><td data-v="${n}">${n}${plus(min)}</td>${cols.map((c) => cell(r, c))}<td data-v="${sortVal(t, K.low(r))}"><b>${tot(t, K.low(r), min)}</b></td></tr>`; })}</tbody></table></div></section>` : empty(g ? 'Nog niemand in het archief.' : 'Nog niemand heeft dit seizoen gespeeld.')}
-    <p class="how">– = nog niet ingevuld, ? = onbekend; het totaal staat er pas als elk ingevuld seizoen bekend is. ${short(ctx.meta.season)} komt uit de app (${K.from}, alleen competitie)${anyMin ? '; + = minstens, niet alles is bekend' : ''}. {K.key === 'goals' ? '; doelpunten registreert Sportlink niet' : ''}.</p>
+    <p class="how">– = nog niet ingevuld, ? = onbekend; het totaal staat er pas als elk ingevuld seizoen bekend is. ${short(ctx.meta.season)} komt uit de app (${K.from}; beker uit Sportlink${K.key === 'goals' ? ', zonder doelpunten' : ''})${anyMin ? '; + = minstens, niet alles is bekend' : ''}. {K.key === 'goals' ? '; doelpunten registreert Sportlink niet' : ''}.</p>
   </div>`;
 }
 
@@ -127,6 +127,6 @@ export function hofPlayerPage(ctx, name) {
         <tr class="sum"><th scope="row">Totaal</th><td>${tot(r.total, r.totalLow, r.min)}</td><td>${tot(r.goalsTotal, r.goalsLow, r.goalsMin)}</td><td>${tot(r.yellowTotal, r.yellowLow, r.cardsMin)}</td><td>${tot(r.redTotal, r.redLow, r.cardsMin)}</td></tr>
       </tbody></table></div></section>
     <p class="cta">${r.inRoster ? html`<a class="gold-btn" href="${playerHref(team, r.name)}">Naar het spelersprofiel in de app →</a>` : html`<a class="gold-btn" href="#/aantalwedstrijden?g=archief">← Terug naar het archief</a>`}</p>
-    <p class="how">${long(ctx.meta.season)} komt uit de app (opstellingen en verslagen; + = minstens). Basis/ingevallen dit seizoen: ${r.starts}/${r.subIns}. Eerdere seizoenen: Sportlink (wedstrijden met speeltijd, competitie + beker; doelpunten registreert Sportlink niet).</p>
+    <p class="how">${long(ctx.meta.season)} komt uit de app (opstellingen en verslagen; + = minstens). Basis/ingevallen dit seizoen (competitie): ${r.starts}/${r.subIns}${r.cupGames ? `, plus ${r.cupGames} bekerwedstrijd(en) (Sportlink)` : ''}. Eerdere seizoenen (vanaf 2010/11): Sportlink (wedstrijden met speeltijd, competitie + beker + nacompetitie); doelpunten uit het spelersprofiel op VoetbalNederland.</p>
   </div>`;
 }

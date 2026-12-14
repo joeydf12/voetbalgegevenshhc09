@@ -131,7 +131,20 @@ export function validateData(data, { today }) {
         for (const k of ['games', 'goals', 'yellow', 'red']) if (x[k] != null && (!isInt(x[k]) || x[k] < 0)) err(`career.json: ${name}: ongeldig aantal ${k} in ${season}`);
         if (x.games === 0 && ['goals', 'yellow', 'red'].some((k) => x[k] > 0)) err(`career.json: ${name}: ${season} doelpunten of kaarten zonder wedstrijden`);
       }
+      if (v.goalsBy) {
+        const g = v.goalsBy;
+        if (!g.source || !isDate(g.asOf) || !Array.isArray(g.rows)) err(`career.json: ${name}: goalsBy hoort {source, asOf, note, rows} te zijn`);
+        else for (const r of g.rows) if (!r?.club || !isInt(r.goals) || r.goals < 1) err(`career.json: ${name}: goalsBy-regel ongeldig (${JSON.stringify(r)})`);
+      }
       if (v.seasons && Object.keys(v.seasons).length && v.before != null) err(`career.json: ${name}: vul óf before óf seasons in, niet allebei`);
+    }
+    if (c.cup) {
+      if (meta?.season && c.cup.season !== meta.season) err(`career.json: cup.season ${c.cup.season} is niet dit seizoen (${meta.season})`);
+      if (!isDate(c.cup.asOf)) err('career.json: cup.asOf ontbreekt');
+      for (const [n, x] of Object.entries(c.cup.players || {})) {
+        if (!(n in (c.players || {}))) err(`career.json: cup: ${n} staat niet bij players`);
+        for (const k of ['games', 'yellow', 'red']) if (!isInt(x?.[k]) || x[k] < 0) err(`career.json: cup: ${n}: ongeldig ${k}`);
+      }
     }
     for (const p of roster) if (!(p.name in (c.players || {}))) warn(`career.json: ${p.name} ontbreekt (voeg toe met before: null)`);
   }

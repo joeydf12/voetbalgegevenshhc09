@@ -1,7 +1,7 @@
 {
   "team": "hhc09",
   "seasonStart": "2026-08-01",
-  "note": "Eerdere seizoenen per speler (seasons): 2023/24 t/m 2025/26 uit Sportlink (HHC'09 1, wedstrijden met speeltijd, competitie + beker; doelpunten registreert Sportlink niet, dus onbekend). 'eerder' (voor 2023/24) volgt nog. Dit seizoen telt de app zelf uit de opstellingen.",
+  "note": "Eerdere seizoenen per speler (seasons) uit Sportlink (HHC'09 1, wedstrijden met speeltijd, competitie + beker). 2023/24 t/m 2025/26: doelpunten niet geregistreerd (onbekend). 2021/22 en 2022/23: geen eerste elftal (niet opgenomen). 2020/21: competitie 0-9, dus competitiedoelpunten 0; bekerdoelpunten onbekend. 2019/20: doelpunten in Sportlink onvolledig (onbekend). 2018/19: doelpunten zoals Sportlink; lijst nog niet compleet in beeld (onbekend wie er niet op staat). 'eerder' = vóór 2018/19, volgt nog. Dit seizoen telt de app zelf uit de opstellingen.",
   "players": {
     "Bram Vermeulen": {
       "before": null,
@@ -29,6 +29,24 @@
           "goals": null,
           "yellow": null,
           "red": null
+        },
+        "2020/2021": {
+          "games": 2,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 10,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 14,
+          "goals": 1,
+          "yellow": 0,
+          "red": 0
         }
       }
     },
@@ -58,6 +76,24 @@
           "goals": null,
           "yellow": null,
           "red": null
+        },
+        "2020/2021": {
+          "games": 4,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 18,
+          "goals": null,
+          "yellow": 5,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 17,
+          "goals": 0,
+          "yellow": 2,
+          "red": 0
         }
       }
     },
@@ -83,6 +119,24 @@
           "red": 0
         },
         "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
           "games": null,
           "goals": null,
           "yellow": null,
@@ -116,6 +170,24 @@
           "goals": null,
           "yellow": null,
           "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -141,6 +213,24 @@
           "red": 0
         },
         "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
           "games": null,
           "goals": null,
           "yellow": null,
@@ -174,6 +264,24 @@
           "goals": null,
           "yellow": null,
           "red": null
+        },
+        "2020/2021": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 12,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -199,6 +307,24 @@
           "red": 0
         },
         "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
           "games": null,
           "goals": null,
           "yellow": null,
@@ -232,6 +358,24 @@
           "goals": null,
           "yellow": null,
           "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -257,6 +401,24 @@
           "red": 0
         },
         "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
           "games": null,
           "goals": null,
           "yellow": null,
@@ -290,6 +452,24 @@
           "goals": null,
           "yellow": null,
           "red": null
+        },
+        "2020/2021": {
+          "games": 4,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 16,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -315,6 +495,24 @@
           "red": 0
         },
         "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
           "games": null,
           "goals": null,
           "yellow": null,
@@ -348,6 +546,24 @@
           "goals": null,
           "yellow": null,
           "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -373,6 +589,24 @@
           "red": 0
         },
         "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
           "games": null,
           "goals": null,
           "yellow": null,
@@ -406,6 +640,24 @@
           "goals": null,
           "yellow": null,
           "red": null
+        },
+        "2020/2021": {
+          "games": 2,
+          "goals": 0,
+          "yellow": 2,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 15,
+          "goals": null,
+          "yellow": 5,
+          "red": 1
+        },
+        "2018/2019": {
+          "games": 28,
+          "goals": 4,
+          "yellow": 2,
+          "red": 0
         }
       }
     },
@@ -431,6 +683,24 @@
           "red": 0
         },
         "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
           "games": null,
           "goals": null,
           "yellow": null,
@@ -464,6 +734,24 @@
           "goals": null,
           "yellow": null,
           "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -489,6 +777,24 @@
           "red": 0
         },
         "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
           "games": null,
           "goals": null,
           "yellow": null,
@@ -522,6 +828,24 @@
           "goals": null,
           "yellow": null,
           "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -547,6 +871,24 @@
           "red": 0
         },
         "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
           "games": null,
           "goals": null,
           "yellow": null,
@@ -580,6 +922,24 @@
           "goals": null,
           "yellow": null,
           "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -605,6 +965,24 @@
           "red": 0
         },
         "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
           "games": null,
           "goals": null,
           "yellow": null,
@@ -638,6 +1016,24 @@
           "goals": null,
           "yellow": null,
           "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -667,6 +1063,24 @@
           "goals": null,
           "yellow": null,
           "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -692,6 +1106,24 @@
           "red": 0
         },
         "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
           "games": null,
           "goals": null,
           "yellow": null,

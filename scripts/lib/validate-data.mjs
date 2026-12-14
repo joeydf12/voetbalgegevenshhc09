@@ -118,7 +118,9 @@ export function validateData(data, { today }) {
     if (!isDate(c.seasonStart)) err('career.json: seasonStart ontbreekt of is geen datum');
     const roster = (players || {})[c.team] || [];
     for (const [name, v] of Object.entries(c.players || {})) {
-      if (!roster.some((p) => p.name === name)) err(`career.json: ${name} staat niet in de selectie van ${c.team}`);
+      const inRoster = roster.some((p) => p.name === name);
+      if (!inRoster && v.archive !== true) err(`career.json: ${name} staat niet in de selectie van ${c.team} (oud-speler: zet archive: true)`);
+      if (inRoster && v.archive) err(`career.json: ${name} staat in de selectie maar heeft archive: true`);
       if (v.before != null && (!isInt(v.before) || v.before < 0)) err(`career.json: ongeldig aantal bij ${name}`);
       for (const [season, x] of Object.entries(v.seasons || {})) {
         if (!/^\d{4}\/\d{4}$/.test(season) && season !== 'eerder') err(`career.json: ${name}: seizoen "${season}" hoort JJJJ/JJJJ of "eerder" te zijn`);

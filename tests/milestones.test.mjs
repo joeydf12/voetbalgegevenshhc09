@@ -69,3 +69,18 @@ test('voorlopig totaal: som van bekende seizoenen + dit seizoen, ook als "eerder
   const [a] = careerRows({ career, players, playerIdx, matches: [], reports: [], lineups: [], today: '2026-12-10' }, 't');
   assert.deepEqual([a.total, a.totalLow, a.next, a.goalsLow, a.yellowLow, a.redLow], [null, 17, null, 0, 3, 0]);
 });
+
+test('Hall of Fame: huidige selectie = speelde dit seizoen, de rest (ook oud-spelers) in het archief', () => {
+  const players = { t: [{ name: 'A' }, { name: 'B' }] };
+  const playerIdx = new Map([['t|a', { team: 't', name: 'A', apps: [{ matchId: 'm1', date: '2026-09-01', role: 'basis' }], goals: [] }]]);
+  const career = { seasonStart: '2026-08-01', players: {
+    A: { before: null, seasons: { '2025/2026': { games: 10, goals: null, yellow: 0, red: 0 } } },
+    B: { before: null, seasons: {} },
+    C: { archive: true, before: null, seasons: { '2012/2013': { games: 20, goals: null, yellow: 3, red: 0 } } },
+  } };
+  const rows = careerRows({ career, players, playerIdx, matches: [], today: '2026-12-10' }, 't');
+  const by = Object.fromEntries(rows.map((r) => [r.name, r]));
+  assert.deepEqual([by.A.current, by.B.current, by.C.current], [true, false, false]);
+  assert.deepEqual([by.A.inRoster, by.B.inRoster, by.C.inRoster], [true, true, false]);
+  assert.deepEqual([by.C.season, by.C.total, by.C.yellowTotal], [0, 20, 3]);
+});

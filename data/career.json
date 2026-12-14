@@ -1,8 +1,1064 @@
 {
   "team": "hhc09",
   "seasonStart": "2026-08-01",
-  "note": "Eerdere seizoenen per speler (seasons) uit Sportlink (HHC'09 1): wedstrijden met speeltijd (competitie + beker + nacompetitie), gele en rode kaarten. Doelpunten houdt Sportlink niet bij: onbekend, volgen later van de gebruiker (2020/21 competitie was 0-9, dus 0 voor wie geen beker speelde). 2021/22 en 2022/23: geen eerste elftal (niet opgenomen). 2018/19: mogelijk één regel niet in beeld (tussen Pim Kivits en Bram Vermeulen). 'eerder' = vóór 2013/14, volgt nog. Dit seizoen telt de app zelf uit de opstellingen.",
+  "note": "Eerdere seizoenen per speler (seasons) uit Sportlink (HHC'09 1): wedstrijden met speeltijd (competitie + beker + nacompetitie), gele en rode kaarten. Oud-spelers hebben archive: true (alleen in het archief van de Hall of Fame). Doelpunten houdt Sportlink niet bij: onbekend, volgen later van de gebruiker (2020/21 competitie was 0-9, dus 0 voor wie geen beker speelde). 2021/22 en 2022/23: geen eerste elftal (niet opgenomen). 2018/19: mogelijk één regel niet in beeld (tussen Pim Kivits en Bram Vermeulen), daarom onbekend voor wie er niet op staat. Oud-spelers: 2023/24 t/m 2025/26 nog onbekend. 'eerder' = vóór 2010/11, volgt nog. Dit seizoen telt de app zelf uit de opstellingen.",
   "players": {
+    "Abdullah Demirci": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Abdurrahim Kocaaga": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 18,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 19,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Adem Alkan": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Ahmed Pekel": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Alpay Husrevoglu": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 27,
+          "goals": null,
+          "yellow": 6,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 24,
+          "goals": null,
+          "yellow": 8,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 25,
+          "goals": null,
+          "yellow": 5,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 15,
+          "goals": null,
+          "yellow": 4,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 25,
+          "goals": null,
+          "yellow": 9,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 19,
+          "goals": null,
+          "yellow": 4,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Appie Abdurrahman": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 2,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Badreddine Hamdaoui": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 8,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Barry Buys": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 12,
+          "goals": null,
+          "yellow": 4,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 2,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 14,
+          "goals": null,
+          "yellow": 4,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 16,
+          "goals": null,
+          "yellow": 4,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 3,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Bart Musters": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 6,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 21,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 26,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 19,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 23,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 23,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 18,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 11,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Baturhan Usta": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 9,
+          "goals": null,
+          "yellow": 6,
+          "red": 1
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Berat Kose": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 14,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 3,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
     "Bram Vermeulen": {
       "before": null,
       "seasons": {
@@ -23,12 +1079,6 @@
           "goals": null,
           "yellow": 2,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         },
         "2020/2021": {
           "games": 2,
@@ -77,6 +1127,318 @@
           "goals": null,
           "yellow": 0,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Burak Ozkan": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 3,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 16,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 11,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 3,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 6,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Caglayan Alkan": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 27,
+          "goals": null,
+          "yellow": 5,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 20,
+          "goals": null,
+          "yellow": 0,
+          "red": 2
+        },
+        "2016/2017": {
+          "games": 27,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 27,
+          "goals": null,
+          "yellow": 5,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Colin Eykemans": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 20,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 22,
+          "goals": null,
+          "yellow": 5,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 15,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 22,
+          "goals": null,
+          "yellow": 4,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 24,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 16,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 7,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -100,12 +1462,6 @@
           "goals": null,
           "yellow": 1,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         },
         "2020/2021": {
           "games": 4,
@@ -154,6 +1510,126 @@
           "goals": null,
           "yellow": 5,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 21,
+          "goals": null,
+          "yellow": 5,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 9,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 8,
+          "goals": null,
+          "yellow": 5,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Deniz Alkan": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 25,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 29,
+          "goals": null,
+          "yellow": 5,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 19,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -178,7 +1654,97 @@
           "yellow": 0,
           "red": 0
         },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
         "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Eric Willemse": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
           "games": null,
           "goals": null,
           "yellow": null,
@@ -231,6 +1797,702 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Ervin de Vaan": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 2,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Frank Hendriks": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 3,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 3,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 3,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 11,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Gilbert de Fijter": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 7,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Hakan Buyuk": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 19,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 29,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 29,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 27,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 27,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 28,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 27,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 24,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 18,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 12,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Hasan Ozkan": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 3,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Hein Damen": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Islam Buyuk": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 7,
+          "goals": null,
+          "yellow": 1,
+          "red": 1
+        },
+        "2018/2019": {
+          "games": 10,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 10,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 10,
+          "goals": null,
+          "yellow": 1,
+          "red": 1
+        },
+        "2011/2012": {
+          "games": 16,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 8,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -255,12 +2517,6 @@
           "yellow": 0,
           "red": 0
         },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
-        },
         "2020/2021": {
           "games": 0,
           "goals": 0,
@@ -308,6 +2564,126 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Jan Nijholt": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 18,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -332,12 +2708,6 @@
           "yellow": 0,
           "red": 0
         },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
-        },
         "2020/2021": {
           "games": 0,
           "goals": 0,
@@ -385,6 +2755,30 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -408,12 +2802,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         },
         "2020/2021": {
           "games": 2,
@@ -462,6 +2850,126 @@
           "goals": null,
           "yellow": 5,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 24,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 5,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 6,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Jeffrey Smits": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 12,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 3,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 3,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -486,12 +2994,6 @@
           "yellow": 1,
           "red": 0
         },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
-        },
         "2020/2021": {
           "games": 0,
           "goals": 0,
@@ -539,6 +3041,222 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Jeffrey Verhoeven": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 1,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 13,
+          "goals": null,
+          "yellow": 0,
+          "red": 1
+        },
+        "2018/2019": {
+          "games": 7,
+          "goals": null,
+          "yellow": 1,
+          "red": 1
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 4,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 3,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 4,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 11,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Jeroen Wolters": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 21,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -563,12 +3281,6 @@
           "yellow": 0,
           "red": 0
         },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
-        },
         "2020/2021": {
           "games": 0,
           "goals": 0,
@@ -616,6 +3328,510 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Johnny Dekker": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Jordy Lommers": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 4,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Jori van den Abbeelen": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 3,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Jörn van Noort": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 18,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 7,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 5,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 4,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Karlo Eijkemans": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 25,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 26,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 12,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 16,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 24,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 18,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 11,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -640,12 +3856,6 @@
           "yellow": 0,
           "red": 0
         },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
-        },
         "2020/2021": {
           "games": 0,
           "goals": 0,
@@ -693,6 +3903,30 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -716,12 +3950,6 @@
           "goals": null,
           "yellow": 2,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         },
         "2020/2021": {
           "games": 4,
@@ -770,6 +3998,606 @@
           "goals": null,
           "yellow": 3,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 24,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 18,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 10,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Luuk Kops": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Luuk Lobé": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 4,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 3,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Marco Storchart": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Marco van Bijnen": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 24,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 10,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 17,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 10,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Marek Legutko": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 8,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 6,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Mark van Haaren": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 3,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -794,12 +4622,6 @@
           "yellow": 5,
           "red": 0
         },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
-        },
         "2020/2021": {
           "games": 0,
           "goals": 0,
@@ -847,6 +4669,30 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -871,7 +4717,865 @@
           "yellow": 0,
           "red": 0
         },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
         "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Mert Karahan": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 2,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Mevlut Ozdemir": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 12,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 18,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 1,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 12,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 15,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 8,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Michael van Hooft": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 5,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 11,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Mike de Hart": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 6,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Mustafa Alkan": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Nafis Alkan": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 28,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 27,
+          "goals": null,
+          "yellow": 6,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Nando de Hart": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 4,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Osman Cifci": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Pasa Simsek": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
           "games": null,
           "goals": null,
           "yellow": null,
@@ -924,6 +5628,222 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Patrick Buijs": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Patrick van Bladel": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 21,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 21,
+          "goals": null,
+          "yellow": 4,
+          "red": 1
+        },
+        "2013/2014": {
+          "games": 22,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 23,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 15,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 11,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -948,7 +5868,289 @@
           "yellow": 0,
           "red": 0
         },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
         "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Pim Kivits": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 3,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 8,
+          "goals": null,
+          "yellow": 3,
+          "red": 1
+        },
+        "2018/2019": {
+          "games": 16,
+          "goals": null,
+          "yellow": 4,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 21,
+          "goals": null,
+          "yellow": 6,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 16,
+          "goals": null,
+          "yellow": 6,
+          "red": 1
+        },
+        "2015/2016": {
+          "games": 21,
+          "goals": null,
+          "yellow": 6,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 23,
+          "goals": null,
+          "yellow": 2,
+          "red": 1
+        },
+        "2013/2014": {
+          "games": 23,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 11,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 15,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 12,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Quinten Ellerbracke": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Remco Kops": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
           "games": null,
           "goals": null,
           "yellow": null,
@@ -1001,6 +6203,222 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Rick Loeve": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 9,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Rico Vaesen": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -1024,12 +6442,6 @@
           "goals": null,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         },
         "2020/2021": {
           "games": 2,
@@ -1078,31 +6490,434 @@
           "goals": null,
           "yellow": 2,
           "red": 0
-        }
-      }
-    },
-    "Samuel Sebastian Szurman": {
-      "before": null,
-      "seasons": {
-        "2025/2026": {
+        },
+        "2012/2013": {
           "games": 0,
           "goals": 0,
           "yellow": 0,
           "red": 0
         },
-        "2024/2025": {
+        "2011/2012": {
           "games": 0,
           "goals": 0,
           "yellow": 0,
           "red": 0
         },
-        "2023/2024": {
+        "2010/2011": {
           "games": 0,
           "goals": 0,
           "yellow": 0,
           "red": 0
         },
         "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "River Dekker": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 4,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 5,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Ronald van Bijnen": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 24,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 20,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 17,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 11,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Ronnie van Dijk": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 11,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 28,
+          "goals": null,
+          "yellow": 5,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 22,
+          "goals": null,
+          "yellow": 2,
+          "red": 1
+        },
+        "2013/2014": {
+          "games": 26,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 19,
+          "goals": null,
+          "yellow": 4,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 12,
+          "goals": null,
+          "yellow": 2,
+          "red": 1
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Roy van Gelder": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 4,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 21,
+          "goals": null,
+          "yellow": 5,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 10,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Said Soussi": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
           "games": null,
           "goals": null,
           "yellow": null,
@@ -1155,6 +6970,701 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Salih Kalkavan": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Samuel Sebastian Szurman": {
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2024/2025": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2023/2024": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Sander Sonneveld": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Sander van Hooft": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 3,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Semih Akturan": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 6,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 20,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 27,
+          "goals": null,
+          "yellow": 6,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 9,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 7,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 20,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Shakeb Ahon Zada": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 14,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 25,
+          "goals": null,
+          "yellow": 6,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 17,
+          "goals": null,
+          "yellow": 4,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Sinan Alkan": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 29,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 28,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 24,
+          "goals": null,
+          "yellow": 3,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 26,
+          "goals": null,
+          "yellow": 3,
+          "red": 1
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -1178,12 +7688,6 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
-        },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
         },
         "2020/2021": {
           "games": 0,
@@ -1232,6 +7736,222 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Stef Schraven": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 4,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 17,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 4,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Stefan Blom": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 5,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 7,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -1256,12 +7976,6 @@
           "yellow": 2,
           "red": 0
         },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
-        },
         "2020/2021": {
           "games": 0,
           "goals": 0,
@@ -1309,6 +8023,318 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Tarik Inan": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 13,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 11,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Tarik Maamar": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": 3,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Thierry van de Koppel": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 5,
+          "goals": null,
+          "yellow": 2,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -1333,12 +8359,6 @@
           "yellow": 0,
           "red": 0
         },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
-        },
         "2020/2021": {
           "games": 0,
           "goals": 0,
@@ -1386,6 +8406,30 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -1410,12 +8454,6 @@
           "yellow": 1,
           "red": 0
         },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
-        },
         "2020/2021": {
           "games": 0,
           "goals": 0,
@@ -1463,6 +8501,30 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -1487,12 +8549,6 @@
           "yellow": 2,
           "red": 0
         },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
-        },
         "2020/2021": {
           "games": 0,
           "goals": 0,
@@ -1540,6 +8596,30 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -1564,12 +8644,6 @@
           "yellow": 2,
           "red": 0
         },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
-        },
         "2020/2021": {
           "games": 0,
           "goals": 0,
@@ -1617,6 +8691,30 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -1641,12 +8739,6 @@
           "yellow": 1,
           "red": 0
         },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
-        },
         "2020/2021": {
           "games": 0,
           "goals": 0,
@@ -1694,6 +8786,30 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -1718,12 +8834,6 @@
           "yellow": 0,
           "red": 0
         },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
-        },
         "2020/2021": {
           "games": 0,
           "goals": 0,
@@ -1771,6 +8881,126 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Umit Buyuk": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 11,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     },
@@ -1795,12 +9025,6 @@
           "yellow": 0,
           "red": 0
         },
-        "eerder": {
-          "games": null,
-          "goals": null,
-          "yellow": null,
-          "red": null
-        },
         "2020/2021": {
           "games": 0,
           "goals": 0,
@@ -1848,6 +9072,318 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Yasin Bolat": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 5,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 3,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Yoeri Duijster": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 4,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 11,
+          "goals": null,
+          "yellow": 1,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        }
+      }
+    },
+    "Youri van Hooft": {
+      "archive": true,
+      "before": null,
+      "seasons": {
+        "2025/2026": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2024/2025": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2023/2024": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2020/2021": {
+          "games": 4,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2019/2020": {
+          "games": 4,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2018/2019": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
+        },
+        "2017/2018": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2016/2017": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2015/2016": {
+          "games": 1,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2014/2015": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2013/2014": {
+          "games": 17,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2012/2013": {
+          "games": 2,
+          "goals": null,
+          "yellow": 0,
+          "red": 0
+        },
+        "2011/2012": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "2010/2011": {
+          "games": 0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "eerder": {
+          "games": null,
+          "goals": null,
+          "yellow": null,
+          "red": null
         }
       }
     }

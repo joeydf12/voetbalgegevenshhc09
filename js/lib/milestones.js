@@ -78,8 +78,10 @@ export function careerRows({ career, players, playerIdx, matches, reports, lineu
   const goalsMin = named < teamGoals;
   const sideOf = new Map((lineups || []).map((l) => [l.matchId, l.home?.team === team ? l.home : l.away?.team === team ? l.away : null]));
   const cardsMin = own.some((m) => resolveResult(m).state === 'ok' && (() => { const sd = sideOf.get(m.id); return !sd || sd.missing || sd.incomplete; })());
-  return roster.map((r) => {
-    const p = [...playerIdx.values()].find((x) => x.team === team && norm(x.name) === norm(r.name));
+  // Oud-spelers (archive: true) staan alleen in career.json, niet in de selectie.
+  const archived = Object.entries(base).filter(([n, e]) => e?.archive && !roster.some((r) => r.name === n)).map(([name]) => ({ name, nr: null, archive: true }));
+  return [...roster, ...archived].map((r) => {
+    const p = r.archive ? null : [...playerIdx.values()].find((x) => x.team === team && norm(x.name) === norm(r.name));
     const apps = (p?.apps || []).filter((a) => !a.date || a.date >= since);
     const goals = (p?.goals || []).filter((g) => !g.date || g.date >= since);
     const season = p ? playedCount({ ...p, apps, goals }) : 0;
@@ -92,6 +94,8 @@ export function careerRows({ career, players, playerIdx, matches, reports, lineu
     return {
       photo: e?.photo ?? null, seasons: structuredClone(e?.seasons || {}),
       name: r.name, nr: r.nr ?? null, before, season,
+      // Huidige selectie = speelde dit seizoen (basis of ingevallen); de rest staat in het archief.
+      current: !r.archive && season > 0, inRoster: !r.archive,
       starts: apps.filter((a) => a.role === 'basis').length, subIns: apps.filter((a) => a.role !== 'basis').length,
       min: p ? playedIsMinimum(p) : false, total, next, toGo,
       ...cardsOf(e, apps), cardsMin,

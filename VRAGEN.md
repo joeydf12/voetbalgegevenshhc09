@@ -72,10 +72,11 @@ De app toont dit zodra het is ingevuld. Doorgeven mag ook in de Claude-app ("de 
 
 **M3. Pasfoto's voor de Hall of Fame.** Stuur per speler een pasfoto (vierkant, liefst 300×300 of groter). Ik zet ze in `assets/spelers/` en koppel ze in `data/career.json`. Zonder foto staan de initialen.
 
-**M1. Oudere seizoenen.** 2018/19 t/m 2025/26 staan erin (Sportlink, wedstrijden met speeltijd, competitie + beker; 2021/22 en 2022/23 geen eerste elftal). Nog open:
-- **2018/19 is niet helemaal in beeld.** Tussen Pim Kivits (14 met speeltijd) en Bram Vermeulen (13) kan een regel weggevallen zijn, en de lijst stopt na Barry Buys (competitie, 1). Stuur dat stuk nog (alles met 1 of meer speeltijd). Tot dan staat 2018/19 op onbekend voor iedereen behalve Rik van de Wiel, Dandy Lommers en Bram Vermeulen. Koen Kops: competitie 1 staat erin, een bekerregel kan nog in het ontbrekende stuk staan.
-- **Doelpunten 2019/20 en beker 2020/21.** Sportlink heeft in 2019/20 maar 2 van de 15 competitiedoelpunten op naam; die zet ik op onbekend. 2020/21 competitie was 0-9 (dus 0); de bekerdoelpunten (Dandy Lommers, Koen Kops, Jeffrey Fitters) zijn onbekend. Weet je ze, of klopt Sportlink daar (0)?
-- **Vóór 2018/19** ("eerder"): stuur je nog. Wie toen nog niet in HHC'09 1 speelde, kan op 0: zeg welke spelers.
+**M1. Oudere seizoenen (Hall of Fame).** 2010/11 t/m 2025/26 staan erin (Sportlink, wedstrijden met speeltijd + kaarten; 2021/22 en 2022/23 geen eerste elftal). Oud-spelers (74) staan in het archief. Nog open:
+- **2018/19:** tussen Pim Kivits (14 met speeltijd) en Bram Vermeulen (13) kan één regel ontbreken. Stond daar iemand, en wie? Tot dan staat 2018/19 op onbekend voor wie niet op de lijst staat (o.a. Jeffrey Fitters).
+- **2023/24 t/m 2025/26 voor oud-spelers:** eerder heb ik alleen de huidige selectie ingevuld. Stuur die drie seizoenen nog een keer (hele lijst), dan vul ik de oud-spelers aan.
+- **2009/10** (en eventueel eerder): volgt nog.
+- **Doelpunten:** Sportlink houdt ze niet bij; die lever je later aan.
 
 **M2. Bekerwedstrijden 2026/27.** Beker telt mee voor de Hall of Fame, maar de app kent van dit seizoen alleen competitiewedstrijden (opstellingen). Stuur de bekerwedstrijden van dit seizoen (uitslag + opstelling of Sportlink-screenshot met speeltijd), dan tel ik ze erbij. Tot dan is dit seizoen alleen competitie.
 

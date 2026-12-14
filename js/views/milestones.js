@@ -2,6 +2,7 @@
 //   #/aantalwedstrijden                 plaquette per HHC-speler, bovenaan wie bijna een mijlpaal (per 50) haalt
 //   #/aantalwedstrijden/seizoenen       tabel per seizoen (wedstrijden, doelpunten, gele of rode kaarten)
 //   #/aantalwedstrijden/speler/<naam>   Hall of Fame-profiel; van daaruit door naar het spelersprofiel van de app
+// Standaard de huidige selectie (wie dit seizoen speelde); ?g=archief toont de rest (oud-spelers en wie dit seizoen nog niet speelde).
 import { html, fmtDate } from '../lib/util.js';
 import { careerRows, seasonOrder, STEP, NEAR } from '../lib/milestones.js';
 import { empty } from './ui.js';
@@ -28,18 +29,25 @@ function load(ctx) {
   return { team, rows, when };
 }
 const head = (sub) => html`<header><span class="orn">✦ ✦ ✦</span><h1>Hall of Fame</h1><p>${sub}</p></header>`;
-const tabs = (on) => html`<nav class="hof-tabs" aria-label="Hall of Fame"><a href="#/aantalwedstrijden" class="${on === 'galerij' ? 'on' : ''}">Eregalerij</a><a href="#/aantalwedstrijden/seizoenen" class="${on === 'seizoenen' ? 'on' : ''}">Per seizoen</a></nav>`;
+const qs = (o) => { const q = new URLSearchParams(Object.entries(o).filter(([, v]) => v)).toString(); return q ? `?${q}` : ''; };
+const tabs = (on, g) => html`<nav class="hof-tabs" aria-label="Hall of Fame"><a href="#/aantalwedstrijden${qs({ g })}" class="${on === 'galerij' ? 'on' : ''}">Eregalerij</a><a href="#/aantalwedstrijden/seizoenen${qs({ g })}" class="${on === 'seizoenen' ? 'on' : ''}">Per seizoen</a></nav>`;
+/** Huidige selectie (standaard) of archief. */
+const groupOf = (params) => (params?.get('g') === 'archief' ? 'archief' : '');
+const inGroup = (rows, g) => rows.filter((r) => (g === 'archief' ? !r.current : r.current));
+const groupNav = (rows, path, g, extra = {}) => html`<nav class="hof-kind hof-group" aria-label="Welke spelers"><a href="#/aantalwedstrijden${path}${qs(extra)}" class="${g ? '' : 'on'}">Huidige selectie (${inGroup(rows, '').length})</a><a href="#/aantalwedstrijden${path}${qs({ g: 'archief', ...extra })}" class="${g ? 'on' : ''}">Archief (${inGroup(rows, 'archief').length})</a></nav>`;
 
 // ---------- Eregalerij ----------
-export function gamesPage(ctx) {
-  const { rows, when } = load(ctx);
+export function gamesPage(ctx, params) {
+  const { rows: all, when } = load(ctx);
+  const g = groupOf(params);
+  const rows = inGroup(all, g);
   const missing = rows.filter((r) => r.total == null).length;
   const near = rows.filter((r) => r.toGo != null && r.toGo <= NEAR).sort((a, b) => a.toGo - b.toGo || b.next - a.next);
   return html`<div class="hof">
-    ${head("HHC '09 · Eregalerij")}${tabs('galerij')}
-    <section class="alert" role="status"><h2>Op de drempel van de geschiedenis</h2>${near.length
+    ${head("HHC '09 · Eregalerij")}${tabs('galerij', g)}${groupNav(all, '', g)}
+    ${g ? '' : html`<section class="alert" role="status"><h2>Op de drempel van de geschiedenis</h2>${near.length
       ? html`<ul>${near.map((r) => html`<li><a href="${hofHref(r.name)}"><b>${r.name}</b></a> nog <b>${r.toGo}</b> tot de <b>${r.next}e</b> <small>vroegst ${when(r)}</small></li>`)}</ul>`
-      : html`<p>Niemand zit binnen ${NEAR} wedstrijden van een mijlpaal${missing ? ' (of het totaal is nog niet bekend)' : ''}.</p>`}</section>
+      : html`<p>Niemand zit binnen ${NEAR} wedstrijden van een mijlpaal${missing ? ' (of het totaal is nog niet bekend)' : ''}.</p>`}</section>`}
     ${rows.length ? html`<ol class="grid">${rows.map((r) => {
       const reached = reachedOf(r);
       return html`<li><a href="${hofHref(r.name)}">
@@ -47,9 +55,9 @@ export function gamesPage(ctx) {
         ${reached ? html`<span class="seal" title="Mijlpaal gehaald">${reached}</span>` : ''}
         <h3>${r.name}</h3>
         <div class="big">${tot(r.total, r.totalLow)}</div><small>wedstrijden${r.total == null ? ' · voorlopig' : ''}</small>
-        <p class="ss">${r.season}${plus(r.min)} dit seizoen${r.toGo != null ? ` · nog ${r.toGo} tot ${r.next}` : ''}</p></a></li>`;
-    })}</ol>` : empty('Nog geen selectie bekend.')}
-    <p class="how">Dit seizoen = competitiewedstrijden in de basis of ingevallen (opstellingen Voetbal.nl; + = minstens). Totaal = eerdere seizoenen + dit seizoen. Mijlpalen per ${STEP}. Vroegst = als hij vanaf nu elke wedstrijd speelt.${missing ? ` Van ${missing} speler(s) zijn nog niet alle eerdere seizoenen bekend: hun totaal is voorlopig (+ = minstens) en mijlpalen volgen zodra alles er is.` : ''}</p>
+        <p class="ss">${r.inRoster ? `${r.season}${plus(r.min)} dit seizoen` : 'oud-speler'}${r.current && r.toGo != null ? ` · nog ${r.toGo} tot ${r.next}` : ''}</p></a></li>`;
+    })}</ol>` : empty(g ? 'Nog niemand in het archief.' : 'Nog niemand heeft dit seizoen gespeeld.')}
+    <p class="how">Dit seizoen = competitiewedstrijden in de basis of ingevallen (opstellingen Voetbal.nl; + = minstens). Totaal = eerdere seizoenen + dit seizoen. Mijlpalen per ${STEP}. Vroegst = als hij vanaf nu elke wedstrijd speelt. Huidige selectie = wie dit seizoen in de basis stond of inviel; de rest staat in het archief.${missing ? ` Van ${missing} speler(s) zijn nog niet alle eerdere seizoenen bekend: hun totaal is voorlopig (+ = minstens) en mijlpalen volgen zodra alles er is.` : ''}</p>
   </div>`;
 }
 
@@ -61,7 +69,9 @@ const KINDS = {
   rood: { key: 'red', label: 'Rode kaarten', now: (r) => [r.redSeason, r.cardsMin], total: (r) => r.redTotal, low: (r) => r.redLow, from: 'kaarten uit de opstellingen; 2x geel in één wedstrijd = rood' },
 };
 export function seasonsPage(ctx, params) {
-  const { rows } = load(ctx);
+  const { rows: all } = load(ctx);
+  const g = groupOf(params);
+  const rows = inGroup(all, g);
   const kind = KINDS[params?.get('k')] ? params.get('k') : 'wedstrijden';
   const K = KINDS[kind];
   const cols = seasonOrder(rows.flatMap((r) => Object.keys(r.seasons)));
@@ -73,12 +83,12 @@ export function seasonsPage(ctx, params) {
   };
   const anyMin = rows.some((r) => K.now(r)[1]);
   return html`<div class="hof">
-    ${head("HHC '09 · Per seizoen")}${tabs('seizoenen')}
-    <nav class="hof-kind" aria-label="Wat tonen">${Object.entries(KINDS).map(([k, x]) => html`<a href="#/aantalwedstrijden/seizoenen${k === 'wedstrijden' ? '' : `?k=${k}`}" class="${k === kind ? 'on' : ''}">${x.label}</a>`)}</nav>
+    ${head("HHC '09 · Per seizoen")}${tabs('seizoenen', g)}${groupNav(all, '/seizoenen', g, { k: kind === 'wedstrijden' ? '' : kind })}
+    <nav class="hof-kind" aria-label="Wat tonen">${Object.entries(KINDS).map(([k, x]) => html`<a href="#/aantalwedstrijden/seizoenen${qs({ g, k: k === 'wedstrijden' ? '' : k })}" class="${k === kind ? 'on' : ''}">${x.label}</a>`)}</nav>
     ${rows.length ? html`<section class="seasons"><div class="tw"><table class="sortable"><thead><tr><th>Speler</th>
         <th data-type="num" title="${ctx.meta.season}, uit de app">${short(ctx.meta.season)}</th>${cols.map((c) => html`<th data-type="num">${short(c)}</th>`)}<th data-type="num" aria-sort="descending">Totaal</th></tr></thead>
-      <tbody>${sorted.map((r) => { const [n, min] = K.now(r); const t = K.total(r); return html`<tr><th scope="row"><a href="${hofHref(r.name)}">${r.name}</a></th><td data-v="${n}">${n}${plus(min)}</td>${cols.map((c) => cell(r, c))}<td data-v="${sortVal(t, K.low(r))}"><b>${tot(t, K.low(r), min)}</b></td></tr>`; })}</tbody></table></div></section>` : empty('Nog geen selectie bekend.')}
-    <p class="how">– = nog niet ingevuld, ? = onbekend; het totaal staat er pas als elk ingevuld seizoen bekend is. ${short(ctx.meta.season)} komt uit de app (${K.from}, alleen competitie)${anyMin ? '; + = minstens, niet alles is bekend' : ''}. Eerdere seizoenen: Sportlink, wedstrijden met speeltijd in competitie en beker${K.key === 'goals' ? '; doelpunten registreert Sportlink niet' : ''}.</p>
+      <tbody>${sorted.map((r) => { const [n, min] = K.now(r); const t = K.total(r); return html`<tr><th scope="row"><a href="${hofHref(r.name)}">${r.name}</a></th><td data-v="${n}">${n}${plus(min)}</td>${cols.map((c) => cell(r, c))}<td data-v="${sortVal(t, K.low(r))}"><b>${tot(t, K.low(r), min)}</b></td></tr>`; })}</tbody></table></div></section>` : empty(g ? 'Nog niemand in het archief.' : 'Nog niemand heeft dit seizoen gespeeld.')}
+    <p class="how">– = nog niet ingevuld, ? = onbekend; het totaal staat er pas als elk ingevuld seizoen bekend is. ${short(ctx.meta.season)} komt uit de app (${K.from}, alleen competitie)${anyMin ? '; + = minstens, niet alles is bekend' : ''}. {K.key === 'goals' ? '; doelpunten registreert Sportlink niet' : ''}.</p>
   </div>`;
 }
 
@@ -98,16 +108,16 @@ export function hofPlayerPage(ctx, name) {
     <div class="plaque">
       <div class="frame big-frame">${pic(r)}</div>
       ${reached ? html`<span class="seal">${reached}</span>` : ''}
-      <h1>${r.name}</h1>${r.nr != null ? html`<p class="nr">Rugnummer ${r.nr}</p>` : ''}
+      <h1>${r.name}</h1>${r.nr != null ? html`<p class="nr">Rugnummer ${r.nr}</p>` : ''}${r.inRoster ? '' : html`<p class="nr">Oud-speler</p>`}
       <div class="duo">
         <div><span class="big">${tot(r.total, r.totalLow)}</span><small>wedstrijden</small></div>
         <div><span class="big">${tot(r.goalsTotal, r.goalsLow, r.goalsMin)}</span><small>doelpunten</small></div>
       </div>
       <p class="cards"><span class="yc" aria-hidden="true"></span> ${tot(r.yellowTotal, r.yellowLow, r.cardsMin)} geel <span class="rc" aria-hidden="true"></span> ${tot(r.redTotal, r.redLow, r.cardsMin)} rood</p>
-      ${r.total != null
+      ${r.total != null && r.inRoster
         ? html`<div class="bar" role="progressbar" aria-valuemin="${prev}" aria-valuemax="${r.next}" aria-valuenow="${r.total}" aria-label="Op weg naar ${r.next}"><i style="width:${pct}%"></i></div>
           <p class="ss">Nog <b>${r.toGo}</b> tot de <b>${r.next}e</b> wedstrijd · vroegst ${when(r)}</p>`
-        : html`<p class="ss">Voorlopig totaal (+ = minstens): seizoenen vóór 2023/24 volgen nog. Mijlpalen tellen pas als alles bekend is.</p>`}
+        : r.total != null ? '' : html`<p class="ss">Voorlopig totaal (+ = minstens): nog niet alle eerdere seizoenen zijn bekend. Mijlpalen tellen pas als alles bekend is.</p>`}
     </div>
     <section class="seasons"><h2>Loopbaan bij HHC '09</h2>
       <div class="tw"><table><thead><tr><th>Seizoen</th><th>Wed.</th><th>Goals</th><th title="Gele kaarten"><span class="yc"></span><span class="sr">Geel</span></th><th title="Rode kaarten"><span class="rc"></span><span class="sr">Rood</span></th></tr></thead><tbody>
@@ -116,7 +126,7 @@ export function hofPlayerPage(ctx, name) {
         ${cols.length ? '' : html`<tr><td colspan="5" class="unk">Eerdere seizoenen nog niet ingevuld.</td></tr>`}
         <tr class="sum"><th scope="row">Totaal</th><td>${tot(r.total, r.totalLow, r.min)}</td><td>${tot(r.goalsTotal, r.goalsLow, r.goalsMin)}</td><td>${tot(r.yellowTotal, r.yellowLow, r.cardsMin)}</td><td>${tot(r.redTotal, r.redLow, r.cardsMin)}</td></tr>
       </tbody></table></div></section>
-    <p class="cta"><a class="gold-btn" href="${playerHref(team, r.name)}">Naar het spelersprofiel in de app →</a></p>
+    <p class="cta">${r.inRoster ? html`<a class="gold-btn" href="${playerHref(team, r.name)}">Naar het spelersprofiel in de app →</a>` : html`<a class="gold-btn" href="#/aantalwedstrijden?g=archief">← Terug naar het archief</a>`}</p>
     <p class="how">${long(ctx.meta.season)} komt uit de app (opstellingen en verslagen; + = minstens). Basis/ingevallen dit seizoen: ${r.starts}/${r.subIns}. Eerdere seizoenen: Sportlink (wedstrijden met speeltijd, competitie + beker; doelpunten registreert Sportlink niet).</p>
   </div>`;
 }

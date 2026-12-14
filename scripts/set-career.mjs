@@ -7,6 +7,7 @@
 //   Hele lijst:   node scripts/set-career.mjs --file seizoenen.txt
 //                 per regel:  Rik van de Wiel: 2025/2026=22/5/3/0, 2024/2025=18/?, eerder=40
 //                 (wedstrijden/doelpunten/geel/rood; wat je weglaat blijft zoals het was)
+//   Oud-speler (niet in de selectie, komt in het archief):  --archief  (maakt de speler aan als hij er nog niet is)
 // Dit seizoen telt de app zelf uit de opstellingen en verslagen; niet invullen.
 import fs from 'node:fs';
 import { todayNL } from '../js/lib/util.js';
@@ -48,8 +49,9 @@ const num = (name, raw) => {
 const changes = [];
 const touched = new Set();
 for (const [who, season, vals] of entries) {
-  const name = Object.keys(career.players).find((n) => norm(n) === norm(who));
-  if (!name) fail(`${who} staat niet in data/career.json (eerst in de selectie zetten)`);
+  let name = Object.keys(career.players).find((n) => norm(n) === norm(who));
+  if (!name && a.archief) { name = who; career.players[name] = { archive: true, before: null, seasons: {} }; changes.push(`${name}: nieuw in het archief (oud-speler)`); }
+  if (!name) fail(`${who} staat niet in data/career.json (eerst in de selectie zetten, of --archief voor een oud-speler)`);
   const p = career.players[name];
   const cur = { ...Object.fromEntries(KEYS.map((k) => [k, null])), ...(p.seasons?.[season] || {}) };
   for (const k of Object.keys(vals)) cur[k] = num(name, vals[k]);

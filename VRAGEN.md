@@ -70,7 +70,7 @@ De app toont dit zodra het is ingevuld. Doorgeven mag ook in de Claude-app ("de 
 
 ## Aantal wedstrijden (voor /aantalwedstrijden)
 
-**M3. Pasfoto's voor de Hall of Fame.** Stuur per speler een pasfoto (vierkant, liefst 300×300 of groter). Ik zet ze in `assets/spelers/` en koppel ze in `data/career.json`. Zonder foto staan de initialen. (Gebruiker stuurt ze.)
+**M3. Pasfoto's voor de Hall of Fame.** 19 foto's staan erin (14-12). Nog zonder foto in de selectie: Dandy Lommers, Duncan van Drunen, Jan Hooijmans, Jarno Kuijpers, Koen Kops, Patryk Gomulski, Tom de Ruiter, Tom van der Linden, Udey Halo Ajouri, Victor van Emmerik. **Johan Schalk** (foto 7) staat niet in de app: speler onder een andere naam, of staf (dan geen Hall of Fame-profiel)? Zonder foto staan de initialen.
 
 ## Verwerkt op 28 november (ter info)
 

@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-15",
   "lastResultDate": "2026-12-13",
-  "source": "voetbalnl",
+  "source": "hollandsevelden",
   "complete": true,
   "rows": [
     {
@@ -55,26 +55,6 @@
       "ga": 16
     },
     {
-      "team": "edn56",
-      "pl": 11,
-      "w": 5,
-      "d": 2,
-      "l": 4,
-      "pts": 17,
-      "gf": 16,
-      "ga": 14
-    },
-    {
-      "team": "chaam",
-      "pl": 11,
-      "w": 3,
-      "d": 4,
-      "l": 4,
-      "pts": 13,
-      "gf": 19,
-      "ga": 22
-    },
-    {
       "team": "svsos",
       "pl": 11,
       "w": 3,
@@ -123,6 +103,26 @@
       "pts": 2,
       "gf": 9,
       "ga": 40
+    },
+    {
+      "team": "edn56",
+      "pl": 11,
+      "w": 5,
+      "d": 2,
+      "l": 4,
+      "pts": 17,
+      "gf": 16,
+      "ga": 14
+    },
+    {
+      "team": "chaam",
+      "pl": 11,
+      "w": 3,
+      "d": 4,
+      "l": 4,
+      "pts": 13,
+      "gf": 19,
+      "ga": 22
     }
   ]
 }

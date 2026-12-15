@@ -1688,13 +1688,21 @@
         "retrievedAt": "2026-12-13"
       },
       {
+        "source": "hollandsevelden",
+        "home": 2,
+        "away": 2,
+        "retrievedAt": "2026-12-15",
+        "ref": "wedstrijd/149139740"
+      },
+      {
         "source": "voetbalnl",
         "home": 2,
         "away": 2,
         "retrievedAt": "2026-12-13"
       }
     ],
-    "note": "Afgelast op 29 november vanwege het weer; ingehaald op zondag 13 december (aftrap onbekend)."
+    "note": "Afgelast op 29 november vanwege het weer; ingehaald op zondag 13 december (aftrap onbekend).",
+    "time": "14:00"
   },
   {
     "id": "edn56-sab",
@@ -1712,13 +1720,21 @@
         "retrievedAt": "2026-12-13"
       },
       {
+        "source": "hollandsevelden",
+        "home": 1,
+        "away": 4,
+        "retrievedAt": "2026-12-15",
+        "ref": "wedstrijd/149139738"
+      },
+      {
         "source": "voetbalnl",
         "home": 1,
         "away": 4,
         "retrievedAt": "2026-12-13"
       }
     ],
-    "note": "Afgelast op 29 november vanwege het weer; ingehaald op zondag 13 december (aftrap onbekend)."
+    "note": "Afgelast op 29 november vanwege het weer; ingehaald op zondag 13 december (aftrap onbekend).",
+    "time": "14:00"
   },
   {
     "id": "elshout-raamsdonk",
@@ -1736,37 +1752,21 @@
         "retrievedAt": "2026-12-13"
       },
       {
+        "source": "hollandsevelden",
+        "home": 3,
+        "away": 1,
+        "retrievedAt": "2026-12-15",
+        "ref": "wedstrijd/149139739"
+      },
+      {
         "source": "voetbalnl",
         "home": 3,
         "away": 1,
         "retrievedAt": "2026-12-13"
       }
     ],
-    "note": "Afgelast op 29 november vanwege het weer; ingehaald op zondag 13 december (aftrap onbekend)."
-  },
-  {
-    "id": "svsos-gesta",
-    "home": "svsos",
-    "away": "gesta",
-    "date": "2026-12-13",
-    "status": "scheduled",
-    "evidence": [
-      {
-        "source": "bd",
-        "home": 2,
-        "away": 2,
-        "htHome": 2,
-        "htAway": 1,
-        "retrievedAt": "2026-12-13"
-      },
-      {
-        "source": "voetbalnl",
-        "home": 2,
-        "away": 2,
-        "retrievedAt": "2026-12-13"
-      }
-    ],
-    "note": "Afgelast op 29 november vanwege het weer; ingehaald op zondag 13 december (aftrap onbekend)."
+    "note": "Afgelast op 29 november vanwege het weer; ingehaald op zondag 13 december (aftrap onbekend).",
+    "time": "14:00"
   },
   {
     "id": "hhc09-hz75",
@@ -1784,6 +1784,13 @@
         "retrievedAt": "2026-12-13"
       },
       {
+        "source": "hollandsevelden",
+        "home": 4,
+        "away": 1,
+        "retrievedAt": "2026-12-15",
+        "ref": "wedstrijd/149139737"
+      },
+      {
         "source": "voetbalnl",
         "home": 4,
         "away": 1,
@@ -1791,6 +1798,38 @@
       }
     ],
     "note": "Afgelast op 29 november vanwege het weer; ingehaald op zondag 13 december.",
+    "time": "14:00"
+  },
+  {
+    "id": "svsos-gesta",
+    "home": "svsos",
+    "away": "gesta",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "evidence": [
+      {
+        "source": "bd",
+        "home": 2,
+        "away": 2,
+        "htHome": 2,
+        "htAway": 1,
+        "retrievedAt": "2026-12-13"
+      },
+      {
+        "source": "hollandsevelden",
+        "home": 2,
+        "away": 2,
+        "retrievedAt": "2026-12-15",
+        "ref": "wedstrijd/149139741"
+      },
+      {
+        "source": "voetbalnl",
+        "home": 2,
+        "away": 2,
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "note": "Afgelast op 29 november vanwege het weer; ingehaald op zondag 13 december (aftrap onbekend).",
     "time": "14:00"
   },
   {
